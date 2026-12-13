@@ -1,0 +1,50 @@
+# Menu, footer and button labels for "hu". Page text lives in content/hu/.
+h_wallets: TÁRCÁK
+h_exchanges: TŐZSDÉK
+h_roadmap: ÜTEMTERV
+h_blog: BLOG
+h_documentation: DOKUMENTÁCIÓ
+h_sigmaverse: SIGMAVERSE
+h_ergoblockchain: ERGOBLOCKCHAIN
+h_community: ERGO KÖZÖSSÉG
+h_get_erg: SZEREZZ ERG-ET
+h_discover: FELFEDEZÉS
+h_ecosystem: ÖKOSZISZTÉMA
+f_team_ergoplatform_org: team@ergoplatform.org
+f_community: KÖZÖSSÉG
+f_join_our_channels: Csatlakozz csatornáinkhoz
+f_sigmanauts: Sigmanauták
+f_contribute_to_ergo: Hozzájárulás Ergo-hoz
+f_hall_of_fame: Hírességek Csarnoka
+f_ergo_foundation: Ergo Alapítvány
+f_get_erg: SZEREZZ ERG-ET
+f_mining: BÁNYÁSZAT
+f_mining_calculator: BÁNYÁSZ KALKULÁTOR
+f_wallets: Tárcák
+f_exchanges: Tőzsdék
+f_discover: FELFEDEZÉS
+f_discover_erg: FEDEZD FEL AZ ERG-T
+f_grants_bounties: Adományok & Jutalmak
+f_faq: GYIK
+f_explore: Felfedezés
+f_documents: Dokumentumok
+f_ecosystem: ÖKOSZISZTÉMA
+f_dapps: DAppok
+f_roadmap: Ütemterv
+f_wiki: Wiki
+f_our_favorites: KEDVENCEINK
+f_real_life_ergo: Ergo a való életben
+f_blog: BLOG
+f_news: HÍREK
+f_privacy_policy: Adatvédelmi nyilatkozat
+f_legal: Legalitások
+h_articles: COMMUNITY POSTS
+edit_page: Edit this page on GitHub
+read_more: Read more
+back_to_blog: Back to all posts
+no_posts: No posts yet.
+news: HÍREK
+blog: BLOG
+posts_by_tag: Posts tagged
+open_menu: Open menu
+theme: Switch light / dark

@@ -1,0 +1,50 @@
+# Menu, footer and button labels for "id". Page text lives in content/id/.
+h_wallets: DOMPET
+h_exchanges: BURSA
+h_roadmap: PETA JALAN
+h_blog: BLOG
+h_documentation: DOKUMENTASI
+h_sigmaverse: SIGMAVERSE
+h_ergoblockchain: ERGOBLOCKCHAIN
+h_community: KOMUNITAS ERGO
+h_get_erg: DAPATKAN ERG
+h_discover: TEMUKAN
+h_ecosystem: EKOSISTEM
+f_team_ergoplatform_org: team@ergoplatform.org
+f_community: KOMUNITAS
+f_join_our_channels: Bergabunglah dengan saluran kami
+f_sigmanauts: Sigmanauts
+f_contribute_to_ergo: Berkontribusi untuk Ergo
+f_hall_of_fame: Hall of Fame
+f_ergo_foundation: Yayasan Ergo
+f_get_erg: DAPATKAN ERG
+f_mining: Penambangan
+f_mining_calculator: Kalkulator Penambangan
+f_wallets: Dompet
+f_exchanges: Bursa
+f_discover: TEMUKAN
+f_discover_erg: TEMUKAN ERG
+f_grants_bounties: Hibah & Hadiah
+f_faq: FAQ
+f_explore: Jelajahi
+f_documents: Dokumen
+f_ecosystem: EKOSISTEM
+f_dapps: DApps
+f_roadmap: Peta Jalan
+f_wiki: Wiki
+f_our_favorites: FAVORIT KAMI
+f_real_life_ergo: Ergo di Dunia Nyata
+f_blog: BLOG
+f_news: BERITA
+f_privacy_policy: Kebijakan Privasi
+f_legal: Hukum
+h_articles: COMMUNITY POSTS
+edit_page: Edit this page on GitHub
+read_more: Read more
+back_to_blog: Back to all posts
+no_posts: No posts yet.
+news: BERITA
+blog: BLOG
+posts_by_tag: Posts tagged
+open_menu: Open menu
+theme: Switch light / dark

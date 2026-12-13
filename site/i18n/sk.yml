@@ -1,0 +1,50 @@
+# Menu, footer and button labels for "sk". Page text lives in content/sk/.
+h_wallets: WALLETS
+h_exchanges: EXCHANGES
+h_roadmap: ROADMAP
+h_blog: BLOG
+h_documentation: DOCUMENTATION
+h_sigmaverse: SIGMAVERSE
+h_ergoblockchain: ERGOBLOCKCHAIN
+h_community: COMMUNITY
+h_get_erg: GET ERG
+h_discover: DISCOVER
+h_ecosystem: ECOSYSTEM
+f_team_ergoplatform_org: team@ergoplatform.org
+f_community: COMMUNITY
+f_join_our_channels: Join our channels
+f_sigmanauts: Sigmanauts
+f_contribute_to_ergo: Contribute to Ergo
+f_hall_of_fame: Hall of Fame
+f_ergo_foundation: Ergo Foundation
+f_get_erg: GET ERG
+f_mining: Mining
+f_mining_calculator: Mining Calculator
+f_wallets: Wallets
+f_exchanges: Exchanges
+f_discover: DISCOVER
+f_discover_erg: Discover ERG
+f_grants_bounties: Grants & Bounties
+f_faq: FAQ
+f_explore: Explore
+f_documents: Documents
+f_ecosystem: ECOSYSTEM
+f_dapps: DApps
+f_roadmap: Roadmap
+f_wiki: Wiki
+f_our_favorites: OUR FAVORITES
+f_real_life_ergo: Real Life Ergo
+f_blog: BLOG
+f_news: NEWS
+f_privacy_policy: Privacy Policy
+f_legal: Legal
+h_articles: COMMUNITY POSTS
+edit_page: Edit this page on GitHub
+read_more: Read more
+back_to_blog: Back to all posts
+no_posts: No posts yet.
+news: NEWS
+blog: BLOG
+posts_by_tag: Posts tagged
+open_menu: Open menu
+theme: Switch light / dark

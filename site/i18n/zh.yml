@@ -1,0 +1,50 @@
+# Menu, footer and button labels for "zh". Page text lives in content/zh/.
+h_wallets: 钱包
+h_exchanges: 交易所
+h_roadmap: 路线图
+h_blog: 博客
+h_documentation: 文档
+h_sigmaverse: SIGMAVERSE
+h_ergoblockchain: ERGOBLOCKCHAIN
+h_community: ERGO社区
+h_get_erg: 获取ERG
+h_discover: 发现
+h_ecosystem: 生态系统
+f_team_ergoplatform_org: team@ergoplatform.org
+f_community: 社区
+f_join_our_channels: 加入我们的频道
+f_sigmanauts: Sigmanaut
+f_contribute_to_ergo: 为Ergo做贡献
+f_hall_of_fame: 名人堂
+f_ergo_foundation: Ergo基金会
+f_get_erg: 获取ERG
+f_mining: 挖矿
+f_mining_calculator: 挖矿计算器
+f_wallets: 钱包
+f_exchanges: 交易所
+f_discover: 发现
+f_discover_erg: 发现 ERG
+f_grants_bounties: 补助金&赏金
+f_faq: 常见问答
+f_explore: 探索
+f_documents: 文档
+f_ecosystem: 生态系统
+f_dapps: 去中心化应用
+f_roadmap: 路线图
+f_wiki: 维基
+f_our_favorites: 我们的最爱
+f_real_life_ergo: 现实生活中的 Ergo
+f_blog: 博客
+f_news: 新闻
+f_privacy_policy: 隐私政策
+f_legal: 法律
+h_articles: COMMUNITY POSTS
+edit_page: Edit this page on GitHub
+read_more: Read more
+back_to_blog: Back to all posts
+no_posts: No posts yet.
+news: 新闻
+blog: 博客
+posts_by_tag: Posts tagged
+open_menu: Open menu
+theme: Switch light / dark

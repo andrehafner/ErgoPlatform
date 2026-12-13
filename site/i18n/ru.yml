@@ -1,0 +1,50 @@
+# Menu, footer and button labels for "ru". Page text lives in content/ru/.
+h_wallets: КОШЕЛЬКИ
+h_exchanges: БИРЖИ
+h_roadmap: ДОРОЖНАЯ КАРТА
+h_blog: БЛОГ
+h_documentation: ДОКУМЕНТАЦИЯ
+h_sigmaverse: SIGMAVERSE
+h_ergoblockchain: ERGOBLOCKCHAIN
+h_community: СООБЩЕСТВО ERGO
+h_get_erg: ПОЛУЧИТЬ ERG
+h_discover: ИЗУЧИТЬ
+h_ecosystem: ЭКОСИСТЕМА
+f_team_ergoplatform_org: team@ergoplatform.org
+f_community: СООБЩЕСТВО
+f_join_our_channels: Присоединяйтесь к нам
+f_sigmanauts: Сигманавты
+f_contribute_to_ergo: Сотрудничество с Ergo
+f_hall_of_fame: Зал Славы
+f_ergo_foundation: Фонд Ergo
+f_get_erg: ПОЛУЧИТЬ ERG
+f_mining: Майнинг
+f_mining_calculator: Калькулятор майнига
+f_wallets: Кошельки
+f_exchanges: Биржи
+f_discover: ИЗУЧИТЬ
+f_discover_erg: ИЗУЧИТЬ ERG
+f_grants_bounties: Гранты & Награды
+f_faq: Вопросы и ответы
+f_explore: Исследователь
+f_documents: Документы
+f_ecosystem: ЭКОСИСТЕМА
+f_dapps: Приложения (DApps)
+f_roadmap: Дорожная карта
+f_wiki: База знаний
+f_our_favorites: НАШИ ИЗБРАННЫЕ
+f_real_life_ergo: Ergo в реальной жизни
+f_blog: БЛОГ
+f_news: НОВОСТИ
+f_privacy_policy: Политика конфиденциальности
+f_legal: Правовая информация
+h_articles: COMMUNITY POSTS
+edit_page: Edit this page on GitHub
+read_more: Read more
+back_to_blog: Back to all posts
+no_posts: No posts yet.
+news: НОВОСТИ
+blog: БЛОГ
+posts_by_tag: Posts tagged
+open_menu: Open menu
+theme: Switch light / dark

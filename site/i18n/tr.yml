@@ -1,0 +1,50 @@
+# Menu, footer and button labels for "tr". Page text lives in content/tr/.
+h_wallets: CÜZDANLAR
+h_exchanges: BORSALAR
+h_roadmap: YOL HARİTASI
+h_blog: BLOG
+h_documentation: DOKÜMANTASYON
+h_sigmaverse: SIGMAVERSE
+h_ergoblockchain: ERGOBLOCKCHAIN
+h_community: ERGO TOPLULUĞU
+h_get_erg: ERG EDİN
+h_discover: KEŞFET
+h_ecosystem: EKOSİSTEM
+f_team_ergoplatform_org: team@ergoplatform.org
+f_community: TOPLULUK
+f_join_our_channels: Kanallarımıza katılın
+f_sigmanauts: Sigmanautlar
+f_contribute_to_ergo: Ergo'ya Katkıda Bulunun
+f_hall_of_fame: Onur Listesi
+f_ergo_foundation: Ergo Vakfı
+f_get_erg: ERG EDİN
+f_mining: Madencilik
+f_mining_calculator: Madencilik Hesaplayıcı
+f_wallets: Cüzdanlar
+f_exchanges: Borsalar
+f_discover: KEŞFET
+f_discover_erg: ERGO'YU KEŞFET
+f_grants_bounties: Bağışlar ve Ödüller
+f_faq: SSS
+f_explore: Keşfet
+f_documents: Belgeler
+f_ecosystem: EKOSİSTEM
+f_dapps: DApp'ler
+f_roadmap: Yol Haritası
+f_wiki: Wiki
+f_our_favorites: FAVORİLERİMİZ
+f_real_life_ergo: Gerçek Hayatta Ergo
+f_blog: BLOG
+f_news: HABERLER
+f_privacy_policy: Gizlilik Politikası
+f_legal: Yasal
+h_articles: COMMUNITY POSTS
+edit_page: Edit this page on GitHub
+read_more: Read more
+back_to_blog: Back to all posts
+no_posts: No posts yet.
+news: HABERLER
+blog: BLOG
+posts_by_tag: Posts tagged
+open_menu: Open menu
+theme: Switch light / dark

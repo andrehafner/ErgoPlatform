@@ -1,0 +1,23 @@
+# Site-wide settings.
+title: Ergo Platform
+baseUrl: https://ergoplatform.org
+defaultLanguage: en
+# Used for the "Edit this page on GitHub" links.
+repo: https://github.com/andrehafner/ErgoPlatform
+branch: main
+# Ergo explorer API used by the community posts pages (read-only, public).
+explorerApi: https://api.ergoplatform.com
+explorerUi: https://explorer.ergoplatform.com
+languages:
+  en: English
+  es: Español
+  de: Deutsch
+  it: Italiano
+  pl: Polski
+  pt: Português
+  sk: Slovenčina
+  zh: 中文
+  hu: Magyar
+  ru: Русский
+  id: Indonesia
+  tr: Türkçe

@@ -1,0 +1,78 @@
+# Community posts
+
+Members of the Ergo community can publish articles and announcements on the site. A post is not uploaded to the website: it is stored in a token that the author mints into their own wallet, and the site reads it from the Ergo blockchain.
+
+## Who can publish
+
+Only wallets that hold an **Ergo Platform Community token**. Each token is unique (one token per member), and the list of valid token ids is `tokens.json` in this folder.
+
+### Add a member
+
+1. Mint a token with amount 1 for that member (any name, for example "Ergo Platform Community #12") and send it to them.
+2. Add its id to `tokens.json` in a pull request:
+
+```json
+{
+  "tokens": [
+    { "id": "<64 character token id>", "name": "Display name of the member", "note": "optional, not shown" }
+  ]
+}
+```
+
+### Revoke a member
+
+Remove their entry from `tokens.json`. All their posts disappear from the site after the next build.
+
+### Hide a single post
+
+Add the post's token id to `blocklist.json`:
+
+```json
+{ "articles": ["<token id of the post>"] }
+```
+
+## The rules the site checks
+
+A post is shown only if all of these hold:
+
+1. The transaction that minted the post token **spent** a box holding a token listed in `tokens.json`, and returned that token to the same address the post went to. This is the proof of authorship. Simply sending a look-alike token to a member's wallet does not get it published.
+2. Output 0 of that transaction holds exactly one unit of the newly minted token, in the format below.
+3. The post token still exists. Burning it unpublishes the post.
+4. The post is not in `blocklist.json`.
+
+## How much text fits
+
+An Ergo box can hold 4,096 bytes. The text is compressed, the first part goes into the post's own box, and anything longer is spread over extra boxes in the same transaction. The site accepts up to 40,000 bytes of compressed text per post, which is roughly 15,000 to 20,000 words of ordinary prose. Pictures are not stored on chain: link to them with an `https://` address.
+
+Cost: the normal 0.0011 ERG network fee. Each box also holds 0.002 ERG, which stays in the author's wallet.
+
+## On-chain format ("EPC 1")
+
+Transaction outputs:
+
+| Output | Holds | Registers |
+|---|---|---|
+| 0 | 1 unit of the new post token | R4 name `EPC: <title>`, R5 summary, R6 `0`, R7 details (JSON), R8 first part of the text |
+| 1 | the community token, returned | none |
+| 2 … | nothing but ERG | R4 next part of the text |
+
+All registers are `Coll[Byte]`. R4 to R6 follow EIP-4, so wallets show the post as a normal token with a name and description.
+
+R7 details:
+
+```json
+{ "epc": 1, "kind": "article", "title": "Full title", "lang": "en", "enc": "deflate", "size": 12345, "parts": 2, "sha256": "…", "image": "https://…" }
+```
+
+- `kind`: `article` or `announcement`
+- `enc`: `deflate` (raw DEFLATE) or `plain`; the text itself is UTF-8 markdown
+- `size`: length of the text before compression
+- `parts`: number of text parts (R8 of output 0, then R4 of outputs 2, 3, …)
+- `sha256`: hash of the joined parts, checked before display
+- `image`: optional cover picture
+
+The extra boxes may be spent later; the site reads the text from the minting transaction, which stays in the chain's history.
+
+## Safety
+
+Text from the blockchain is untrusted. It is rendered as markdown with raw HTML switched off, then sanitised; links open in a new tab with `nofollow`; only `https://` pictures are shown; and the pages carry a content security policy that forbids inline scripts and third-party scripts.

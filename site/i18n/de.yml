@@ -1,0 +1,50 @@
+# Menu, footer and button labels for "de". Page text lives in content/de/.
+h_wallets: WALLETS
+h_exchanges: BÖRSEN
+h_roadmap: ROADMAP
+h_blog: BLOG
+h_documentation: DOKUMENTATION
+h_sigmaverse: SIGMAVERSE
+h_ergoblockchain: ERGOBLOCKCHAIN
+h_community: COMMUNITY
+h_get_erg: HOL DIR ERG
+h_discover: ENTDECKEN
+h_ecosystem: ÖKOSYSTEM
+f_team_ergoplatform_org: team@ergoplatform.org
+f_community: COMMUNITY
+f_join_our_channels: Trete unseren Kanälen bei
+f_sigmanauts: Sigmanauten
+f_contribute_to_ergo: Bei Ergo mitmachen
+f_hall_of_fame: Hall of Fame
+f_ergo_foundation: Ergo Foundation
+f_get_erg: HOL DIR ERG
+f_mining: Minen
+f_mining_calculator: Mining Rechner
+f_wallets: Wallets
+f_exchanges: Exchanges/Börsen
+f_discover: ENTDECKEN
+f_discover_erg: ENTDECKE ERG
+f_grants_bounties: Förderungen & Prämien
+f_faq: FAQ
+f_explore: Explorer
+f_documents: Dokumente
+f_ecosystem: ÖKOSYSTEM
+f_dapps: DApps
+f_roadmap: Roadmap
+f_wiki: Wiki
+f_our_favorites: UNSERE FAVORITEN
+f_real_life_ergo: Ergo im echten Leben
+f_blog: BLOG
+f_news: NEWS
+f_privacy_policy: Datenschutzhinweise
+f_legal: Rechtliches
+h_articles: COMMUNITY POSTS
+edit_page: Edit this page on GitHub
+read_more: Read more
+back_to_blog: Back to all posts
+no_posts: No posts yet.
+news: NEWS
+blog: BLOG
+posts_by_tag: Posts tagged
+open_menu: Open menu
+theme: Switch light / dark
