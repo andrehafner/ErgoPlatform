@@ -85,10 +85,19 @@ function mobileMenu(lang, alternates) {
 function footerList(lang, items) {
   return `<ul class="hidden md:block">${items.slice(0, 5).map(p => `<li class="mb-4"><a href="${esc(p.url || `/${lang}/news/`)}"><span class="text-black dark:text-gray-300 cursor-pointer x-clamp">${esc(truncate(p.title, 60))}</span></a></li>`).join('')}</ul>`;
 }
+// list of exchanges on the Get ERG page, from site/data/exchanges.yml
+function exchangesBlock(lang) {
+  const list = (yaml.load(read('site/data/exchanges.yml')) || {}).exchanges || [];
+  const tags = []; for (const e of list) for (const tg of e.tags || []) if (!tags.includes(tg)) tags.push(tg);
+  const btn = (v, label, on) => `<button type="button" data-ex-filter="${esc(v)}" aria-pressed="${on ? 'true' : 'false'}">${esc(label)}</button>`;
+  return `<div class="x-ex"><p class="x-ex-filters">${btn('', t(lang, 'g_exchanges_all'), true)}${tags.map(tg => btn(tg, tg)).join('')}</p>
+  <div class="x-ex-grid">${list.map(e => `<a class="x-ex-card" href="${esc(e.url)}" target="_blank" rel="noopener noreferrer nofollow" data-ex-tags="${esc((e.tags || []).join('|'))}"><b>${esc(e.name)}</b><span class="x-ex-tags">${(e.tags || []).map(tg => `<i>${esc(tg)}</i>`).join('')}</span></a>`).join('')}</div></div>`;
+}
 function fill(html, ctx) {
   // {{svg name}}  {{t key}}  {{lang}}  and named blocks
   return html.replace(/\{\{\s*([a-z-]+)(?:\s+([^}\s]+))?\s*\}\}/g, (m, name, arg) => {
     if (name === 'svg') return svg(arg);
+    if (name === 'exchanges') return exchangesBlock(ctx.lang);
     if (name === 'partial') return exists(`site/partials/${arg}.html`) ? fill(partial(arg), ctx) : m;
     if (name === 't') return t(ctx.lang, arg);
     if (name === 'lang') return ctx.lang;

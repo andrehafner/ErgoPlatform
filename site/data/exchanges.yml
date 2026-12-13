@@ -1,0 +1,87 @@
+# Exchanges shown on the Get ERG page, in this order.
+# To add one, copy an entry. To remove one, delete its three lines.
+exchanges:
+  - name: KuCoin
+    url: "https://trade.kucoin.com/ERG-USDT"
+    tags: [Asia, Europe, CEX]
+  - name: Gate
+    url: "https://www.gate.io/trade/ERG_USDT"
+    tags: [Asia, Europe, CEX]
+  - name: Bitpanda
+    url: "https://web.bitpanda.com/asset/2996"
+    tags: [Europe, Fiat]
+  - name: CoinEx
+    url: "https://www.coinex.com/exchange?currency=usdt&dest=erg"
+    tags: [Europe, Asia, CEX]
+  - name: Bitrue
+    url: "https://www.bitrue.com/trade/erg_usdt"
+    tags: [Europe, CEX]
+  - name: CoinDCX
+    url: "https://coindcx.com/trade/ERGUSDT"
+    tags: [India, CEX]
+  - name: SimpleSwap
+    url: "https://simpleswap.io/coins/ergo"
+    tags: [No KYC, Swap]
+  - name: Banxa
+    url: "https://checkout.banxa.com/"
+    tags: [USA, Europe, Asia, Fiat]
+  - name: MEXC
+    url: "https://www.mexc.com/exchange/ERG_USDT"
+    tags: [Asia, Europe, CEX]
+  - name: Bit2Me
+    url: "https://bit2me.com/buy-ergo"
+    tags: [Europe]
+  - name: SwapSpace
+    url: "https://swapspace.co/?to=erg&toNetwork=erg&from=eth&fromNetwork=eth&amount=1"
+    tags: [No KYC, Swap]
+  - name: LetsExchange
+    url: "https://letsexchange.io/"
+    tags: [Swap, USA, No KYC]
+  - name: TradeOgre
+    url: "https://tradeogre.com/exchange/BTC-ERG"
+    tags: [No KYC, CEX]
+  - name: Changelly
+    url: "https://changelly.com/exchange/erg"
+    tags: [Swap]
+  - name: FMFW
+    url: "https://fmfw.io/erg-to-btc"
+    tags: [CEX]
+  - name: Changelly PRO
+    url: "https://pro.changelly.com/erg-to-usdt"
+    tags: [CEX]
+  - name: ChangeNOW
+    url: "https://changenow.io/?from=btc&to=erg"
+    tags: [No KYC, Swap]
+  - name: SevenSeas
+    url: "https://www.sevenseas.exchange/market/ERG-USDT"
+    tags: [No KYC, CEX]
+  - name: StealthEX
+    url: "https://stealthex.io/?to=erg"
+    tags: [No KYC, Swap]
+  - name: PancakeSwap
+    url: "https://pancakeswap.finance/swap?inputCurrency=BNB&outputCurrency=0xe0E8a04242f35b95DC64b07E0eAe23A8e43A78e4"
+    tags: [rsERG, DEX]
+  - name: Swop
+    url: "https://swop.fi/info/3PGVJvV8Ep1u7qMkvUs1DYhRyfvArdRbMsD"
+    tags: [DEX]
+  - name: Splash
+    url: "https://app.splash.trade/04b95368393c821f180deee8229fbd941baaf9bd748ebcdbf7adbb147273455247-ADA"
+    tags: [rsERG, DEX]
+  - name: Uniswap
+    url: "https://dexscreener.com/ethereum/0x85bb44d0a6f2a5844975ef19149d9c4b0bb77b7d"
+    tags: [rsERG, DEX]
+  - name: Spectrum
+    url: "https://app.spectrum.fi/ergo/swap"
+    tags: [DEX]
+  - name: ProBit
+    url: "https://www.probit.com/app/exchange/ERG-USDT"
+    tags: []
+  - name: NonKYC
+    url: "https://nonkyc.io/post/new_listing_ergo_erg"
+    tags: [No KYC, CEX]
+  - name: Xeggex
+    url: "https://xeggex.com/market/ERG_USDT"
+    tags: [No KYC]
+  - name: BitMart
+    url: "https://www.bitmart.com/trade/en-US?symbol=ERG_USDT&layout=basic"
+    tags: []
