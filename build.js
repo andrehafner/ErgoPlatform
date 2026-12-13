@@ -23,6 +23,10 @@ const partial = n => read(`site/partials/${n}.html`);
 const svgCache = {};
 const svg = n => svgCache[n] || (svgCache[n] = exists(`site/svg/${n}.svg`) ? read(`site/svg/${n}.svg`).trim() : `<!-- missing svg ${esc(n)} -->`);
 
+// Adds ?v=<hash> to a CSS/JS address, so browsers and Cloudflare fetch the new file whenever it changes.
+const verCache = {};
+const asset = u => { if (!(u in verCache)) verCache[u] = exists('static' + u) ? `${u}?v=${require('crypto').createHash('sha1').update(fs.readFileSync(path.join(ROOT, 'static' + u))).digest('hex').slice(0, 10)}` : u; return verCache[u]; };
+
 // ---------- content loading ----------
 function parse(file) {
   const text = read(file).replace(/\r\n/g, '\n');
@@ -153,9 +157,9 @@ ${Object.entries(alt).map(([l, u]) => `<link rel="alternate" hreflang="${l}" hre
 <meta property="og:url" content="${esc(canonical)}">
 <meta property="og:type" content="website">
 ${image ? `<meta property="og:image" content="${esc(image.startsWith('/') ? site.baseUrl + image : image)}">\n<meta name="twitter:card" content="summary_large_image">\n` : ''}<link rel="icon" href="/favicon.ico">
-<script src="/js/theme.js"></script>
-<link rel="stylesheet" href="/css/site.css">
-<link rel="stylesheet" href="/css/extra.css">
+<script src="${asset('/js/theme.js')}"></script>
+<link rel="stylesheet" href="${asset('/css/site.css')}">
+<link rel="stylesheet" href="${asset('/css/extra.css')}">
 </head>
 <body data-lang="${lang}" data-explorer-api="${esc(site.explorerApi)}" data-explorer-ui="${esc(site.explorerUi)}">
 <div id="__next"><div class="${esc(wrap || '')}">
@@ -170,8 +174,8 @@ ${fill(content, ctx)}
 ${fill(partial('footer'), ctx)}
 </main>
 </div></div>
-<script src="/js/site.js" defer></script>
-${scripts.map(s => `<script src="${esc(s)}" defer></script>`).join('\n')}
+<script src="${asset('/js/site.js')}" defer></script>
+${scripts.map(s => `<script src="${esc(asset(s))}" defer></script>`).join('\n')}
 </body>
 </html>
 `;
