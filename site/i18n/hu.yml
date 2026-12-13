@@ -15,8 +15,6 @@ f_community: KÖZÖSSÉG
 f_join_our_channels: Csatlakozz csatornáinkhoz
 f_sigmanauts: Sigmanauták
 f_contribute_to_ergo: Hozzájárulás Ergo-hoz
-f_hall_of_fame: Hírességek Csarnoka
-f_ergo_foundation: Ergo Alapítvány
 f_get_erg: SZEREZZ ERG-ET
 f_mining: BÁNYÁSZAT
 f_mining_calculator: BÁNYÁSZ KALKULÁTOR
@@ -25,15 +23,11 @@ f_exchanges: Tőzsdék
 f_discover: FELFEDEZÉS
 f_discover_erg: FEDEZD FEL AZ ERG-T
 f_grants_bounties: Adományok & Jutalmak
-f_faq: GYIK
 f_explore: Felfedezés
 f_documents: Dokumentumok
 f_ecosystem: ÖKOSZISZTÉMA
 f_dapps: DAppok
-f_roadmap: Ütemterv
 f_wiki: Wiki
-f_our_favorites: KEDVENCEINK
-f_real_life_ergo: Ergo a való életben
 f_blog: BLOG
 f_news: HÍREK
 f_privacy_policy: Adatvédelmi nyilatkozat

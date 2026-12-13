@@ -98,13 +98,6 @@ wrap: overflow-hidden
           </dt>
           <dd class="mt-2 ml-16 text-base text-gray-500 dark:text-white">Visit the <a class="text-red-500 dark:text-red-500" href="https://discord.gg/ergo-platform-668903786361651200" target="_blank" rel="noreferrer">Ergo Discord</a> or <a class="text-red-500 dark:text-red-500" href="https://t.me/ergoplatform" target="_blank" rel="noreferrer">Telegram</a> support group to get help.</dd>
         </div>
-        <div class="relative">
-          <dt>
-            <div class="absolute flex items-center justify-center h-12 w-12 rounded-md bg-red-500 text-white">{{svg art-9b475fa9}}</div>
-            <p class="ml-16 text-lg leading-6 font-medium text-gray-900">Ergo Foundation backed</p>
-          </dt>
-          <dd class="mt-2 ml-16 text-base text-gray-500"><a class="text-red-500 dark:text-red-500" href="https://ergoplatform.org/en/blog/2021-07-29-ergo-for-android-released/" target="_blank" rel="noreferrer">The wallet started as a community developer project and is now backed by Ergo Foundation.</a></dd>
-        </div>
       </dl>
     </div>
   </div>

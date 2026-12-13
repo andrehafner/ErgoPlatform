@@ -70,7 +70,7 @@ backdrop: home
               <div class="flex">
                 <div class="mx-16 flex-grow" style="min-height: 120px;">
                   <p class="font-vinila-extended leading-none text-[28px]">95.57% <br>Public Allocation</p>
-                  <p class="font-body-2-regular text-black dark:text-white mt-3 text-[16px]">Ergo is a community-driven project that went live in 2019 with a distribution unparalleled by any other smart-contract platform, with 4.43% of funds allocated to Ergo Foundation Treasury, underscoring our commitment to fostering a robust and decentralised ecosystem. <br><a href="https://docs.ergoplatform.com/mining/emission/" class="text-black dark:text-white font-bold">Read More: A Fair Start</a></p>
+                  <p class="font-body-2-regular text-black dark:text-white mt-3 text-[16px]">Ergo is a community-driven project that went live in 2019 with a distribution unparalleled by any other smart-contract platform, with 4.43% of funds allocated to ecosystem development, underscoring our commitment to fostering a robust and decentralised ecosystem. <br><a href="https://docs.ergoplatform.com/mining/emission/" class="text-black dark:text-white font-bold">Read More: A Fair Start</a></p>
                 </div>
               </div>
             </div>
@@ -79,7 +79,7 @@ backdrop: home
                 <div class="item w-1/3">{{svg art-daea464c}}</div>
                 <div class="item w-2/3">
                   <h2 class="leading-tight text-[96px]">A Fair Start</h2>
-                  <p class="max-w-lg text-black dark:text-white mt-6">Ergo is a community-driven project that went live in 2019 with a distribution unparalleled by any other smart-contract platform, with 4.43% of funds allocated to Ergo Foundation Treasury, underscoring our commitment to fostering a robust and decentralised ecosystem. <br><a href="https://docs.ergoplatform.com/mining/emission/" class="text-black dark:text-white font-bold">Read More: A Fair Start</a></p>
+                  <p class="max-w-lg text-black dark:text-white mt-6">Ergo is a community-driven project that went live in 2019 with a distribution unparalleled by any other smart-contract platform, with 4.43% of funds allocated to ecosystem development, underscoring our commitment to fostering a robust and decentralised ecosystem. <br><a href="https://docs.ergoplatform.com/mining/emission/" class="text-black dark:text-white font-bold">Read More: A Fair Start</a></p>
                   <p class="font-vinila-extended leading-none text-[56px] mt-12">95.57% <br>Public Allocation</p>
                 </div>
               </div>
@@ -194,7 +194,7 @@ backdrop: home
                 <div>Ergo memberikan dukungan unggul untuk perjanjian keuangan dunia nyata. Ergo dapat mendukung dApps serbaguna yang berjalan secara dapat diprediksi, dengan biaya yang diketahui, dan tidak memiliki bahaya dari fungsionalitas yang tidak terbatas. Kontrak pintar Ergo memungkinkan kita untuk melaksanakan berbagai tugas dan dapat menjadi Turing lengkap, tetapi kita selalu tahu sebelumnya berapa biaya kode tersebut dan apakah akan berjalan dengan sukses.</div>
               </div>
               <div class="mt-4 text-black dark:text-white max-w-xs lg:max-w-sm">
-                <div class="mt-8 sm:mt-10 lg:mt-16 lg:-ml-2"><a class="py-1 px-4 inline-flex items-center whitespace-nowrap btn rounded-full font-vinila-extended text-[14px] md:text-[16px] shadow-sm transition-transform duration-200 hover:scale-110 bg-transparent text-black  dark:text-brand-orange underline" target="_blank" rel="noopener noreferrer" href="/{{lang}}/discover/#FAQ"><span class="leading-none">JELAJAHI</span><span class="w-5 h-5 ml-2 flex items-center">
+                <div class="mt-8 sm:mt-10 lg:mt-16 lg:-ml-2"><a class="py-1 px-4 inline-flex items-center whitespace-nowrap btn rounded-full font-vinila-extended text-[14px] md:text-[16px] shadow-sm transition-transform duration-200 hover:scale-110 bg-transparent text-black  dark:text-brand-orange underline" target="_blank" rel="noopener noreferrer" href="/{{lang}}/discover/"><span class="leading-none">JELAJAHI</span><span class="w-5 h-5 ml-2 flex items-center">
                       <svg width="18" height="16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 8h16M10 1l7 7-7 7" stroke="#FF5E18" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
                     </span></a></div>
               </div>

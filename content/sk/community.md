@@ -22,7 +22,7 @@ wrap: relative overflow-hidden
             <p>Your community wiki. Contribute in any language!</p>
           </div>
         </div>
-      </a><a target="_blank" rel="noopener noreferrer" href="https://www.reddit.com/r/ergonauts/comments/u22yc9/ecosystem_subreddits/">
+      </a>{{partial card-community-posts}}<a target="_blank" rel="noopener noreferrer" href="https://www.reddit.com/r/ergonauts/comments/u22yc9/ecosystem_subreddits/">
         <div class="rounded-xl px-9 py-8 card-bg dark:border-brand-orange border relative z-10">
           <div class="w-56 h-28">
             <div class="flex mb-4"><span class="mt-auto mb-auto">{{svg ergo-platform-reddit-3d8af483}}</span><span class="mt-auto mb-auto ml-3">
@@ -153,23 +153,6 @@ wrap: relative overflow-hidden
           </div>
         </form>
       </div>
-    </div>
-  </div>
-</div>
-<div class="min-h-[440px]"></div>
-<div class="min-h-[560px]"></div>
-<div class="min-h-[520px]">
-  <div id="Foundation" class="max-w-[1300px] mx-auto p-4 relative z-10">
-    <p class="font-vinila-extended-bold text-[40px] md:text-[80px] mb-8">Our Mission</p>
-    <div class="md:mx-auto md:w-[758px]">
-      <p class="mb-8 text-[#666666] dark:text-[#666666] font-bold md:text-[24px] md:max-w-3xl">Ergo Foundation is committed to organic and non-breaking development of Ergo Platform protocol.</p><a class="py-1 px-4 inline-flex items-center whitespace-nowrap btn rounded-full font-vinila-extended text-[14px] md:text-[16px] shadow-sm transition-transform duration-200 hover:scale-110 bg-transparent text-brand-orange dark:text-white  -ml-4 mb-8 underline" target="_blank" rel="noopener noreferrer" href="https://twitter.com/ergofoundation"><span class="leading-none">REACH US ON TWITTER</span><span class="w-5 h-5 ml-2 flex items-center">
-          <svg width="18" height="16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 8h16M10 1l7 7-7 7" stroke="#FF5E18" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
-        </span></a><br><a class="py-1 px-4 inline-flex items-center whitespace-nowrap btn rounded-full font-vinila-extended text-[14px] md:text-[16px] shadow-sm transition-transform duration-200 hover:scale-110 bg-transparent text-brand-orange dark:text-white  -ml-4 mb-8 underline" target="_self" href="/{{lang}}/blog/emission/"><span class="leading-none">EMISSION AND TOKENOMICS</span><span class="w-5 h-5 ml-2 flex items-center">
-          <svg width="18" height="16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 8h16M10 1l7 7-7 7" stroke="#FF5E18" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
-        </span></a><br><a class="py-1 px-4 inline-flex items-center whitespace-nowrap btn rounded-full font-vinila-extended text-[14px] md:text-[16px] shadow-sm transition-transform duration-200 hover:scale-110 bg-transparent text-brand-orange dark:text-white  -ml-4 mb-8 underline" target="_self" href="/{{lang}}/blog/ergo-foundation/"><span class="leading-none">THE ERGO FOUNDATION</span><span class="w-5 h-5 ml-2 flex items-center">
-          <svg width="18" height="16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 8h16M10 1l7 7-7 7" stroke="#FF5E18" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
-        </span></a>
-      <p class="text-[#666666] dark:text-[#666666] md:text-[16px] md:max-w-3xl">The Ergo Foundation is committed to make efforts to maximize the number of valuable ecosystem developments done in an open-source way with the least permissive license possible.</p>
     </div>
   </div>
 </div>

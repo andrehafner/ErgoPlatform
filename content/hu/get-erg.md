@@ -42,7 +42,7 @@ wrap: overflow-hidden
     </div>
     <div class="my-auto">
       <p class="font-roboto font-bold text-[14px] lg:text-[16px] text-[#666666] dark:text-[#666666]">Az online pénztárcák segítenek megőrizni digitális pénzed biztonságát, privátját és irányításod alatt tartani.</p><br>
-      <p class="font-roboto text-[14px] lg:text-[16px] text-[#666666] dark:text-[#666666]">Felhívjuk figyelmedet, hogy a pénztárcák nem az Ergo Foundation által támogatott fejlesztések, és adataid védelme a szolgáltatók felelőssége. Az itt található információkat pusztán tájékoztató jelleggel közöljük, és nem minősülnek ajánlásnak.</p><br>
+      <p class="font-roboto text-[14px] lg:text-[16px] text-[#666666] dark:text-[#666666]">Felhívjuk figyelmedet, hogy a pénztárcák nem az Ergo Platform által támogatott fejlesztések, és adataid védelme a szolgáltatók felelőssége. Az itt található információkat pusztán tájékoztató jelleggel közöljük, és nem minősülnek ajánlásnak.</p><br>
       <p class="font-roboto text-[14px] lg:text-[16px] text-[#666666] dark:text-[#666666]"><a class="py-1 px-4 inline-flex items-center whitespace-nowrap btn rounded-full font-vinila-extended text-[14px] md:text-[16px] shadow-sm transition-transform duration-200 hover:scale-110 bg-transparent text-brand-orange dark:text-white  -ml-4 mb-8 underline" target="_self" href="/{{lang}}/category/Tooling/"><span class="leading-none">BEÁLLÍTÁSI ÚTMUTATÓK</span><span class="w-5 h-5 ml-2 flex items-center">
             <svg width="18" height="16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 8h16M10 1l7 7-7 7" stroke="#FF5E18" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
           </span></a></p>
@@ -132,6 +132,7 @@ wrap: overflow-hidden
     <div class="flex felx-row h-16 border-b-[1px] border-x-[1px] border-[#585858] rounded-b-3xl lg:border-0"></div>
   </div>
 </div>
+{{partial section-exchanges}}
 <div id="Mining" class="max-w-[1300px] mx-auto py-12 px-4 lg:py-16 lg:px-4 flex flex-col lg:flex-row relative z-10">
   <div class="lg:w-1/2">
     <h1 class="font-vinila-extended text-bold text-[48px] lg:text-[120px]">Bányászat</h1>
