@@ -109,3 +109,6 @@ h1.x-title { font-size: clamp(48px, 9vw, 96px) !important; line-height: 1 !impor
 .x-prose h1 { font-size: 30px !important; line-height: 1.2 !important; }
 .x-prose h2 { font-size: 25px !important; line-height: 1.25 !important; }
 .x-card h2 { font-size: 20px !important; line-height: 1.25 !important; }
+
+/* keep decorative backdrops from adding empty scroll space below the footer */
+#__next > div { position: relative; overflow: clip; }

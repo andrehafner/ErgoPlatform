@@ -70,7 +70,7 @@ backdrop: home
               <div class="flex">
                 <div class="mx-16 flex-grow" style="min-height: 120px;">
                   <p class="font-vinila-extended leading-none text-[28px]">%95.57 <br> Halka Tahsis</p>
-                  <p class="font-body-2-regular text-black dark:text-white mt-3 text-[16px]">Ergo, 2019'da başka hiçbir akıllı sözleşme platformuna benzemeyen bir dağıtımla hayata geçirilen, topluluk odaklı bir projedir; fonların %4,43'ü Ergo Vakfı Hazinesine tahsis edilmiş olup, sağlam ve merkezi olmayan bir ekosistemi teşvik etme kararlılığımızın altını çizmektedir.</p>
+                  <p class="font-body-2-regular text-black dark:text-white mt-3 text-[16px]">Ergo, 2019'da başka hiçbir akıllı sözleşme platformuna benzemeyen bir dağıtımla hayata geçirilen, topluluk odaklı bir projedir; fonların %4,43'ü ekosistemin geliştirilmesine ayrılmış olup, sağlam ve merkezi olmayan bir ekosistemi teşvik etme kararlılığımızın altını çizmektedir.</p>
                 </div>
               </div>
             </div>
@@ -79,7 +79,7 @@ backdrop: home
                 <div class="item w-1/3">{{svg art-daea464c}}</div>
                 <div class="item w-2/3">
                   <h2 class="leading-tight text-[96px]">Adil Bir Başlangıç</h2>
-                  <p class="max-w-lg text-black dark:text-white mt-6">Ergo, 2019'da başka hiçbir akıllı sözleşme platformuna benzemeyen bir dağıtımla hayata geçirilen, topluluk odaklı bir projedir; fonların %4,43'ü Ergo Vakfı Hazinesine tahsis edilmiş olup, sağlam ve merkezi olmayan bir ekosistemi teşvik etme kararlılığımızın altını çizmektedir.</p>
+                  <p class="max-w-lg text-black dark:text-white mt-6">Ergo, 2019'da başka hiçbir akıllı sözleşme platformuna benzemeyen bir dağıtımla hayata geçirilen, topluluk odaklı bir projedir; fonların %4,43'ü ekosistemin geliştirilmesine ayrılmış olup, sağlam ve merkezi olmayan bir ekosistemi teşvik etme kararlılığımızın altını çizmektedir.</p>
                   <p class="font-vinila-extended leading-none text-[56px] mt-12">%95.57 <br> Halka Tahsis</p>
                 </div>
               </div>
@@ -194,7 +194,7 @@ backdrop: home
                 <div>Ergo, gerçek dünya finansal anlaşmaları için üstün destek sağlar. Ergo, tahmin edilebilir bir şekilde çalışan çok yönlü dApp'leri destekler, belirli maliyetlere sahiptir ve sınırsız işlevselliğin hiçbir tehlikesi yoktur. Ergo'nun akıllı sözleşmeleri geniş kapsamlı görevleri yürütmemize izin verir ve Turing tamamlanabilir, ancak her zaman önceden ne kadar mal olacağını ve başarılı bir şekilde çalışıp çalışmayacağını biliriz.</div>
               </div>
               <div class="mt-4 text-black dark:text-white max-w-xs lg:max-w-sm">
-                <div class="mt-8 sm:mt-10 lg:mt-16 lg:-ml-2"><a class="py-1 px-4 inline-flex items-center whitespace-nowrap btn rounded-full font-vinila-extended text-[14px] md:text-[16px] shadow-sm transition-transform duration-200 hover:scale-110 bg-transparent text-black  dark:text-brand-orange underline" target="_blank" rel="noopener noreferrer" href="/{{lang}}/discover/#FAQ"><span class="leading-none">KEŞFET</span><span class="w-5 h-5 ml-2 flex items-center">
+                <div class="mt-8 sm:mt-10 lg:mt-16 lg:-ml-2"><a class="py-1 px-4 inline-flex items-center whitespace-nowrap btn rounded-full font-vinila-extended text-[14px] md:text-[16px] shadow-sm transition-transform duration-200 hover:scale-110 bg-transparent text-black  dark:text-brand-orange underline" target="_blank" rel="noopener noreferrer" href="/{{lang}}/discover/"><span class="leading-none">KEŞFET</span><span class="w-5 h-5 ml-2 flex items-center">
                       <svg width="18" height="16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 8h16M10 1l7 7-7 7" stroke="#FF5E18" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
                     </span></a></div>
               </div>

@@ -194,7 +194,7 @@ backdrop: home
                 <div>Ergo为现实世界的金融协议提供卓越的支持。Ergo可以支持以已知成本可预测地运行的多功能dApp，且没有任何功能不受限制的危险。Ergo的智能合约允许我们执行各种各样的任务，且可以是图灵完备的，但我们总是提前知道代码的成本是多少以及它是否会成功运行。</div>
               </div>
               <div class="mt-4 text-black dark:text-white max-w-xs lg:max-w-sm">
-                <div class="mt-8 sm:mt-10 lg:mt-16 lg:-ml-2"><a class="py-1 px-4 inline-flex items-center whitespace-nowrap btn rounded-full font-vinila-extended text-[14px] md:text-[16px] shadow-sm transition-transform duration-200 hover:scale-110 bg-transparent text-black  dark:text-brand-orange underline" target="_blank" rel="noopener noreferrer" href="/{{lang}}/discover/#FAQ"><span class="leading-none">探索</span><span class="w-5 h-5 ml-2 flex items-center">
+                <div class="mt-8 sm:mt-10 lg:mt-16 lg:-ml-2"><a class="py-1 px-4 inline-flex items-center whitespace-nowrap btn rounded-full font-vinila-extended text-[14px] md:text-[16px] shadow-sm transition-transform duration-200 hover:scale-110 bg-transparent text-black  dark:text-brand-orange underline" target="_blank" rel="noopener noreferrer" href="/{{lang}}/discover/"><span class="leading-none">探索</span><span class="w-5 h-5 ml-2 flex items-center">
                       <svg width="18" height="16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 8h16M10 1l7 7-7 7" stroke="#FF5E18" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
                     </span></a></div>
               </div>

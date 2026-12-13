@@ -12,6 +12,7 @@ backdrop: ecosystem
     <img alt="3D Ergo Logo" loading="lazy" width="1100" height="1100" src="/assets/ecosystem-light.png">
   </div>
 </div>
+{{partial section-dapps}}
 <div id="Wiki" class="max-w-[1300px] mx-auto p-4 relative z-10">
   <div class="hidden md:block">
     <div class="flex flex-row mb-10">

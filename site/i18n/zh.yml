@@ -15,8 +15,6 @@ f_community: 社区
 f_join_our_channels: 加入我们的频道
 f_sigmanauts: Sigmanaut
 f_contribute_to_ergo: 为Ergo做贡献
-f_hall_of_fame: 名人堂
-f_ergo_foundation: Ergo基金会
 f_get_erg: 获取ERG
 f_mining: 挖矿
 f_mining_calculator: 挖矿计算器
@@ -25,15 +23,11 @@ f_exchanges: 交易所
 f_discover: 发现
 f_discover_erg: 发现 ERG
 f_grants_bounties: 补助金&赏金
-f_faq: 常见问答
 f_explore: 探索
 f_documents: 文档
 f_ecosystem: 生态系统
 f_dapps: 去中心化应用
-f_roadmap: 路线图
 f_wiki: 维基
-f_our_favorites: 我们的最爱
-f_real_life_ergo: 现实生活中的 Ergo
 f_blog: 博客
 f_news: 新闻
 f_privacy_policy: 隐私政策

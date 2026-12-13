@@ -15,8 +15,6 @@ f_community: COMMUNITY
 f_join_our_channels: Trete unseren Kanälen bei
 f_sigmanauts: Sigmanauten
 f_contribute_to_ergo: Bei Ergo mitmachen
-f_hall_of_fame: Hall of Fame
-f_ergo_foundation: Ergo Foundation
 f_get_erg: HOL DIR ERG
 f_mining: Minen
 f_mining_calculator: Mining Rechner
@@ -25,15 +23,11 @@ f_exchanges: Exchanges/Börsen
 f_discover: ENTDECKEN
 f_discover_erg: ENTDECKE ERG
 f_grants_bounties: Förderungen & Prämien
-f_faq: FAQ
 f_explore: Explorer
 f_documents: Dokumente
 f_ecosystem: ÖKOSYSTEM
 f_dapps: DApps
-f_roadmap: Roadmap
 f_wiki: Wiki
-f_our_favorites: UNSERE FAVORITEN
-f_real_life_ergo: Ergo im echten Leben
 f_blog: BLOG
 f_news: NEWS
 f_privacy_policy: Datenschutzhinweise

@@ -132,6 +132,7 @@ wrap: overflow-hidden
     <div class="flex felx-row h-16 border-b-[1px] border-x-[1px] border-[#585858] rounded-b-3xl lg:border-0"></div>
   </div>
 </div>
+{{partial section-exchanges}}
 <div id="Mining" class="max-w-[1300px] mx-auto py-12 px-4 lg:py-16 lg:px-4 flex flex-col lg:flex-row relative z-10">
   <div class="lg:w-1/2">
     <h1 class="font-vinila-extended text-bold text-[48px] lg:text-[120px]">挖矿</h1>

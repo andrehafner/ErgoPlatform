@@ -194,7 +194,7 @@ backdrop: home
                 <div>Ergo zapewnia lepsze wsparcie dla rzeczywistych umów finansowych. Ergo obsługuje wszechstronne dAppy, które działają przewidywalnie, znanym kosztem i nie mają żadnego niebezpieczeństwa związanego z nieograniczoną funkcjonalnością. Smart kontrakty Ergo pozwalają nam wykonywać różnorodne zadania i mogą być zupełnie Turing complete, ale zawsze z góry wiemy, ile kosztuje kod i czy zostanie wykonany pomyślnie.</div>
               </div>
               <div class="mt-4 text-black dark:text-white max-w-xs lg:max-w-sm">
-                <div class="mt-8 sm:mt-10 lg:mt-16 lg:-ml-2"><a class="py-1 px-4 inline-flex items-center whitespace-nowrap btn rounded-full font-vinila-extended text-[14px] md:text-[16px] shadow-sm transition-transform duration-200 hover:scale-110 bg-transparent text-black  dark:text-brand-orange underline" target="_blank" rel="noopener noreferrer" href="/{{lang}}/discover/#FAQ"><span class="leading-none">POZNAJ</span><span class="w-5 h-5 ml-2 flex items-center">
+                <div class="mt-8 sm:mt-10 lg:mt-16 lg:-ml-2"><a class="py-1 px-4 inline-flex items-center whitespace-nowrap btn rounded-full font-vinila-extended text-[14px] md:text-[16px] shadow-sm transition-transform duration-200 hover:scale-110 bg-transparent text-black  dark:text-brand-orange underline" target="_blank" rel="noopener noreferrer" href="/{{lang}}/discover/"><span class="leading-none">POZNAJ</span><span class="w-5 h-5 ml-2 flex items-center">
                       <svg width="18" height="16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 8h16M10 1l7 7-7 7" stroke="#FF5E18" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
                     </span></a></div>
               </div>

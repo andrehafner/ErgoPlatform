@@ -78,7 +78,7 @@ function mobileMenu(lang, alternates) {
   const L = (href, key) => `<a href="${href}">${t(lang, key)}</a>`;
   return `<nav class="x-menu" data-menu hidden><div class="x-menu-inner">
   <div class="x-menu-main">${L(`/${lang}/community/`, 'h_community')}${L(`/${lang}/get-erg/`, 'h_get_erg')}${L(`/${lang}/discover/`, 'h_discover')}${L(`/${lang}/ecosystem/`, 'h_ecosystem')}${L(`/${lang}/blog/`, 'h_blog')}${L(`/${lang}/news/`, 'news')}${L(`/${lang}/articles/`, 'h_articles')}</div>
-  <div class="x-menu-sub">${L(`/${lang}/get-erg/#Wallets`, 'h_wallets')}${L(`/${lang}/get-erg/#Exchanges`, 'h_exchanges')}${L(`/${lang}/ecosystem/#Roadmap`, 'h_roadmap')}<a href="https://docs.ergoplatform.org/" target="_blank" rel="noreferrer">${t(lang, 'h_documentation')}</a><a href="https://sigmaverse.io/" target="_blank" rel="noreferrer">${t(lang, 'h_sigmaverse')}</a></div>
+  <div class="x-menu-sub">${L(`/${lang}/get-erg/#Wallets`, 'h_wallets')}${L(`/${lang}/get-erg/#Exchanges`, 'h_exchanges')}<a href="https://docs.ergoplatform.org/" target="_blank" rel="noreferrer">${t(lang, 'h_documentation')}</a><a href="https://sigmaverse.io/" target="_blank" rel="noreferrer">${t(lang, 'h_sigmaverse')}</a></div>
   <div class="x-menu-langs">${LANGS.map(l => `<a href="${alternates[l] || `/${l}/`}"${l === lang ? ' aria-current="true"' : ''}>${esc(site.languages[l])}</a>`).join('')}</div>
 </div></nav>`;
 }
@@ -89,6 +89,7 @@ function fill(html, ctx) {
   // {{svg name}}  {{t key}}  {{lang}}  and named blocks
   return html.replace(/\{\{\s*([a-z-]+)(?:\s+([^}\s]+))?\s*\}\}/g, (m, name, arg) => {
     if (name === 'svg') return svg(arg);
+    if (name === 'partial') return exists(`site/partials/${arg}.html`) ? fill(partial(arg), ctx) : m;
     if (name === 't') return t(ctx.lang, arg);
     if (name === 'lang') return ctx.lang;
     if (name === 'year') return String(new Date().getUTCFullYear());
