@@ -46,6 +46,7 @@ c_posts_title: Posts
 c_posts_text: Read and publish community articles stored on the Ergo blockchain.
 e_dapps_text: Explore the applications built on Ergo — DeFi, NFTs, tools, games and more — in Sigmaverse, the community-run directory of the ecosystem.
 e_dapps_cta: EXPLORE SIGMAVERSE
-g_exchanges_text: ERG is available across popular centralized and decentralized exchanges. Always check current listings before you trade.
+g_exchanges_text: ERG is available across centralized exchanges, swap services and DEXs. These are third-party services listed as a courtesy — check each one yourself before you trade.
 g_exchanges_cta: SEE ALL MARKETS ON COINGECKO
+g_exchanges_all: All
 h_articles_footer: Community Posts

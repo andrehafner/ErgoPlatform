@@ -47,6 +47,13 @@
     go(0);
   });
 
+  // exchanges: filter the cards by tag
+  on('[data-ex-filter]', 'click', function (e, btn) {
+    var box = btn.closest('.x-ex'), tag = btn.getAttribute('data-ex-filter');
+    box.querySelectorAll('[data-ex-filter]').forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+    box.querySelectorAll('[data-ex-tags]').forEach(function (c) { c.hidden = !!tag && c.getAttribute('data-ex-tags').split('|').indexOf(tag) < 0; });
+  });
+
   // "show more" on long lists
   doc.querySelectorAll('[data-paged]').forEach(function (grid) {
     var step = +grid.getAttribute('data-paged') || 12, shown = step, items = grid.children;

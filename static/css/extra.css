@@ -112,3 +112,19 @@ h1.x-title { font-size: clamp(48px, 9vw, 96px) !important; line-height: 1 !impor
 
 /* keep decorative backdrops from adding empty scroll space below the footer */
 #__next > div { position: relative; overflow: clip; }
+
+/* exchanges list (Get ERG) */
+.x-ex { margin-top: 24px; }
+.x-ex-filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+.x-ex-filters button { font-size: 14px; padding: 6px 16px; border: 1px solid var(--x-line); border-radius: 999px; color: var(--x-fg); background: transparent; cursor: pointer; }
+.x-ex-filters button:hover { border-color: var(--x-orange); }
+.x-ex-filters button[aria-pressed="true"] { background: var(--x-orange); border-color: var(--x-orange); color: #fff; }
+.x-ex-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 16px; }
+.x-ex-card { display: flex; flex-direction: column; gap: 10px; padding: 18px 20px; border: 1px solid var(--x-line); border-radius: 14px; background: var(--x-panel); color: var(--x-fg); transition: border-color .15s, transform .15s; }
+.x-ex-card:hover { border-color: var(--x-orange); transform: translateY(-2px); }
+.x-ex-card b { font-family: "Vinila Extended", sans-serif; font-size: 18px; }
+.x-ex-tags { display: flex; flex-wrap: wrap; gap: 6px; min-height: 22px; }
+.x-ex-tags i { font-style: normal; font-size: 11px; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--x-line); opacity: .8; }
+
+/* anchor jumps land below the sticky header */
+[id] { scroll-margin-top: 9.5em; }
