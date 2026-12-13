@@ -3,6 +3,7 @@ title: 'Ergohack VI Participants: Week One Overview'
 date: 2023-02-12T21:00:00.000Z
 slug: Ergohack-6-Participants-Week-One-Overview
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_25_1_e3e8fd205f.jpg
 tags:
   - Events
 ---

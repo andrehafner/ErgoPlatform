@@ -5,6 +5,7 @@ slug: Rosen-Bridge-Goes-Live-on-Mainnet
 subtitle: >-
   Extensive development on Ergo continues as Rosen Bridge has begun testing on mainnet, opening up
   cross-chain interoperability between Ergo and Cardano.
+blogPhoto: /img/uploads/News_blog_23_2_1_7d87b6376c.jpg
 tags:
   - Ecosystem
   - Announcements

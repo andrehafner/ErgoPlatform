@@ -3,6 +3,7 @@ title: 'Ergo Multisig Wallet: What is it and How to Create One?'
 date: 2022-11-28T21:00:00.000Z
 slug: Ergo-Multisig-Wallet-What-is-it-and-How-to-Create-One
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_14_2_394423cb5c.jpg
 tags:
   - Tooling
 ---

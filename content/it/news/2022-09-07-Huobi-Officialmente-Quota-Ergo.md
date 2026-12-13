@@ -7,6 +7,7 @@ subtitle: >-
   exchange di livello 1. Ad oggi, la Ergo Foundation è lieta di annunciare che l'exchange di
   criptovalute Huobi ha ufficialmente quotato Ergo per il trading. Secondo il loro annuncio, Huobi
   lancerà Ergo nella loro borsa con il seguente programma:
+blogPhoto: /img/uploads/News_blog_50_5_d2eb0d9c56.jpg
 tags:
   - news community
 ---

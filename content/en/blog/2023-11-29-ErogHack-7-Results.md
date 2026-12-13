@@ -3,6 +3,7 @@ title: ErogHack VII Results
 date: 2023-11-29T21:00:00.000Z
 slug: ErogHack-7-Results
 author: Ergo Platform
+blogPhoto: /img/uploads/news_blog_ergohack_results_e57aa8cf5f.jpg
 tags:
   - Events
 ---

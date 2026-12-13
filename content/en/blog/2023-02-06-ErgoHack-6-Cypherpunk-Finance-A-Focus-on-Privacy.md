@@ -3,6 +3,7 @@ title: 'ErgoHack VI Cypherpunk Finance: A Focus on Privacy'
 date: 2023-02-06T21:00:00.000Z
 slug: ErgoHack-6-Cypherpunk-Finance-A-Focus-on-Privacy
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_20_5_1_093512c3dd.jpg
 tags:
   - Events
 ---

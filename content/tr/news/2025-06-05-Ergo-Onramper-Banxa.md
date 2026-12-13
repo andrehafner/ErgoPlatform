@@ -2,6 +2,7 @@
 title: 'Ergo Onramper & Banxa Entegrasyonu: Fiat Erişimi ve Çıkış Yolları'
 date: 2025-06-05T13:00:00.000Z
 slug: Ergo-Onramper-Banxa
+blogPhoto: /img/uploads/ERGO_HACK_22_380d1bb7dd.jpg
 tags:
   - Announcements
 ---

@@ -8,6 +8,7 @@ subtitle: >-
   the Ergo token ($ERG). With this news, Ergonauts can now use Zelcore to interact with Ergo dApps
   and markets (such as NFT markets, Spectrum, ErgoPad and much more), as well as swap $FLUX and $ERG
   via the wallet’s Fusion feature.
+blogPhoto: /img/uploads/News_blog_50_4_a9650e46b7.jpg
 tags:
   - Announcements
 ---

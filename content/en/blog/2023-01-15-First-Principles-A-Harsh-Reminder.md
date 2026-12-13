@@ -3,6 +3,7 @@ title: 'First Principles: A Harsh Reminder'
 date: 2023-01-15T21:00:00.000Z
 slug: First-Principles-A-Harsh-Reminder
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_9_1_cda29266c0.jpg
 tags:
   - Basics
 ---

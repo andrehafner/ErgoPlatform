@@ -6,6 +6,7 @@ subtitle: >-
   The Ergo Foundation is pleased to announce that Flux will be adding a new parallel asset that will
   provide a bridge to the Ergo Platform. This bridge will bring the potential for cross-chain
   interaction with Ergo.
+blogPhoto: /img/uploads/0_LSGX_9_Uhbf2hy_Qr_Fm_37ad2f3f8e.jpg
 ---
 Flux has been building a decentralized computer network via cloud infrastructure, and adding Ergo will increase their number of parallel assets among other blockchains. 
 

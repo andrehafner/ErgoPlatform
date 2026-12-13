@@ -3,6 +3,7 @@ title: 'Babel Fees on Ergo: How-To Guide'
 date: 2022-11-24T21:00:00.000Z
 slug: Babel-Fees-on-Ergo-How-To-Guide
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_46_2_1_4ed8ed1bc8.jpg
 tags:
   - Tooling
   - Core

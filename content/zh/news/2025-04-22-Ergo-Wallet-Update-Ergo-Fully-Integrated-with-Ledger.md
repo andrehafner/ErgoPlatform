@@ -3,6 +3,7 @@ title: Ergo 钱包更新：Ergo 完全与 Ledger 集成
 date: 2025-04-22T21:00:00.000Z
 slug: Ergo-Wallet-Update-Ergo-Fully-Integrated-with-Ledger
 subtitle: Ergo 完全与 Ledger 集成
+blogPhoto: /img/uploads/blog_ergo_ledger_9ce5c9df3c.jpg
 tags:
   - Tooling
 ---

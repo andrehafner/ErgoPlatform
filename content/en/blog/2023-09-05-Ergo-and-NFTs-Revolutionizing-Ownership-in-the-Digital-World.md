@@ -3,6 +3,7 @@ title: 'Ergo and NFTs: Revolutionizing Ownership in the Digital World'
 date: 2023-09-05T21:00:00.000Z
 slug: Ergo-and-NFTs-Revolutionizing-Ownership-in-the-Digital-World
 author: Ergo Platform
+blogPhoto: /img/uploads/03_news_blog_Ergo_and_NF_Ts_2_8a294ddf14.jpg
 tags:
   - Basics
   - NFTs

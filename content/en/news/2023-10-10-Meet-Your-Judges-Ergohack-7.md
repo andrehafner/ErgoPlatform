@@ -2,6 +2,7 @@
 title: 'Meet Your Judges: Ergohack VII'
 date: 2023-10-10T21:00:00.000Z
 slug: Meet-Your-Judges-Ergohack-7
+blogPhoto: /img/uploads/new_ergohack_judges_08bedf949a.jpg
 tags:
   - Events
 ---

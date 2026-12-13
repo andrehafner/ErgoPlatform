@@ -2,6 +2,7 @@
 title: Banxa Fiat-Ramp Support Is Live
 date: 2025-10-22T21:00:00.000Z
 slug: Banxa-Fiat-Ramp-Support-Is-Live
+blogPhoto: /img/uploads/banxa_36d9217226.jpg
 tags:
   - Announcement
 ---

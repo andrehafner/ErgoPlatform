@@ -5,6 +5,7 @@ slug: Ergo-Crowdfund-Campaign-Promoting-Ergo-in-Partnership-with-Bitpanda
 subtitle: >-
   This raffle seeks to fundraise the marketing activities for the Ergo listing on Bitpanda GmbH, a
   leading European brokerage firm.
+blogPhoto: /img/uploads/ergo_news_blog_Bitpanda_11f5050677.jpg
 tags:
   - Announcements
 ---

@@ -3,6 +3,7 @@ title: Earning With The Rosen Bridge
 date: 2024-08-08T21:00:00.000Z
 slug: Earning-With-The-Rosen-Bridge
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_Earning_Rosen_Bridge_1_73083067d8.jpg
 tags:
   - Tutorials
   - Community

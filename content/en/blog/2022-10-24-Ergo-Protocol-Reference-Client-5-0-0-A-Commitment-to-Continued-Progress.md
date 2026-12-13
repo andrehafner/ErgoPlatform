@@ -3,6 +3,7 @@ title: 'Ergo Protocol Reference Client 5.0.0: A Commitment to Continued Progress
 date: 2022-10-24T21:00:00.000Z
 slug: Ergo-Protocol-Reference-Client-5-0-0-A-Commitment-to-Continued-Progress
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_32_4e37106c9e.jpg
 tags:
   - Core
 ---

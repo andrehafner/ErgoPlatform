@@ -2,6 +2,7 @@
 title: EIP-27 Re-emission News
 date: 2023-05-24T21:00:00.000Z
 slug: EIP-27-Re-emission-News
+blogPhoto: /img/uploads/News_blog_14_7_3e8d66bdaa.jpg
 tags:
   - Core
   - Mining

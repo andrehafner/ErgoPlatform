@@ -3,6 +3,7 @@ title: 'Sigma 6.0: Egy Okosabb, Rugalmasabb Ergo'
 date: 2025-07-23T12:40:00.000Z
 slug: Sigma-6-0-A-Smarter-More-Flexible-Ergo
 author: Ergo Platform
+blogPhoto: /img/uploads/sigma6_be7ed67853.jpg
 tags:
   - Core
   - Explainers

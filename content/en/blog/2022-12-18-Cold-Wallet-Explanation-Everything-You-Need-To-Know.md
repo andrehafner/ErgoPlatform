@@ -3,6 +3,7 @@ title: 'Cold Wallet Explanation: Everything You Need To Know'
 date: 2022-12-18T21:00:00.000Z
 slug: Cold-Wallet-Explanation-Everything-You-Need-To-Know
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_32_2_1_46f8f7c433.jpg
 tags:
   - Basics
 ---

@@ -3,6 +3,7 @@ title: I premi di ErgoHack V
 date: 2022-09-18T22:00:00.000Z
 slug: ErgoHack-5-Premi
 author: Ergo platform
+blogPhoto: /img/uploads/News_blog_46_1_904cab734c.jpg
 tags:
   - Ergohack Events Devs
 ---

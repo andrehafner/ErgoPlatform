@@ -3,6 +3,7 @@ title: 'cNFTcon: Ergo on the Mainstage'
 date: 2022-10-18T21:00:00.000Z
 slug: cNFTcon-Ergo-on-the-Mainstage-1
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_23_5411eb55bb.jpg
 tags:
   - NFTs
 ---

@@ -3,6 +3,7 @@ title: Ergo is Turning 3 ErgoVersary July 1 2022
 date: 2022-06-28T23:00:00.000Z
 slug: Ergo-is-Turning-3-ErgoVersary-July-1-2022
 subtitle: That’s right, Ergonauts! Ergo is turning three this July!
+blogPhoto: /img/uploads/FWZAP_Yza_IAE_2lo_2e8f0188a7.jpg
 tags:
   - Events
 ---

@@ -3,6 +3,7 @@ title: 'Building Bridges: The Role of DeFi Protocols in Mass Adoption'
 date: 2023-10-02T21:00:00.000Z
 slug: Building-Bridges-The-Role-of-DeFi-Protocols-in-Mass-Adoption
 author: Ergo Platform
+blogPhoto: /img/uploads/08_news_building_bridges_290923_ab7e23f6a0.jpg
 tags:
   - Basics
 ---

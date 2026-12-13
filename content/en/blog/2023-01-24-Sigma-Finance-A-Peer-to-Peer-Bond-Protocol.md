@@ -3,6 +3,7 @@ title: 'Sigma Finance: A Peer-to-Peer Bond Protocol'
 date: 2023-01-24T21:00:00.000Z
 slug: Sigma-Finance-A-Peer-to-Peer-Bond-Protocol
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_12_3_1_08119df3a0.jpg
 tags:
   - Ecosystem
   - Basics

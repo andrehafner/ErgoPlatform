@@ -6,6 +6,7 @@ subtitle: >-
   With each subsequent Protocol Reference Client update, the Ergo Platform continues to improve
   blockchain efficiency. The release of Reference Client 5.0.10 presents significant upgrades,
   offering several advancements and bug fixes to the node client.
+blogPhoto: /img/uploads/News_blog_14_5_18f8045760.jpg
 tags:
   - Core
 ---

@@ -5,6 +5,7 @@ slug: Crowdfunder-Announcement-Help-Ergo-Get-Listed-on-MEXC-Exchange
 subtitle: >-
   This raffle seeks to fundraise ERG tokens for the Ergo listing on MEXC Exchange, a popular
   cryptocurrency exchange ranked in the top 10 for volume.
+blogPhoto: /img/uploads/ergo_news_blog_mexex_d628f8a7a7.jpg
 tags:
   - Announcements
 ---

@@ -7,6 +7,7 @@ subtitle: >-
   vibrant developer community. With a commitment to open source tooling and products to better the
   lives of all, the Ergo Platform is uniquely positioned to become a major player in the future
   adoption of blockchain technology.
+blogPhoto: /img/uploads/ergohack_VI_link_preview_4597ef49eb.jpg
 tags:
   - Events
 ---

@@ -6,6 +6,7 @@ subtitle: >-
   Progress on Ergo is always moving forward. Whether it is regular ErgoHack’s or the core dev team,
   building does not stop on Ergo. Recently, there has been a significant upgrade to Ergo’s protocol
   reference client with the release of update 5.0.8.
+blogPhoto: /img/uploads/News_blog_14_4_12_018b5cd7a9.jpg
 tags:
   - Core
 ---

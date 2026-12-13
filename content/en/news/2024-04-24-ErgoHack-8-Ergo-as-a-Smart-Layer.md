@@ -3,6 +3,7 @@ title: 'ErgoHack VIII: Ergo as a Smart Layer'
 date: 2024-04-24T21:00:00.000Z
 slug: ErgoHack-8-Ergo-as-a-Smart-Layer
 subtitle: Ergo’s Next Hackathon Takes Place May 25 - June 2, 2024
+blogPhoto: /img/uploads/ergo_hack_VIII_newsblog_15042024_66eae09e2f.jpg
 tags:
   - Events
 ---

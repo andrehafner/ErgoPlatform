@@ -2,6 +2,7 @@
 title: Ergohack Participants - The Future of Finance
 date: 2023-10-17T21:00:00.000Z
 slug: Ergohack-Participants-The-Future-of-Finance
+blogPhoto: /img/uploads/04_ergohackwrapup_181023_af86707218.jpg
 tags:
   - Events
 ---

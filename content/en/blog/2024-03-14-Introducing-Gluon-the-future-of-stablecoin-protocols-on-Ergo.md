@@ -3,6 +3,7 @@ title: Introducing Gluon, the future of stablecoin protocols on Ergo
 date: 2024-03-14T21:00:00.000Z
 slug: Introducing-Gluon-the-future-of-stablecoin-protocols-on-Ergo
 author: Ergo Platform
+blogPhoto: /img/uploads/Gluon_ad29728e52.jpg
 tags:
   - Ecosystem
   - DeFi

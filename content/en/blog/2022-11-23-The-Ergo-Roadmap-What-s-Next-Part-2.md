@@ -3,6 +3,7 @@ title: 'The Ergo Roadmap: What’s Next Part #2'
 date: 2022-11-23T21:00:00.000Z
 slug: The-Ergo-Roadmap-What-s-Next-Part-2
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_31_acbdaf0402.jpg
 tags:
   - Announcements
 ---

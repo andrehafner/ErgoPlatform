@@ -2,6 +2,7 @@
 title: 'DexyGold Beta startet auf dem Ergo Mainnet: Ein neuer Standard für On-Chain Gold'
 date: 2025-07-15T11:50:00.000Z
 slug: DexyGold-Beta-Hits-Ergo-Mainnet-A-New-Standard-for-On-Chain-Gold
+blogPhoto: /img/uploads/dexy_1880f3be68.jpg
 tags:
   - Ecosystem
 ---

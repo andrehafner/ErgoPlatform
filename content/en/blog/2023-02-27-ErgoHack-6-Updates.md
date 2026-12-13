@@ -3,6 +3,7 @@ title: 'ErgoHack VI: Updates'
 date: 2023-02-27T21:00:00.000Z
 slug: ErgoHack-6-Updates
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_23_1_4c89c9a43c.jpg
 tags:
   - Events
 ---

@@ -6,6 +6,7 @@ subtitle: >-
   The Ergo Foundation is pleased to announce that users can now use Babel fees to pay for
   transactions on the blockchain. This important update significantly increases efficiency for
   performing transitions on the network.
+blogPhoto: /img/uploads/News_blog_50_1_1_99515ad93f.jpg
 tags:
   - Core
   - Announcements

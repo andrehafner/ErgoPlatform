@@ -3,6 +3,7 @@ title: 'Ergo’s Rosen Bridge: A New and Better Way to Interact Cross-Chain'
 date: 2023-04-04T21:00:00.000Z
 slug: Ergo-s-Rosen-Bridge-A-New-and-Better-Way-to-Interact-Cross-Chain
 author: Ergo Platform
+blogPhoto: /img/uploads/ergo_blog_rosenbridge_050423_990d2acd27.jpg
 tags:
   - Ecosystem
 ---

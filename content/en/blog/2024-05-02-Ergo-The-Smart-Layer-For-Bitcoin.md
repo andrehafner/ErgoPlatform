@@ -3,6 +3,7 @@ title: 'Ergo: The Smart Layer For Bitcoin'
 date: 2024-05-02T21:00:00.000Z
 slug: Ergo-The-Smart-Layer-For-Bitcoin
 author: Ergo Platform
+blogPhoto: /img/uploads/002_Ergo_smartlayer_280424_9726d1c22d.jpg
 tags:
   - Explaining Ergo
 ---

@@ -3,6 +3,7 @@ title: Come acquistare Ergo da Kucoin
 date: 2022-08-07T22:00:00.000Z
 slug: How-to-Buy-Ergo-from-Kucoin
 author: Ergoplatform
+blogPhoto: /img/uploads/News_blog_12_3df4e0cb3e.jpg
 tags:
   - Community
 ---

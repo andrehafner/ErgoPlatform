@@ -3,6 +3,7 @@ title: 'Redefining Money with Ergo: The Evolution from Centralized Control to De
 date: 2023-08-20T21:00:00.000Z
 slug: Redefining-Money-with-Ergo-The-Evolution-from-Centralized-Control-to-Decentralized-Possibilities
 author: Ergo Platform
+blogPhoto: /img/uploads/ergo_news_blog_ergohack_2_30a58de755.jpg
 tags:
   - Explaining Ergo
 ---

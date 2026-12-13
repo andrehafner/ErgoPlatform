@@ -5,6 +5,7 @@ title: |-
 date: 2023-10-09T21:00:00.000Z
 slug: Exploring-Digital-Wallets-The-Gateway-to-Mainstream-Adoption
 author: Ergo Platform
+blogPhoto: /img/uploads/10_newsblog_Digital_Wallets_061023_1_41d667d59b.jpg
 tags:
   - Basics
 ---

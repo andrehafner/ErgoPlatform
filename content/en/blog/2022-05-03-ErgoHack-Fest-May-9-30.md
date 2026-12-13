@@ -3,6 +3,7 @@ title: 'ErgoHack Fest: May 9 - 30'
 date: 2022-05-03T23:00:00.000Z
 slug: ErgoHack-Fest-May-9-30
 author: Ergo Platform
+blogPhoto: /img/uploads/ERGO_HACK_8_13cf11d64e.jpg
 tags:
   - Events
 ---

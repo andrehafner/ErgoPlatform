@@ -3,6 +3,7 @@ title: 'Duckpools: A Lending and Borrowing Protocol on Ergo'
 date: 2023-01-22T21:00:00.000Z
 slug: Duckpools-A-Lending-and-Borrowing-Protocol-on-Ergo
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_20_3_a8085bb038.jpg
 tags:
   - Ecosystem
 ---

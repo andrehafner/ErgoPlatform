@@ -3,6 +3,7 @@ title: 'ErgoHack Fest: Meet Our Judges'
 date: 2022-06-06T23:00:00.000Z
 slug: ErgoHack-Fest-Meet-Our-Judges
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_35_3_8581176276.jpg
 tags:
   - Events
 ---

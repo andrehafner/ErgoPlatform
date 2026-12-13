@@ -3,6 +3,7 @@ title: 'Machina Finance: Off-Chain Execution, On-Chain Trust'
 date: 2025-09-01T21:00:00.000Z
 slug: Machina-Finance-Off-Chain-Execution-On-Chain-Trust
 author: Ergo Platform
+blogPhoto: /img/uploads/machina_e1f57ff927.jpg
 tags:
   - Ecosystem
 ---

@@ -3,6 +3,7 @@ title: 'Mining Pool Innovation: Lithos Protocol Part 1'
 date: 2023-03-13T21:00:00.000Z
 slug: Mining-Pool-Innovation-Lithos-Protocol-Part-1
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_53_1_888f35a465.jpg
 tags:
   - Mining
   - Ecosystem

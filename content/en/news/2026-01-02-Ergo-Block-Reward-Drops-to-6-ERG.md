@@ -3,6 +3,7 @@ title: Ergo Block Reward Drops to 6 ERG
 date: 2026-01-02T21:00:00.000Z
 slug: Ergo-Block-Reward-Drops-to-6-ERG
 subtitle: Ergo Block Reward Drops to 6 ERG — 3 Jan 2026
+blogPhoto: /img/uploads/Blog_23_7d48f67690.jpg
 tags:
   - Core Mining
 ---

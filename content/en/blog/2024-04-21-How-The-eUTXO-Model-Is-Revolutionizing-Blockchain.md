@@ -3,6 +3,7 @@ title: How The eUTXO Model Is Revolutionizing Blockchain
 date: 2024-04-21T21:00:00.000Z
 slug: How-The-eUTXO-Model-Is-Revolutionizing-Blockchain
 author: Ergo Platform
+blogPhoto: /img/uploads/001_e_UTXO_Model220424_8fca8ff435.jpg
 tags:
   - Explaining Ergo
 ---

@@ -3,6 +3,7 @@ title: 'Centralized Exchange (CEX) vs Decentralized Exchange (DEX): What are the
 date: 2022-11-08T21:00:00.000Z
 slug: Centralized-Exchange-vs-Decentralized-Exchange-What-are-the-Differences
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_48_1_6355937ef0.jpg
 tags:
   - Basics
 ---

@@ -2,6 +2,7 @@
 title: 'ErgoHack VIII: Meet the Judges'
 date: 2024-06-05T21:00:00.000Z
 slug: ErgoHack-8-Meet-the-Judges
+blogPhoto: /img/uploads/ergohack_VIII_judges_4b6d4a91c0.jpg
 tags:
   - Events
 ---

@@ -3,6 +3,7 @@ title: Everything You Need to Know About Proof of Work
 date: 2024-01-04T21:00:00.000Z
 slug: Everything-You-Need-to-Know-About-Proof-of-Work
 author: Ergo Platform
+blogPhoto: /img/uploads/news_blog_Po_W_a09075e2da.jpg
 tags:
   - Mining
 ---

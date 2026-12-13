@@ -7,6 +7,7 @@ subtitle: >-
   decentralized path between Bitcoin assets and the broader UTXO DeFi world. With Runes now live,
   tokens issued on Bitcoin can move across Ergo and onward to connected networks like Cardano
   through a single, trust-minimized bridge.
+blogPhoto: /img/uploads/photo_2025_11_27_16_32_33_ed0fcfc926.jpg
 tags:
   - Announcements
 ---

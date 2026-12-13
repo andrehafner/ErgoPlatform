@@ -6,6 +6,7 @@ subtitle: >-
   Ergo development continues forward at a record pace. After the exciting announcement about the
   launch of Rosen Bridge, another important milestone has just been reached. The Ergo Platform now
   has its first multisig wallet, which has been designed by the Minotaur wallet team.
+blogPhoto: /img/uploads/News_blog_14_3_bb90e0e2f5.jpg
 tags:
   - Ecosystem
 ---

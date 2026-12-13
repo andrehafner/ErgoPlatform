@@ -8,6 +8,7 @@ subtitle: >-
   For comparison, the Ergo network is currently sitting at approximately 27TH/s. Once the merge is
   complete, Ethereum miners will have an overwhelming and immediate demand for a Proof of Work
   protocol that supports their hardware.
+blogPhoto: /img/uploads/953_EA_208_43_D9_4560_8_D25_F5_BECA_299_BF_3_2b171638ff.jpg
 tags:
   - Mining
 ---

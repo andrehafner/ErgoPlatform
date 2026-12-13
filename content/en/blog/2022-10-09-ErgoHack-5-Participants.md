@@ -3,6 +3,7 @@ title: ErgoHack V Participants
 date: 2022-10-09T21:00:00.000Z
 slug: ErgoHack-5-Participants
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_20_d152602446.jpg
 tags:
   - Events
 ---

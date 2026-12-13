@@ -2,6 +2,7 @@
 title: Ergo’s New Website
 date: 2022-05-02T23:00:00.000Z
 slug: ergos-new-website
+blogPhoto: /img/uploads/News_blog_48_1_a415c6ecad.jpg
 ---
 # Ergo Redesigns Official Website
 

@@ -3,6 +3,7 @@ title: 'Ergo Vs Other Blockchain Platforms: What’s The Difference?'
 date: 2024-08-19T21:00:00.000Z
 slug: Ergo-Vs-Other-Blockchain-Platforms-What-s-The-Difference
 author: Ergo Platform
+blogPhoto: /img/uploads/ergo_blog_vsotherchains_124e42b4ab.jpg
 tags:
   - Basics
 ---

@@ -2,6 +2,7 @@
 title: Ergo is now available on MEXC Global
 date: 2024-04-29T09:30:00.000Z
 slug: Ergo-is-now-available-on-MEXC-Global
+blogPhoto: /img/uploads/IMG_3217_a8b905d07f.jpg
 tags:
   - Announcements
 ---

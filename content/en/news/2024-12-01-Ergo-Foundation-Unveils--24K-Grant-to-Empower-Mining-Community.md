@@ -2,6 +2,7 @@
 title: Ergo Foundation Unveils $24,000 Grant to Empower Mining Community
 date: 2024-12-01T21:00:00.000Z
 slug: Ergo-Foundation-Unveils--24K-Grant-to-Empower-Mining-Community
+blogPhoto: /img/uploads/ergo_Blog_24_K_Mining_Pools_281122024_b723a8e3ab.jpg
 tags:
   - Mining
   - Community

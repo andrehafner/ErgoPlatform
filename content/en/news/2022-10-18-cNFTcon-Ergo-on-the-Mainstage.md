@@ -7,6 +7,7 @@ subtitle: >-
   7-10. Although it was primarily an opportunity for Cardano NFT projects to highlight their work,
   other projects, including Ergo, were in attendance. The Ergo Foundation’s Editor made the trip to
   Las Vegas and visited the Ergo, zenGate Global, and ERGnomes booths.
+blogPhoto: /img/uploads/News_blog_23_5411eb55bb.jpg
 tags:
   - NFTs
 ---

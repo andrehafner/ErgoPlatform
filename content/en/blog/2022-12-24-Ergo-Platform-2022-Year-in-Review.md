@@ -3,6 +3,7 @@ title: Ergo Platform 2022 Year in Review
 date: 2022-12-24T21:00:00.000Z
 slug: Ergo-Platform-2022-Year-in-Review
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_35_2_1_74b2e764c6.jpg
 tags:
   - Events
 ---

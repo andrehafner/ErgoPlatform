@@ -3,6 +3,7 @@ title: 'Ecosystem Spotlight: USE, a Universal Stablecoin for Ergo'
 date: 2025-11-24T21:00:00.000Z
 slug: Ecosystem-Spotlight-USE-a-Universal-Stablecoin-for-Ergo
 author: Ergo Platform
+blogPhoto: /img/uploads/USE_1111_c19cb52cce.jpg
 tags:
   - Ecosystem Announcement
 ---

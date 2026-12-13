@@ -2,6 +2,7 @@
 title: Rosen Bridge：币安智能链集成上线
 date: 2025-02-27T21:00:00.000Z
 slug: Rosen-Bridge-Binance-Smart-Chain-Integration-Goes-Live
+blogPhoto: /img/uploads/ergo_Blog_rosen_binance_280225_2d2806d00c.jpg
 tags:
   - Ecosystem
   - Announcements

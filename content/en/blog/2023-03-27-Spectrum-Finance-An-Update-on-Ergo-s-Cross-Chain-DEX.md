@@ -3,6 +3,7 @@ title: Spectrum Finance - An Update on Ergo’s Cross-Chain DEX
 date: 2023-03-27T21:00:00.000Z
 slug: Spectrum-Finance-An-Update-on-Ergo-s-Cross-Chain-DEX
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_12_5_1_71659d58ae.jpg
 tags:
   - Ecosystem
 ---

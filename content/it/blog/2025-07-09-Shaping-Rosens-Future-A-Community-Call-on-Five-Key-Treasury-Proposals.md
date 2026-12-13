@@ -3,6 +3,7 @@ title: 'Plasmare il Futuro di Rosen: Una Chiamata della Comunità su Cinque Prop
 date: 2025-07-09T14:06:00.000Z
 slug: Shaping-Rosens-Future-A-Community-Call-on-Five-Key-Treasury-Proposals
 author: Ergo Platform
+blogPhoto: /img/uploads/Rosen_binance_0dad677e9a.jpg
 tags:
   - DAOs
   - Ecosystem

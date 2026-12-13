@@ -3,6 +3,7 @@ title: 'Ergo’s Newest Advancement: Sub Blocks'
 date: 2023-11-29T21:00:00.000Z
 slug: Ergo-s-Newest-Advancement-Sub-Blocks
 author: Ergo Platform
+blogPhoto: /img/uploads/ergoblog_transactions231123_1_ae158b74b5.jpg
 tags:
   - Explaining Ergo
   - Core

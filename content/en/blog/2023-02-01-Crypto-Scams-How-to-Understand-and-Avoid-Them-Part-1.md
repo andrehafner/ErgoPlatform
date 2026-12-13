@@ -3,6 +3,7 @@ title: 'Crypto Scams: How to Understand and Avoid Them Part 1'
 date: 2023-02-01T21:00:00.000Z
 slug: Crypto-Scams-How-to-Understand-and-Avoid-Them-Part-1
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_12_4_1_bb899f86de.jpg
 tags:
   - Basics
 ---

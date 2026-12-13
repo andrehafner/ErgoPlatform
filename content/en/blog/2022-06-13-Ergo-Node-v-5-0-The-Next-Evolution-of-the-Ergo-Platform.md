@@ -3,6 +3,7 @@ title: 'Ergo Node v.5.0: The Next Evolution of the Ergo Platform'
 date: 2022-06-13T23:00:00.000Z
 slug: Ergo-Node-v-5-0-The-Next-Evolution-of-the-Ergo-Platform
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_50_2_2bfc368064.jpg
 tags:
   - Core
 ---

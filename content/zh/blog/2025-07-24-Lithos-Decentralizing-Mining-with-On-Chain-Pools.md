@@ -3,6 +3,7 @@ title: Lithos：通过链上矿池实现去中心化挖矿
 date: 2025-07-24T14:20:00.000Z
 slug: Lithos-Decentralizing-Mining-with-On-Chain-Pools
 author: Ergo Platform
+blogPhoto: /img/uploads/lithos_3a4c5e9c7b.jpg
 tags:
   - Ecosystem
   - Mining

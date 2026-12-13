@@ -8,6 +8,7 @@ subtitle: >-
   has maintained its peg despite the volatility of the crypto asset class during the bear market. As
   DeFi expands on Ergo and new products are being built, an exciting development will add a new
   native stablecoin to the ecosystem: the DexyGold stablecoin.
+blogPhoto: /img/uploads/Dexy_2706364e01.jpg
 tags:
   - Ecosystem
   - DeFi

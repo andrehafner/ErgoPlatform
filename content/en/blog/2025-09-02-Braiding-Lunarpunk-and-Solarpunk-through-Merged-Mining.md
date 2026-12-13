@@ -3,6 +3,7 @@ title: Braiding Lunarpunk and Solarpunk through Merged Mining
 date: 2025-09-02T21:00:00.000Z
 slug: Braiding-Lunarpunk-and-Solarpunk-through-Merged-Mining
 author: Ergo Platform
+blogPhoto: /img/uploads/news_blog_sigmachains_0af2bc2baf.jpg
 tags:
   - Tooling
 ---

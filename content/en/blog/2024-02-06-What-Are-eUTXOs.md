@@ -3,6 +3,7 @@ title: What Are eUTXOs?
 date: 2024-02-06T21:00:00.000Z
 slug: What-Are-eUTXOs
 author: Ergo Platform
+blogPhoto: /img/uploads/001_e_UTX_Os_7044b86ef4.jpg
 tags:
   - Basics
 ---

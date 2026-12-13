@@ -3,6 +3,7 @@ title: What is a Mining Rig? - Comprehensive Guide
 date: 2022-11-06T21:00:00.000Z
 slug: What-is-a-Mining-Rig
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_21_2daf3c0a59.jpg
 tags:
   - Mining
 ---

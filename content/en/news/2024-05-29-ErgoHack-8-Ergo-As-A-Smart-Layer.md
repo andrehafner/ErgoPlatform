@@ -2,6 +2,7 @@
 title: 'ErgoHack VIII: Ergo As A Smart Layer'
 date: 2024-05-29T21:00:00.000Z
 slug: ErgoHack-8-Ergo-As-A-Smart-Layer
+blogPhoto: /img/uploads/ergo_hack_VIII_newsblog_15042024_66eae09e2f.jpg
 tags:
   - Events
 ---

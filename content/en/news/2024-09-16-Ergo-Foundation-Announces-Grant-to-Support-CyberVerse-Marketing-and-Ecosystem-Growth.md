@@ -2,6 +2,7 @@
 title: Ergo Foundation Announces Grant to Support CyberVerse Marketing and Ecosystem Growth
 date: 2024-09-16T21:00:00.000Z
 slug: Ergo-Foundation-Announces-Grant-to-Support-CyberVerse-Marketing-and-Ecosystem-Growth
+blogPhoto: /img/uploads/Blog_15_630c433efe.jpg
 tags:
   - Community
   - DAOs

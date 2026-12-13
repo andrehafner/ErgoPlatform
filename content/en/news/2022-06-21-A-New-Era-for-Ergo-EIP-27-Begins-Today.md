@@ -8,6 +8,7 @@ subtitle: >-
   ERG. The reason for this was to extend the mining rewards beyond the original eight year schedule.
   In doing so, it would allow for more time to effectively develop the necessary crypto-economic
   security for the long-term sustainability of the blockchain.
+blogPhoto: /img/uploads/News_blog_31_1_15f1c1763f.jpg
 tags:
   - Mining
   - Core

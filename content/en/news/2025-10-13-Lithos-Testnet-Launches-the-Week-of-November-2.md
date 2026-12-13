@@ -2,6 +2,7 @@
 title: Lithos Testnet Launches the Week of November 2
 date: 2025-10-13T21:00:00.000Z
 slug: Lithos-Testnet-Launches-the-Week-of-November-2
+blogPhoto: /img/uploads/Blog_28_e9cdd2653d.jpg
 tags:
   - Mining
 ---

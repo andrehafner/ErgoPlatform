@@ -3,6 +3,7 @@ title: 'Ergo Wallet Update: Ergo Fully Integrated with Ledger'
 date: 2025-04-22T21:00:00.000Z
 slug: Ergo-Wallet-Update-Ergo-Fully-Integrated-with-Ledger
 subtitle: Ergo Fully Integrated with Ledger
+blogPhoto: /img/uploads/blog_ergo_ledger_9ce5c9df3c.jpg
 tags:
   - Tooling
 ---

@@ -3,6 +3,7 @@ title: How Sigma Chains Will Bring Bitcoin To Ergo
 date: 2024-07-15T21:00:00.000Z
 slug: How-Sigma-Chains-Will-Bring-Bitcoin-To-Ergo
 author: Ergo Platform
+blogPhoto: /img/uploads/news_blog_sigma_chains_11b2cfc46b.jpg
 tags:
   - Explaining Ergo
   - Tooling

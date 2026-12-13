@@ -3,6 +3,7 @@ title: 'Ergo: Dopo il merge di Ethereum'
 date: 2022-09-25T22:00:00.000Z
 slug: Ergo-Dopo-Il-Merge-Di-Ethereum
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_48_3d468a5091.jpg
 tags:
   - Mining community
 ---

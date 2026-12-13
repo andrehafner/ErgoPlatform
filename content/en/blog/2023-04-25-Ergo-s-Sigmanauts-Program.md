@@ -3,6 +3,7 @@ title: Ergo’s Sigmanauts Program
 date: 2023-04-25T21:00:00.000Z
 slug: Ergo-s-Sigmanauts-Program
 author: Ergo Platform
+blogPhoto: /img/uploads/ergo_blog_sigmanauts_250423_a3fafdea64.jpg
 tags:
   - Community
   - DAOs

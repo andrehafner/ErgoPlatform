@@ -3,6 +3,7 @@ title: Use Cases For Ergo As A Smart Layer For Bitcoin
 date: 2024-05-16T21:00:00.000Z
 slug: Use-Cases-For-Ergo-As-A-Smart-Layer-For-Bitcoin
 author: Ergo Platform
+blogPhoto: /img/uploads/news_nblog_Ergo_smart_layer150524_9306b229dc.jpg
 tags:
   - Explaining Ergo
   - Events

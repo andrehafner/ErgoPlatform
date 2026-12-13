@@ -3,6 +3,7 @@ title: Security and Privacy Tooling On Ergo
 date: 2023-02-19T21:00:00.000Z
 slug: Security-and-Privacy-Tooling-On-Ergo
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_48_2_1_4208b30259.jpg
 tags:
   - Community
   - Privacy

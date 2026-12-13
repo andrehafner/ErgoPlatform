@@ -3,6 +3,7 @@ title: 'Beyond Banks: How Decentralized Finance is Reshaping the Financial Secto
 date: 2023-09-14T21:00:00.000Z
 slug: Beyond-Banks-How-Decentralized-Finance-is-Reshaping-the-Financial-Sector
 author: Ergo Platform
+blogPhoto: /img/uploads/05_news_Ergo_Hack_Beyond_Banks_140923_8a9eefda84.jpg
 tags:
   - Basics
 ---

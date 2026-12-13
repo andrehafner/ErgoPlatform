@@ -3,6 +3,7 @@ title: 'Build on Ergo with Ease: Fleet SDK v0.1.3'
 date: 2023-08-09T21:00:00.000Z
 slug: Build-on-Ergo-with-Ease-Fleet-SDK0-v0-1-3
 author: Ergo Platform
+blogPhoto: /img/uploads/news_blog_Fleet_SD_Ks_13944e5bc5.jpg
 tags:
   - Tooling
 ---

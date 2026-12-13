@@ -3,6 +3,7 @@ title: Ergo's Extended UTXO and the Rise of Artificial Economic Intelligence
 date: 2025-05-12T21:00:00.000Z
 slug: Ergo-s-Extended-UTXO-and-the-Rise-of-Artificial-Economic-Intelligence
 author: Ergo Platform
+blogPhoto: /img/uploads/blog_News_ergo_UTXO_extended_1_c56f23d5e8.jpg
 tags:
   - Explaining Ergo
   - Events

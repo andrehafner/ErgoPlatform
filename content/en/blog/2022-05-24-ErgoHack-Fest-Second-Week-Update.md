@@ -3,6 +3,7 @@ title: 'ErgoHack Fest: Second Week Update'
 date: 2022-05-24T23:00:00.000Z
 slug: ErgoHack-Fest-Second-Week-Update
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_35_1_7366b91d21.jpg
 tags:
   - Events
 ---

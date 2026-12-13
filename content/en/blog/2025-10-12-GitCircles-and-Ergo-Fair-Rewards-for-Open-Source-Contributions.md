@@ -3,6 +3,7 @@ title: 'GitCircles and Ergo: Fair Rewards for Open Source Contributions'
 date: 2025-10-12T21:00:00.000Z
 slug: GitCircles-and-Ergo-Fair-Rewards-for-Open-Source-Contributions
 author: Ergo Platform
+blogPhoto: /img/uploads/git_circles_90def8a185.jpg
 tags:
   - explaining ergo tooling core
 ---

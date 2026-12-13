@@ -3,6 +3,7 @@ title: Ergo Tutorials
 date: 2023-05-16T21:00:00.000Z
 slug: Ergo-Tutorials
 author: Ergo Platform
+blogPhoto: /img/uploads/01_ergoblog_tutorials_12052023_fbce35fc99.jpg
 tags:
   - Tooling
 ---

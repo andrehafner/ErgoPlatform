@@ -1,6 +1,7 @@
 ---
 title: ETH/USD Oracle Pool Now on Ergo!
 date: 2021-10-28T13:16:58.091Z
+blogPhoto: /img/uploads/ethusd.jpg
 tags:
   - Ecosystem
   - Tooling

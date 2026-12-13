@@ -2,6 +2,7 @@
 title: 'DexyGold Beta Mencapai Ergo Mainnet: Standar Baru untuk Emas On-Chain'
 date: 2025-07-15T11:50:00.000Z
 slug: DexyGold-Beta-Hits-Ergo-Mainnet-A-New-Standard-for-On-Chain-Gold
+blogPhoto: /img/uploads/dexy_1880f3be68.jpg
 tags:
   - Ecosystem
 ---

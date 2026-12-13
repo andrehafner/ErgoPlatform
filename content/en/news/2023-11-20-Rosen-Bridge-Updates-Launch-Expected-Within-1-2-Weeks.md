@@ -8,6 +8,7 @@ subtitle: >-
   release of the Rosen Bridge token ($RSN) on Spectrum Finance and an understanding that people will
   need to lock a set amount of $RSN and $ERG as collateral in order to participate as Watchers and
   earn rewards.
+blogPhoto: /img/uploads/ergo_news_blog_rosen_bridge_e473f8a0b9.jpg
 tags:
   - Ecosystem
   - DeFi

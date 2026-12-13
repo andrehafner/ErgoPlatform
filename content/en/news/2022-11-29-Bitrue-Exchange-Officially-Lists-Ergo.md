@@ -3,6 +3,7 @@ title: Bitrue Exchange Officially Lists Ergo
 date: 2022-11-29T21:00:00.000Z
 slug: Bitrue-Exchange-Officially-Lists-Ergo
 subtitle: Bitrue Marks the Third Exchange Listing for Ergo in 2022
+blogPhoto: /img/uploads/IMG_20221130_213756_476_d3403d9fde.jpg
 tags:
   - Announcements
 ---

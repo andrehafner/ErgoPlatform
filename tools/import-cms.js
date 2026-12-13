@@ -1,12 +1,23 @@
 #!/usr/bin/env node
 // Imports a JSON export of the old CMS posts into content/<lang>/{blog,news}/.
-// Usage: node tools/import-cms.js <export.json>
+// Usage: node tools/import-cms.js <export.json> [covers.json]
+// covers.json is a list of { post_id, locale, cover }. A cover is used only if the
+// picture exists under static/ (CMS "/uploads/x.png" is looked up as /img/uploads/x.jpg).
 // Files already in the repo that the export does not contain are left alone.
 const fs = require('fs'), path = require('path'), yaml = require('js-yaml');
 const ROOT = path.join(__dirname, '..');
 const src = process.argv[2];
 if (!src) { console.error('usage: node tools/import-cms.js <export.json>'); process.exit(1); }
 const items = JSON.parse(fs.readFileSync(src, 'utf8'));
+const covers = {};
+if (process.argv[3]) for (const c of JSON.parse(fs.readFileSync(process.argv[3], 'utf8'))) if (c.cover) covers[c.post_id] = c.cover;
+const onDisk = u => u && u.startsWith('/') && fs.existsSync(path.join(ROOT, 'static', u)) && fs.statSync(path.join(ROOT, 'static', u)).isFile();
+function coverOf(x) {
+  const c = String(covers[x.id] || '').replace(/^https?:\/\/(www\.)?ergoplatform\.org/, '');
+  const base = path.basename(c).replace(/\.[a-z]+$/i, '');
+  for (const u of [c, `/img/uploads/${base}.jpg`, `/img${c}`, String(x.blog_photo || '').trim()]) if (onDisk(u)) return u;
+  return '';
+}
 const norm = s => String(s || '').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
 const slugOf = s => String(s || '').normalize('NFKC').trim().replace(/[^\p{L}\p{N}_-]+/gu, '-').replace(/^-+|-+$/g, '');
 const clean = s => (s == null ? '' : String(s).trim());
@@ -53,7 +64,6 @@ for (const x of items.slice().sort((a, b) => a.id - b.id)) {
   if (x.type === 'blog') {
     if (clean(x.author)) fm.author = clean(x.author);
     if (clean(x.author_photo)) fm.authorPhoto = clean(x.author_photo);
-    if (clean(x.blog_photo)) fm.blogPhoto = clean(x.blog_photo);
   } else {
     if (clean(x.subtitle)) fm.subtitle = clean(x.subtitle);
     let url = clean(x.url).replace(/^[“"']+|[”"']+$/g, '');
@@ -66,6 +76,7 @@ for (const x of items.slice().sort((a, b) => a.id - b.id)) {
       fm.link = url; if (!/^\//.test(url) || body.length < 200) body = body.length > 400 ? body : '';
     }
   }
+  if (coverOf(x)) fm.blogPhoto = coverOf(x);
   const tags = clean(x.tag).split(',').map(s => s.trim()).filter(Boolean);
   if (tags.length) fm.tags = tags;
   fs.writeFileSync(path.join(dir, file + '.md'), `---\n${yaml.dump(fm, { lineWidth: 100 })}---\n${body ? body.replace(/\r\n/g, '\n') + '\n' : ''}`);

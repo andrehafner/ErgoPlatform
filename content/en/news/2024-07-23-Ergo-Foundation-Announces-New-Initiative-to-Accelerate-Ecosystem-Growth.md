@@ -2,6 +2,7 @@
 title: Ergo Foundation Announces New Initiative to Accelerate Ecosystem Growth
 date: 2024-07-23T21:00:00.000Z
 slug: Ergo-Foundation-Announces-New-Initiative-to-Accelerate-Ecosystem-Growth
+blogPhoto: /img/uploads/news_blog_ef_announces_240724_dcc3a07ff4.jpg
 tags:
   - DAOs
 ---

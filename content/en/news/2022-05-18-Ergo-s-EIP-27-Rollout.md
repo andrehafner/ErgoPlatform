@@ -3,6 +3,7 @@ title: Ergo’s EIP-27 Rollout
 date: 2022-05-18T23:00:00.000Z
 slug: Ergo-s-EIP-27-Rollout
 subtitle: Alex Chepurnoy Releases Ergo Reference Client 4.0.29 with EIP27 Support
+blogPhoto: /img/uploads/News_blog_32_2_4ac00df5f1.jpg
 tags:
   - Mining
   - Core

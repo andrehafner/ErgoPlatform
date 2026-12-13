@@ -3,6 +3,7 @@ title: 'Ergoversary: The Last Five Years, And The Next Five'
 date: 2024-07-01T21:00:00.000Z
 slug: Ergoversary-The-Last-Five-Years-And-The-Next-Five
 author: Ergo Platform
+blogPhoto: /img/uploads/ergoblog_next_5_years_829755ed40.jpg
 tags:
   - Events
   - Roadmap

@@ -3,6 +3,7 @@ title: What is a Decentralized Autonomous Organization (DAO) and How can it bene
 date: 2022-12-27T21:00:00.000Z
 slug: What-is-a-Decentralized-Autonomous-Organization--DAO--and-How-can-it-benefit-you
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_32_3_1_2316c98288.jpg
 tags:
   - Basics
   - DAOs

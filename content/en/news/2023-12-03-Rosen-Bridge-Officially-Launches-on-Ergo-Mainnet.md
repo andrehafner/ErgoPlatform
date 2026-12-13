@@ -6,6 +6,7 @@ subtitle: |-
   Interested parties can access the bridge now via the Rosen Bridge website. 
 
   It is officially a new era for transacting between blockchains.
+blogPhoto: /img/uploads/rosen_3a7841bd1c.jpg
 tags:
   - Ecosystem
   - Announcements

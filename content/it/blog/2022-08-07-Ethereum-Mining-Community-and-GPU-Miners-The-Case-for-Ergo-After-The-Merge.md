@@ -3,6 +3,7 @@ title: 'Ethereum Mining Community e GPU Miners: il caso di Ergo dopo la fusione'
 date: 2022-08-07T22:00:00.000Z
 slug: Ethereum-Mining-Community-and-GPU-Miners-The-Case-for-Ergo-After-The-Merge
 author: Ergoplatform
+blogPhoto: /img/uploads/News_blog_50_3_50a9b0ea6d.jpg
 tags:
   - Mining Community
 ---

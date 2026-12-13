@@ -2,6 +2,7 @@
 title: ErgoHack VIII Winners
 date: 2024-06-30T21:00:00.000Z
 slug: ErgoHack-8-Winners
+blogPhoto: /img/uploads/blog_ergohack_resullts_290624_fc7de9f76c.jpg
 tags:
   - Events
 ---

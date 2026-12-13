@@ -5,6 +5,7 @@ slug: Ergo-Reference-Client-5-0-Activated
 subtitle: >-
   Ergo’s latest reference client update offers a new and improved method for transaction costing
   while greatly improving the user experience and network efficiency.
+blogPhoto: /img/uploads/News_blog_50_2_1_657e6d42ed.jpg
 tags:
   - Tooling
   - Core

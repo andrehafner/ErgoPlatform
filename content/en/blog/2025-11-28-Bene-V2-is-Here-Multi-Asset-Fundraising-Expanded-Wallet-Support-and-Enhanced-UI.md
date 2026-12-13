@@ -3,6 +3,7 @@ title: 'Bene V2 is Here: Multi-Asset Fundraising, Expanded Wallet Support, and E
 date: 2025-11-28T12:05:00.000Z
 slug: Bene-V2-is-Here-Multi-Asset-Fundraising-Expanded-Wallet-Support-and-Enhanced-UI
 author: Ergo Platform
+blogPhoto: /img/uploads/Blog_31_c7d0a0c642.jpg
 tags:
   - Ecosystem
 ---

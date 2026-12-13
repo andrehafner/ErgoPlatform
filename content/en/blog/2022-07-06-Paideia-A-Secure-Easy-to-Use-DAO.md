@@ -3,6 +3,7 @@ title: 'Paideia: A Secure, Easy to Use DAO'
 date: 2022-07-06T23:00:00.000Z
 slug: Paideia-A-Secure-Easy-to-Use-DAO
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_50_1_edbbf1a760.jpg
 tags:
   - Ecosystem
   - DAOs

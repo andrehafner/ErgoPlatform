@@ -7,6 +7,7 @@ subtitle: >-
   blockchain. Additionally, there has been extensive liquidity from Cardano back to the Ergo
   network. A testament to the power of decentralized infrastructure, Rosen Bridge is primed to set a
   new standard in cross-chain DeFi with the upcoming additions of the Bitcoin and EVM chains.
+blogPhoto: /img/uploads/01_Ergo_blog_Rosen_updates_Infrastructure_220324_130e9d82db.jpg
 tags:
   - Ecosystem
   - DeFi

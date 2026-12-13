@@ -5,6 +5,7 @@ slug: Ergo-Launches-Rosen-Bridge-to-Cardano
 subtitle: >-
   There has been a plethora of development on Ergo recently and another important milestone has just
   been reached. The Rosen Bridge has just gone live on Ergo and Cardano in soft launch mode.
+blogPhoto: /img/uploads/News_blog_32_a489ff9417.jpg
 tags:
   - Ecosystem
 ---

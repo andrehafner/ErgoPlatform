@@ -3,6 +3,7 @@ title: What Wallet is Right for Me?
 date: 2023-06-01T21:00:00.000Z
 slug: What-Wallet-is-Right-for-Me
 author: Ergo Platform
+blogPhoto: /img/uploads/Ergo_blog_wallet_310523_315b16ed82.jpg
 tags:
   - Basics
 ---

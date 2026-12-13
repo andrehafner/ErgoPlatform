@@ -2,6 +2,7 @@
 title: The Sigmanauts Program
 date: 2021-01-01T00:00:00.000Z
 slug: the-sigmanauts-programme
+blogPhoto: /img/uploads/News_blog_56_84746fb7ed.jpg
 tags:
   - DAOs
 ---

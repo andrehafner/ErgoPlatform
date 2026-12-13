@@ -3,6 +3,7 @@ title: 'ErgoHack V: incontra i nostri giudici'
 date: 2022-09-25T22:00:00.000Z
 slug: ErgoHack-5-Incontra-I-Giudici
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_28_db995baa2c.jpg
 tags:
   - ergohack events news
 ---

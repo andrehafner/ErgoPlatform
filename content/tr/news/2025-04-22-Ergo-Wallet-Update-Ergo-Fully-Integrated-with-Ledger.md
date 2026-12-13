@@ -3,6 +3,7 @@ title: 'Ergo Cüzdan Güncellemesi: Ergo Ledger ile Tam Entegre'
 date: 2025-04-22T21:00:00.000Z
 slug: Ergo-Wallet-Update-Ergo-Fully-Integrated-with-Ledger
 subtitle: Ergo Ledger ile Tam Entegre
+blogPhoto: /img/uploads/blog_ergo_ledger_9ce5c9df3c.jpg
 tags:
   - Tooling
 ---

@@ -3,6 +3,7 @@ title: 'Ergo Infrastructure DAO: Dezentralisierung des Rückgrats des Ergo-Ökos
 date: 2025-08-13T08:00:00.000Z
 slug: Ergo-Infrastructure-DAO-Decentralizing-the-Backbone-of-the-Ergo-Ecosystem
 author: Ergo Platform
+blogPhoto: /img/uploads/dao_4bb9b2ff23.jpg
 tags:
   - Community
   - DAOs

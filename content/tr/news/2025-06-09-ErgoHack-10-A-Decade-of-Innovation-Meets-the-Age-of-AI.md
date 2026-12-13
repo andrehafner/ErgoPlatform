@@ -2,6 +2,7 @@
 title: 'ErgoHack X: Yeniliklerin On Yılı AI Çağıyla Buluşuyor'
 date: 2025-06-09T21:00:00.000Z
 slug: ErgoHack-10-A-Decade-of-Innovation-Meets-the-Age-of-AI
+blogPhoto: /img/uploads/news_blog_ergohack10_1_5e6f075d79.jpg
 tags:
   - Events
 ---

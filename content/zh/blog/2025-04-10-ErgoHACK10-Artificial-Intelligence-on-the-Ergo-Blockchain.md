@@ -3,6 +3,7 @@ title: ErgoHACK X：在Ergo区块链上的人工智能
 date: 2025-04-10T21:00:00.000Z
 slug: ErgoHACK10-Artificial-Intelligence-on-the-Ergo-Blockchain
 author: Ergo Platform
+blogPhoto: /img/uploads/news_blog_ERGOHACK_10_3a14057c2d.jpg
 tags:
   - Events
 ---

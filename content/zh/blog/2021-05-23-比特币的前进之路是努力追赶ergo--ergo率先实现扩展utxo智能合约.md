@@ -3,7 +3,7 @@ title: 比特币的前进之路是努力追赶Ergo ——Ergo率先实现扩展U
 date: 2021-05-23T14:53:46.494Z
 author: Curia Regis Crypto
 authorPhoto: https://ergoplatform.org/img/blog/building_ergo.jpg
-blogPhoto: https://ergoplatform.org/img/blog/building_ergo.jpg
+blogPhoto: /img/blog/building_ergo.jpg
 ---
 **比特币**
 

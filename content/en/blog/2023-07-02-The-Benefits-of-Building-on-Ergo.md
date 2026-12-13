@@ -3,6 +3,7 @@ title: The Benefits of Building on Ergo
 date: 2023-07-02T21:00:00.000Z
 slug: The-Benefits-of-Building-on-Ergo
 author: Ergo Platform
+blogPhoto: /img/uploads/news_blog_Building_Ergo_313c30e440.jpg
 tags:
   - Events
   - Tooling

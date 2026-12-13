@@ -3,6 +3,7 @@ title: 'Ecosystem Update: Duckpools Rolls Out V2 Site Preview'
 date: 2025-11-26T21:00:00.000Z
 slug: Ecosystem-Update-Duckpools-Rolls-Out-V2-Site-Preview
 author: Ergo Platform
+blogPhoto: /img/uploads/Blog_30_c49b89037b.jpg
 tags:
   - Ecosystem
 ---

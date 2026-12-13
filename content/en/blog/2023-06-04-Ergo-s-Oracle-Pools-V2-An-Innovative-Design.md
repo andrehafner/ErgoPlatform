@@ -3,6 +3,7 @@ title: Ergo’s Oracle Pools V2 - An Innovative Design
 date: 2023-06-04T21:00:00.000Z
 slug: Ergo-s-Oracle-Pools-V2-An-Innovative-Design
 author: Ergo Platform
+blogPhoto: /img/uploads/ergoblog_oraclepools_02062023_e376e8f78d.jpg
 tags:
   - Ecosystem
   - Tooling

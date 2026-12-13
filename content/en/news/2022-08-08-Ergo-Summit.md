@@ -7,6 +7,7 @@ subtitle: >-
   maintained an active schedule hosting online events that promote development and use cases for the
   blockchain. Since the start of 2022, the Ergo Foundation has already hosted two different
   hackathons and an Ergo Summit that focused on privacy in blockchain.
+blogPhoto: /img/uploads/ergo_summit_fbdd13ca33.jpg
 tags:
   - Events
 ---

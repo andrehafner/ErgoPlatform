@@ -3,6 +3,7 @@ title: Paideia - A DAO Management Software Suite
 date: 2023-04-08T21:00:00.000Z
 slug: Paideia-A-DAO-Management-Software-Suite
 author: Ergo Platform
+blogPhoto: /img/uploads/ergo_blog_paideia_080423_7c191ea965.jpg
 tags:
   - Ecosystem
   - DAOs

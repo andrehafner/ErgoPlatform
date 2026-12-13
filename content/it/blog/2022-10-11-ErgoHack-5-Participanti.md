@@ -3,6 +3,7 @@ title: 'I partecipanti all''Hackaton V: mining and minting'
 date: 2022-10-11T22:00:00.000Z
 slug: ErgoHack-5-Participanti
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_20_d152602446.jpg
 tags:
   - Hackathon News
   - Devs

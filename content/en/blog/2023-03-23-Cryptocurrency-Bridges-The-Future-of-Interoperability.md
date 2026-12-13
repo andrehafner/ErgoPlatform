@@ -3,6 +3,7 @@ title: 'Cryptocurrency Bridges: The Future of Interoperability'
 date: 2023-03-23T21:00:00.000Z
 slug: Cryptocurrency-Bridges-The-Future-of-Interoperability
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_46_4_1_316a355f6c.jpg
 tags:
   - Community
 ---

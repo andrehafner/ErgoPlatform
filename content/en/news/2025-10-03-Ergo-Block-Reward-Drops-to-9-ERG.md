@@ -2,6 +2,7 @@
 title: Ergo’s Block Reward Drops to 9 ERG
 date: 2025-10-03T21:00:00.000Z
 slug: Ergo-Block-Reward-Drops-to-9-ERG
+blogPhoto: /img/uploads/emission_ca4292e132.jpg
 tags:
   - Core
   - Mining

@@ -3,6 +3,7 @@ title: The Six Best Crypto Decentralized Exchanges (DEXs) In 2024
 date: 2024-03-28T21:00:00.000Z
 slug: The-Six-Best-Crypto-Decentralized-Exchanges-In-2024
 author: Ergo Platform
+blogPhoto: /img/uploads/03_Ergo_blog_Best_dexes24_220324_667f47038a.jpg
 tags:
   - Basics
 ---

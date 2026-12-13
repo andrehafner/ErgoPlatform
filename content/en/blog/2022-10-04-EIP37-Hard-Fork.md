@@ -3,6 +3,7 @@ title: EIP37 Hard Fork
 date: 2022-10-04T21:00:00.000Z
 slug: EIP37-Hard-Fork
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_10_27f0dc6c61.jpg
 tags:
   - Mining
   - Core

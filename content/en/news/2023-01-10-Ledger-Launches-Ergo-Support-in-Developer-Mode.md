@@ -6,6 +6,7 @@ subtitle: >-
   For a while now, the Ergo community has been excitedly awaiting Ledger support for the Ergo token.
   The Ergo Foundation is pleased to announce some exciting news for Ledger device owners: Ergo is
   now available for download on Ledger Live via “Developer Mode.”
+blogPhoto: /img/uploads/News_blog_12_1_1_9142bc0db1.jpg
 tags:
   - Tooling
 ---

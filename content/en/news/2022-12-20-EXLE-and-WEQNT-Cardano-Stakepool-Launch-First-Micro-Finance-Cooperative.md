@@ -8,6 +8,7 @@ subtitle: >-
   been active in the Ergo ecosystem over the last year, you will no doubt be familiar with Chris Ray
   and his work on DeCo and EXLE. DeCo continues to promote and educate the technology of Ergo to
   prospective students and developers, while EXLE has recently reached a major milestone.
+blogPhoto: /img/uploads/News_blog_20_1_43e0b87e3a.jpg
 tags:
   - Ecosystem
 ---

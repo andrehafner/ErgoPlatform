@@ -2,6 +2,7 @@
 title: The Ergo Foundation
 date: 2021-01-01T00:00:00.000Z
 slug: ergo-foundation
+blogPhoto: /img/uploads/ERGO_Foundation_CARD_FRONT_WHITE_07af937577.jpg
 tags:
   - DAOs
 ---

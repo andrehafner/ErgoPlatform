@@ -3,6 +3,7 @@ title: 'Empowering Communities: Interest-Free Loans Drive Economic Growth for Ke
 date: 2023-06-14T21:00:00.000Z
 slug: Empowering-Communities-Interest-Free-Loans-Drive-Economic-Growth-for-Kenyan-Cooperative
 author: Ergo Platform
+blogPhoto: /img/uploads/ergoblog_loans_14062023_87f2542ab5.jpg
 tags:
   - Community
   - Ecosystem

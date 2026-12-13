@@ -3,6 +3,7 @@ title: 'The Intersection of Blockchain: Rosen Bridge and New Liquidity Pools'
 date: 2024-01-25T21:00:00.000Z
 slug: Rosen-Bridge-and-New-Liquidity-Pools
 author: Ergo Platform
+blogPhoto: /img/uploads/news_blog_Intersection_91e3ea12bf.jpg
 tags:
   - Ecosystem
   - DeFi

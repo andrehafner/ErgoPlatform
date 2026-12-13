@@ -3,6 +3,7 @@ title: 塑造Rosen的未来：关于五项关键财政提案的社区呼吁
 date: 2025-07-09T14:06:00.000Z
 slug: Shaping-Rosens-Future-A-Community-Call-on-Five-Key-Treasury-Proposals
 author: Ergo Platform
+blogPhoto: /img/uploads/Rosen_binance_0dad677e9a.jpg
 tags:
   - DAOs
   - Ecosystem

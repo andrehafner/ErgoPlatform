@@ -3,6 +3,7 @@ title: 'ErgoHack Fest: First Week Update'
 date: 2022-05-17T23:00:00.000Z
 slug: ErgoHack-Fest-First-Week-Update
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_35_32644907a2.jpg
 tags:
   - Events
 ---

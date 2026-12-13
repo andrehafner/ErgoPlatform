@@ -8,6 +8,7 @@ subtitle: >-
   will deploy faster script executions, as well as utilize the space in blocks more efficiently. As
   a result of these changes, the network will process transactions at faster rates, thereby
   increasing throughput.
+blogPhoto: /img/uploads/News_blog_10_8f214a533d.jpg
 tags:
   - Tooling
 ---

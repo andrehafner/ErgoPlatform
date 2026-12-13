@@ -3,6 +3,7 @@ title: 'Ergo’s Emission Schedule: Latest Block Reduction'
 date: 2024-02-28T21:00:00.000Z
 slug: Ergo-s-Emission-Schedule-Latest-Block-Reduction
 subtitle: Ergo’s token supply is capped at 97,739,935 ERG. This is fixed and can never be altered.
+blogPhoto: /img/uploads/007_block_reduction_blognews_29022024_1bd0860b34.jpg
 tags:
   - Events
   - Core

@@ -3,6 +3,7 @@ title: The Best Blockchain Languages For Blockchain Development
 date: 2024-01-17T21:00:00.000Z
 slug: The-Best-Blockchain-Languages-For-Blockchain-Development
 author: Ergo Platform
+blogPhoto: /img/uploads/news_blog_best_languages_2_039f18505c.jpg
 tags:
   - Tooling
 ---

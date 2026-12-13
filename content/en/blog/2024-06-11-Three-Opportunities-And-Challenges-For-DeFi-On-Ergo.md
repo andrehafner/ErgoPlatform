@@ -3,6 +3,7 @@ title: Three Opportunities And Challenges For DeFi On Ergo
 date: 2024-06-11T21:00:00.000Z
 slug: Three-Opportunities-And-Challenges-For-DeFi-On-Ergo
 author: Ergo Platform
+blogPhoto: /img/uploads/news_blog_Ergo_3_oportunities_150524_349d9ee33a.jpg
 tags:
   - Explaining Ergo
 ---

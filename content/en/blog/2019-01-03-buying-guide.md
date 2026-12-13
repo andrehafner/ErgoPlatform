@@ -2,7 +2,6 @@
 title: How to buy Ergo
 date: 2019-01-03T00:00:00.000Z
 slug: buying-guide
-blogPhoto: https://storage.googleapis.com/ergo-cms-media/News_blog_57_e0d5ecfa80/News_blog_57_e0d5ecfa80.png
 tags:
   - Guides
 ---

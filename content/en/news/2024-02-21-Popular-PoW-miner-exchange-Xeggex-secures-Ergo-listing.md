@@ -6,6 +6,7 @@ subtitle: >-
   The latest Ergo Raffle has concluded, and we are happy to announce that Xeggex (pronounced Zeg-Ex)
   have secured enough ERG tokens from 59 of our community members to have ERG listed on their
   exchange!
+blogPhoto: /img/uploads/006_popular_pow_blognews_29022024_630210a721.jpg
 tags:
   - Mining
   - Announcements

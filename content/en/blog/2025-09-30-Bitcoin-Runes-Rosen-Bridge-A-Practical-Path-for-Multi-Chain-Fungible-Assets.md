@@ -3,6 +3,7 @@ title: 'Bitcoin Runes + Rosen Bridge: A Practical Path for Multi-Chain Fungible 
 date: 2025-09-30T21:00:00.000Z
 slug: Bitcoin-Runes-Rosen-Bridge-A-Practical-Path-for-Multi-Chain-Fungible-Assets
 author: Ergo Platform
+blogPhoto: /img/uploads/news_blog_auction_1_34b0e2b065.jpg
 tags:
   - Ecosystem
   - Announcement

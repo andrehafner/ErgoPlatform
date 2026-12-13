@@ -3,6 +3,7 @@ title: How To Create Smart Contracts With Ergoscript | Ergo Platform
 date: 2024-02-20T21:00:00.000Z
 slug: How-To-Create-Smart-Contracts-With-Ergoscript
 author: Ergo Platform
+blogPhoto: /img/uploads/004_how_create_smart_contracts_44ee2e7dff.jpg
 tags:
   - Tutorials
   - Tooling

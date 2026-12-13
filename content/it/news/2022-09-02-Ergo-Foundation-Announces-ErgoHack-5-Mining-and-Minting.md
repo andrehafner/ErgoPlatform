@@ -3,6 +3,7 @@ title: 'La fondazione Ergo annuncia "Ergohack V: mining and minting"'
 date: 2022-09-02T22:00:00.000Z
 slug: Ergo-Foundation-Announces-ErgoHack-5-Mining-and-Minting
 subtitle: ErgoHack V è co-presentato da Ergo Foundation, Flux, Alephium e Djed Alliance
+blogPhoto: /img/uploads/IMG_2787_a522bdcfa1.jpg
 tags:
   - Hackaton
 ---

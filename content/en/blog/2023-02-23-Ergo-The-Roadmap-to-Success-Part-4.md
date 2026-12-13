@@ -3,6 +3,7 @@ title: 'Ergo: The Roadmap to Success - Part 4'
 date: 2023-02-23T21:00:00.000Z
 slug: Ergo-The-Roadmap-to-Success-Part-4
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_31_66d0db8ef8.jpg
 tags:
   - Community
 ---

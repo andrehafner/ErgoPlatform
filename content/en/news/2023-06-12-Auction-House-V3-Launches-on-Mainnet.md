@@ -6,6 +6,7 @@ subtitle: >-
   One of Ergo’s most popular community dApps has recently released a suite of new features in
   Auction House V3. Developed by Anon_real, the Auction House was the first NFT market place on
   Ergo, enabling users the ability to buy and sell NFTs in a decentralized manner.
+blogPhoto: /img/uploads/575007_F8_8_A18_49_B7_90_F2_2_D3_CB_4_B56_AD_8_fa38473ee8.jpg
 tags:
   - Ecosystem
   - NFTs

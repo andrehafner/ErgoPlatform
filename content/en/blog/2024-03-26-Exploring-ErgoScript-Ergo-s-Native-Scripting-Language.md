@@ -3,6 +3,7 @@ title: 'Exploring ErgoScript: Ergo’s Native Scripting Language'
 date: 2024-03-26T21:00:00.000Z
 slug: Exploring-ErgoScript-Ergo-s-Native-Scripting-Language
 author: Ergo Platform
+blogPhoto: /img/uploads/Ergoscript_5a25de851a.jpg
 tags:
   - Explaining Ergo
   - Tooling

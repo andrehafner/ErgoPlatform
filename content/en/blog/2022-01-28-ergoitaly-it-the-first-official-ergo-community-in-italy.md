@@ -2,6 +2,7 @@
 title: Ergoitaly.it was born
 date: 2022-01-28T17:08:19.901Z
 author: ErGonario
+blogPhoto: /img/uploads/News_blog_58_6489b1cac7.jpg
 tags:
   - Community
 ---

@@ -3,6 +3,7 @@ title: Il voto per EIP37 è passato
 date: 2022-10-03T22:00:00.000Z
 slug: EIP37-Il-Voto-è-Passato
 subtitle: La soluzione alla difficoltà della rete offre stabilità ai minatori Ergo
+blogPhoto: /img/uploads/News_blog_10_1_dd8d92f74e.jpg
 tags:
   - mining news
 ---

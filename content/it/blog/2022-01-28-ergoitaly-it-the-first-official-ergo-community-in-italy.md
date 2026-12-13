@@ -2,6 +2,7 @@
 title: E' nata Ergoitaly.it
 date: 2022-01-27T23:00:00.000Z
 author: ErGonario
+blogPhoto: /img/uploads/News_blog_58_6489b1cac7.jpg
 tags:
   - community
 ---

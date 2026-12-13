@@ -5,6 +5,7 @@ slug: The-Ergo-Foundation-Path-to-a-Robust-Digital-Ecosystem
 subtitle: >-
   In a gesture recognizing the spirit of collaboration in the Ergo ecosystem, the Ergo Foundation
   (EF) has received a significant donation of 30,000,000 Spectrum Finance tokens (SPF).
+blogPhoto: /img/uploads/01_newsblog_EF_path_091023_1cbd77d392.jpg
 tags:
   - DAOs
   - Announcements

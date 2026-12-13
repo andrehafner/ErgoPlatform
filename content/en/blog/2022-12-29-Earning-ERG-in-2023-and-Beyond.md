@@ -3,6 +3,7 @@ title: Earning ERG in 2023 and Beyond
 date: 2022-12-29T21:00:00.000Z
 slug: Earning-ERG-in-2023-and-Beyond
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_20_2_1_7f906f8653.jpg
 tags:
   - Ecosystem
   - Basics

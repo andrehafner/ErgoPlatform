@@ -3,6 +3,7 @@ title: 'Ergo and the Autolykos Consensus Mechanism: Part I'
 date: 2022-05-30T23:00:00.000Z
 slug: Ergo-and-the-Autolykos-Consensus-Mechanism-Part-I
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_51_695882f84e.jpg
 tags:
   - Explaining Ergo
   - Mining

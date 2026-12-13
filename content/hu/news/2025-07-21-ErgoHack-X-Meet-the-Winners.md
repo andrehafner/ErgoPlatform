@@ -2,6 +2,7 @@
 title: ErgoHack X A Győztesek Bemutatása!
 date: 2025-07-21T21:00:00.000Z
 slug: ErgoHack-X-Meet-the-Winners
+blogPhoto: /img/uploads/ergohack_6aefa061e1.jpg
 tags:
   - Events
 ---

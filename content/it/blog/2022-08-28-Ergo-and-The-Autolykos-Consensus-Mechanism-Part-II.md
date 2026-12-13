@@ -3,6 +3,7 @@ title: 'Ergo e il meccanismo di consenso di Autolykos: parte II'
 date: 2022-08-28T22:00:00.000Z
 slug: Ergo-and-The-Autolykos-Consensus-Mechanism-Part-II
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_30_bc49da96a0.jpg
 tags:
   - Explainers
   - Devs

@@ -2,6 +2,7 @@
 title: Ergohack VI - Cypherpunk Finance Winners
 date: 2023-04-05T21:00:00.000Z
 slug: Ergohack-6-Cypherpunk-Finance-Winners
+blogPhoto: /img/uploads/ergohack_VI_results_05bf709f5e.jpg
 tags:
   - Events
 ---

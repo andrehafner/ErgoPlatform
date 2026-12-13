@@ -3,6 +3,7 @@ title: ErgoHack V Results
 date: 2022-11-22T21:00:00.000Z
 slug: ErgoHack-5-Results
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_46_b056336069.jpg
 tags:
   - Events
 ---

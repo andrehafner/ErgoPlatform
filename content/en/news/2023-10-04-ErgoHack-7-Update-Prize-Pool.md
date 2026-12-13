@@ -3,6 +3,7 @@ title: 'ErgoHack VII Update: Prize Pool'
 date: 2023-10-04T21:00:00.000Z
 slug: ErgoHack-7-Update-Prize-Pool
 subtitle: 'ErgoHack VII: The Future of Finance and the Path to Adoption'
+blogPhoto: /img/uploads/news_blog_update_ergohack_031023_0539f7131c.jpg
 tags:
   - Events
 ---

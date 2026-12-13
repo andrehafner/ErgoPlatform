@@ -3,6 +3,7 @@ title: 'NFTs Beyond Art: Tokenizing Real-World Assets for Global Accessibility'
 date: 2023-10-12T21:00:00.000Z
 slug: NFTs-Beyond-Art-Tokenizing-Real-World-Assets-for-Global-Accessibility
 author: Ergo Platform
+blogPhoto: /img/uploads/02_newsblog_Beyond_Art_121023_42620468f0.jpg
 tags:
   - Basics
   - NFTs

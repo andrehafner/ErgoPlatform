@@ -2,6 +2,7 @@
 title: 'DexyGold Beta Ergo Ana Ağaçta: Zincir Üzerinde Altın için Yeni Bir Standart'
 date: 2025-07-15T11:50:00.000Z
 slug: DexyGold-Beta-Hits-Ergo-Mainnet-A-New-Standard-for-On-Chain-Gold
+blogPhoto: /img/uploads/dexy_1880f3be68.jpg
 tags:
   - Ecosystem
 ---

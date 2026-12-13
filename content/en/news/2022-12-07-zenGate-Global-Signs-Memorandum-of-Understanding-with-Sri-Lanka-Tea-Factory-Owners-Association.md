@@ -5,6 +5,7 @@ slug: zenGate-Global-Signs-Memorandum-of-Understanding-with-Sri-Lanka-Tea-Factor
 subtitle: >-
   zenGate’s Palmyra ComDEX will utilize Ergo NFTs for the tokenization of commodities in Sri Lanka
   and around the world.
+blogPhoto: /img/uploads/News_blog_32_1_1_57860defb2.jpg
 tags:
   - Ecosystem
 ---

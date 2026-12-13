@@ -3,6 +3,7 @@ title: 'Stablecoins: What Are They and How Do They Work?'
 date: 2023-05-04T21:00:00.000Z
 slug: Stablecoins-What-Are-They-and-How-Do-They-Work
 author: Ergo Platform
+blogPhoto: /img/uploads/01_ergoblog_stablecoins_05052023_b61b43bb6f.jpg
 tags:
   - Basics
 ---

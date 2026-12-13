@@ -3,6 +3,7 @@ title: 'Mew Finance: Un Toolkit DeFi Giocoso per l''Ecosistema Ergo'
 date: 2025-08-12T11:00:00.000Z
 slug: Mew-Finance-A-Playful-DeFi-Toolkit-for-the-Ergo-Ecosystem
 author: Ergo Platform
+blogPhoto: /img/uploads/mew2_4d0357e287.jpg
 tags:
   - Ecosystem
   - NFTs

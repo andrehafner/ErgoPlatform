@@ -3,6 +3,7 @@ title: ErgoHack V Prizes
 date: 2022-09-18T23:00:00.000Z
 slug: ErgoHack-5-Prizes
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_46_1_904cab734c.jpg
 tags:
   - Events
 ---

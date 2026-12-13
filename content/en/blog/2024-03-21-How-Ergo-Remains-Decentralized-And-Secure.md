@@ -3,6 +3,7 @@ title: How Ergo Remains Decentralized And Secure
 date: 2024-03-21T21:00:00.000Z
 slug: How-Ergo-Remains-Decentralized-And-Secure
 author: Ergo Platform
+blogPhoto: /img/uploads/02_Ergo_blog_How_Ergo_Remains_220324_5b6bffb4c4.jpg
 tags:
   - Explaining Ergo
 ---

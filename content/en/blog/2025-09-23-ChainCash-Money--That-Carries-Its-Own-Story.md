@@ -3,6 +3,7 @@ title: 'ChainCash: Money That Carries Its Own Story'
 date: 2025-09-23T21:00:00.000Z
 slug: ChainCash-Money--That-Carries-Its-Own-Story
 author: Ergo Platform
+blogPhoto: /img/uploads/chaincash_bab4daf0ee.jpg
 tags:
   - Core
   - Explaining Ergo

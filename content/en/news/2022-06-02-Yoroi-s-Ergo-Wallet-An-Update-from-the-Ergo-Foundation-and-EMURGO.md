@@ -6,6 +6,7 @@ subtitle: >-
   For a long time, the Yoroi Wallet has been an incredibly important piece of infrastructure for the
   Ergo Community. However, until recently, the Yoroi Ergo Wallet had been prone to syncing delays,
   and accessing one’s Ergo assets had become more problematic.
+blogPhoto: /img/uploads/emurgo_2_d027a9f93c.jpg
 ---
 In order to solve these issues, the Yoroi Wallet team at EMURGO has rebuilt backend infrastructure to improve the user experience of the Yoroi Ergo Wallet. These updates to the key infrastructure have revived wallet accessibility and significantly improved the overall user experience.
 

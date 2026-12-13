@@ -3,6 +3,7 @@ title: 'Meet Your Judges: ErgoHack VI'
 date: 2023-02-05T21:00:00.000Z
 slug: Meet-Your-Judges-ErgoHack-6
 author: Ergo Platform
+blogPhoto: /img/uploads/01_ergo_Post_blog_News_Y23_M02_3_90c43a2bc6.jpg
 tags:
   - Events
 ---

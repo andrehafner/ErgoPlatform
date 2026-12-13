@@ -5,6 +5,7 @@ slug: Rosen-Bridge-Token-Launch
 subtitle: >-
   As of today, interested parties can now acquire the Rosen Bridge token (RSN) through Spectrum
   Finance DEX. This marks a significant milestone in preparation for the launch of Rosen Bridge.
+blogPhoto: /img/uploads/news_ergo_post_blog_rosentokenlaunch_6c79d33e46.jpg
 tags:
   - Ecosystem
   - DeFi

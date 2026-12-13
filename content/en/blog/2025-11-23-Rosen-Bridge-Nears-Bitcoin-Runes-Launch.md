@@ -3,6 +3,7 @@ title: Rosen Bridge Nears Bitcoin Runes Launch
 date: 2025-11-23T21:00:00.000Z
 slug: Rosen-Bridge-Nears-Bitcoin-Runes-Launch
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_ergo_smartlayer_59c0a46fa1.jpg
 tags:
   - Ecosystem Announcement
 ---

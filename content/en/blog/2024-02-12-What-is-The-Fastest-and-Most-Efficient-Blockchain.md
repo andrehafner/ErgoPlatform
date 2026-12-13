@@ -3,6 +3,7 @@ title: What is The Fastest and Most Efficient Blockchain?
 date: 2024-02-12T21:00:00.000Z
 slug: What-is-The-Fastest-and-Most-Efficient-Blockchain
 author: Ergo Platform
+blogPhoto: /img/uploads/002_fastchain_009ed9521b.jpg
 tags:
   - Basics
 ---

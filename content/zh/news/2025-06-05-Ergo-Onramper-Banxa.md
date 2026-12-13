@@ -2,6 +2,7 @@
 title: Ergo Onramper 和 Banxa 集成：法币接入与退出通道
 date: 2025-06-05T13:00:00.000Z
 slug: Ergo-Onramper-Banxa
+blogPhoto: /img/uploads/ERGO_HACK_22_380d1bb7dd.jpg
 tags:
   - Announcements
 ---

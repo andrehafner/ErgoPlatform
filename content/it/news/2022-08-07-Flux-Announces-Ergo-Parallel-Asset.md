@@ -6,6 +6,7 @@ subtitle: >-
   La Ergo Foundation è lieta di annunciare che Flux aggiungerà un nuovo asset parallelo che fornirà
   un ponte alla piattaforma Ergo. Questo ponte porterà il potenziale per l'interazione a catena con
   Ergo.
+blogPhoto: /img/uploads/unnamed_37_cd7b840e74.jpg
 tags:
   - news
 ---

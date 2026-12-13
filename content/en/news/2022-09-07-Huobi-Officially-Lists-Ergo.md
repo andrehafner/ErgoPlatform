@@ -7,6 +7,7 @@ subtitle: >-
   on a Tier 1 exchange listing. As of today, the Ergo Foundation is pleased to announce that Huobi
   cryptocurrency exchange has officially listed Ergo for trading. Per their announcement, Huobi will
   launch Ergo on their exchange with the following schedule:
+blogPhoto: /img/uploads/News_blog_50_5_d2eb0d9c56.jpg
 tags:
   - Announcements
 ---

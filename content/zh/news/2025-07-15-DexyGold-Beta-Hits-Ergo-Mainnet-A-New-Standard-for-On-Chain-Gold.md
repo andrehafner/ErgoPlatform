@@ -2,6 +2,7 @@
 title: DexyGold Beta 登陆 Ergo 主网：链上黄金的新标准
 date: 2025-07-15T11:50:00.000Z
 slug: DexyGold-Beta-Hits-Ergo-Mainnet-A-New-Standard-for-On-Chain-Gold
+blogPhoto: /img/uploads/dexy_1880f3be68.jpg
 tags:
   - Ecosystem
 ---

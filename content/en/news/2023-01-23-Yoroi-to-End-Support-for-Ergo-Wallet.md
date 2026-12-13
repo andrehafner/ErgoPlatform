@@ -5,6 +5,7 @@ slug: Yoroi-to-End-Support-for-Ergo-Wallet
 subtitle: >-
   PLEASE SHARE THIS ANNOUNCEMENT WIDELY WITHIN THE ERGO COMMUNITY. It is vitally important that all
   Ergonauts who still use Yoroi are informed about this news.
+blogPhoto: /img/uploads/News_blog_9_2_1_97edf2b214.jpg
 tags:
   - Announcements
   - Tooling

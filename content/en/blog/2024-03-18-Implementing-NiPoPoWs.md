@@ -3,6 +3,7 @@ title: Implementing NiPoPoWs
 date: 2024-03-18T21:00:00.000Z
 slug: Implementing-NiPoPoWs
 author: Ergo Platform
+blogPhoto: /img/uploads/NIPOPOWS_858bdd3fdd.jpg
 tags:
   - Core
   - Tooling

@@ -3,6 +3,7 @@ title: 'La tabella di marcia di Ergo: cosa succederà. Parte 1'
 date: 2022-09-24T22:00:00.000Z
 slug: The-Ergo-Roadmap-Cosa-Succederà-Parte-1
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_31_c43956eb17.jpg
 tags:
   - Community devs
 ---

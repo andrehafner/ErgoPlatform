@@ -2,6 +2,7 @@
 title: 'ErgoHack IX: Advancing UI/UX Design and Mining Solutions on Ergo'
 date: 2024-09-24T23:00:00.000Z
 slug: ErgoHack-9-Advancing-Design-and-Mining-Solutions-on-Ergo
+blogPhoto: /img/uploads/News_blog_ergohack9_0874f5c9d2.jpg
 tags:
   - Events
 ---

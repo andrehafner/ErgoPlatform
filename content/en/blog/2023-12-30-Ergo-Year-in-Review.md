@@ -3,6 +3,7 @@ title: 'Ergo: Year in Review 2023'
 date: 2023-12-30T21:00:00.000Z
 slug: Ergo-Year-in-Review
 author: Ergo Platform
+blogPhoto: /img/uploads/news_blog_ergo_yearinreview_b226b730f0.jpg
 tags:
   - Events
 ---

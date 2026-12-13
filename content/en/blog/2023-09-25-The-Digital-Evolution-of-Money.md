@@ -3,6 +3,7 @@ title: 'The Digital Evolution of Money. Unraveling the Shift: From Traditional C
 date: 2023-09-25T21:00:00.000Z
 slug: The-Digital-Evolution-of-Money
 author: Ergo Platform
+blogPhoto: /img/uploads/07_news_Ergohack_Digital_Evolution_of_Money_270923_867285a8c0.jpg
 tags:
   - Basics
 ---

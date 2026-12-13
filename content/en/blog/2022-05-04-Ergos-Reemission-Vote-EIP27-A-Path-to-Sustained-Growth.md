@@ -3,6 +3,7 @@ title: 'Ergo’s Reemission Vote EIP27: A Path to Sustained Growth?'
 date: 2022-05-04T23:00:00.000Z
 slug: Ergos-Reemission-Vote-EIP27-A-Path-to-Sustained-Growth
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_23_4_0c22254846.jpg
 tags:
   - Mining
 ---

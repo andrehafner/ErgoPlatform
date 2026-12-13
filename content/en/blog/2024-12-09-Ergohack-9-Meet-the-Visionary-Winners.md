@@ -3,6 +3,7 @@ title: 'Ergohack 9: Innovations in UI/UX and Mining – Meet the Visionary Winne
 date: 2024-12-09T21:00:00.000Z
 slug: Ergohack-9-Meet-the-Visionary-Winners
 author: Ergo Platform
+blogPhoto: /img/uploads/ergo_Blog_ergohack9_winners_091224_0ef80c7c43.jpg
 tags:
   - Events
   - Mining

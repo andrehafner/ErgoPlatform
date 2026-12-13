@@ -3,6 +3,7 @@ title: The Benefits of the eUTXO Model
 date: 2023-06-07T21:00:00.000Z
 slug: The-Benefits-of-the-eUTXO-Model
 author: Ergo Platform
+blogPhoto: /img/uploads/ergoblog_e_UTXO_model_05062023_e2efbe5cf2.jpg
 tags:
   - Explaining Ergo
 ---

@@ -3,6 +3,7 @@ title: Privacy on Ergo - A Fundamental Human Right
 date: 2023-02-15T21:00:00.000Z
 slug: Privacy-on-Ergo-A-Fundamental-Human-Right
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_38_1_8371e40f36.jpg
 tags:
   - Privacy
   - Basics

@@ -3,6 +3,7 @@ title: 'Comparing Lending Protocols: UTXO Model vs. Account Model'
 date: 2024-05-20T21:00:00.000Z
 slug: Comparing-Lending-Protocols-UTXO-Model-vs-Account-Model
 author: Ergo Platform
+blogPhoto: /img/uploads/ckblog_26293330c4.jpg
 tags:
   - Basics
 ---

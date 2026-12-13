@@ -2,6 +2,7 @@
 title: 'ErgoHack VII: The Future of Finance and the Path to Adoption'
 date: 2023-08-23T21:00:00.000Z
 slug: ErgoHack-7-The-Future-of-Finance-and-the-Path-to-Adoption
+blogPhoto: /img/uploads/ergo_news_blog_ergohack_VII_bb04c6b160.jpg
 tags:
   - Events
 ---

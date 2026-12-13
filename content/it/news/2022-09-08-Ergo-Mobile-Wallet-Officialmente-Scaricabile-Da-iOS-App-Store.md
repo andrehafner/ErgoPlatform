@@ -6,6 +6,7 @@ subtitle: >-
   Ci sono state alcune notizie molto interessanti questa settimana in termini di portafogli Ergo.
   Non solo il supporto Ergo è stato aggiunto a Zelcore Wallet, ma l'Ergo Mobile Wallet è stato
   ufficialmente elencato nell'App Store di Apple iOS.
+blogPhoto: /img/uploads/News_blog_50_6_d04b99e4f5.jpg
 tags:
   - news community
 ---

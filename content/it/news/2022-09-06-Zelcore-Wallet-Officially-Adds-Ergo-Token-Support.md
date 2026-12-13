@@ -10,6 +10,7 @@ subtitle: >-
   Con questa notizia, gli Ergonauti possono ora utilizzare Zelcore per interagire con dApp e mercati
   Ergo (come mercati NFT, Spectrum, ErgoPad e molti altri), oltre a scambiare $ FLUX e $ ERG tramite
   la funzione Fusion del portafoglio.
+blogPhoto: /img/uploads/News_blog_50_4_a9650e46b7.jpg
 tags:
   - news community
 ---

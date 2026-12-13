@@ -3,6 +3,7 @@ title: 'ErgoHack IX: Next Steps Towards Increased Adoption'
 date: 2024-10-20T21:00:00.000Z
 slug: ErgoHack-9-Next-Steps-Towards-Increased-Adoption
 author: Ergo Platform
+blogPhoto: /img/uploads/199_D598_D_9_CE_5_4_A9_C_B3_CF_A1_B4_F14_F7_B41_46c3716e34.jpg
 tags:
   - Events
 ---

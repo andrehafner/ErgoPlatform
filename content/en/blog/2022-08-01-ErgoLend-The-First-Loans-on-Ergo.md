@@ -3,6 +3,7 @@ title: 'ErgoLend: The First Loans on Ergo'
 date: 2022-08-01T23:00:00.000Z
 slug: ErgoLend-The-First-Loans-on-Ergo
 author: Ergo Platform
+blogPhoto: /img/uploads/News_blog_10_4_b67280c30a.jpg
 tags:
   - Ecosystem
 ---

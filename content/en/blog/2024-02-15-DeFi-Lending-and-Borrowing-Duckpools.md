@@ -3,6 +3,7 @@ title: 'DeFi Lending and Borrowing: Duckpools'
 date: 2024-02-15T21:00:00.000Z
 slug: DeFi-Lending-and-Borrowing-Duckpools
 author: Ergo Platform
+blogPhoto: /img/uploads/005_duckpools_8e7507203b.jpg
 tags:
   - Tutorials
   - Ecosystem

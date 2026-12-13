@@ -3,6 +3,7 @@ title: EIP37 Vote Passes
 date: 2022-10-04T21:00:00.000Z
 slug: EIP37-Vote-Passes
 subtitle: Solution to Network Difficulty Offers Stability for Ergo Miners
+blogPhoto: /img/uploads/News_blog_10_1_dd8d92f74e.jpg
 tags:
   - Core
   - Mining

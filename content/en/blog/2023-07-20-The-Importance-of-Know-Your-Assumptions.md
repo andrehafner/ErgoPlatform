@@ -5,6 +5,7 @@ title: >-
 date: 2023-07-20T21:00:00.000Z
 slug: The-Importance-of-Know-Your-Assumptions
 author: Ergo Platform
+blogPhoto: /img/uploads/001_news_blog_kya_b24f2134ed.jpg
 tags:
   - Basics
 ---
