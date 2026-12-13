@@ -96,8 +96,10 @@ function fill(html, ctx) {
     return m;
   });
 }
+// shown on blog cards when a post has no blogPhoto
+const DEFAULT_COVER = '/img/default-cover.svg';
 function postCard(p, lang) {
-  return `<article class="x-card"><a href="${esc(p.url)}" class="x-card-img">${p.image ? `<img src="${esc(p.image)}" alt="" loading="lazy" width="335" height="188">` : ''}</a>
+  return `<article class="x-card"><a href="${esc(p.url)}" class="x-card-img"><img src="${esc(p.image || DEFAULT_COVER)}" alt="" loading="lazy" width="335" height="188"></a>
   <div class="x-card-body"><p class="x-card-date">${fmtDate(p.date, lang)}${p.author ? ` · ${esc(p.author)}` : ''}</p><h2><a href="${esc(p.url)}">${esc(truncate(p.title, 90))}</a></h2><p class="x-card-text">${esc(truncate(p.summary, 160))}</p>
   ${p.tags.length ? `<p class="x-tags">${p.tags.map(tg => `<a href="/${p.lang}/tags/${encodeURIComponent(tagSlug(tg))}/">${esc(tg)}</a>`).join('')}</p>` : ''}</div></article>`;
 }
