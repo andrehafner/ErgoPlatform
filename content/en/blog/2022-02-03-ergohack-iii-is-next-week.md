@@ -5,8 +5,7 @@ author: Ergo Foundation
 authorPhoto: /img/uploads/logo.png
 blogPhoto: /img/uploads/02_ergoblog_cover_03012022-1-.png
 tags:
-  - Building Ergo
-  - Ergo Team
+  - Events
 ---
 <!--StartFragment-->
 
@@ -22,10 +21,10 @@ In previous ErgoHacks, we have seen various projects strengthen their concept an
 
 
 
-1. **Raffle:** The incentivized crowdfunding platform offers the opportunity to create social change and fundraise for various projects. Raised funds are safe and held in non-interactive boxes governed by smart contracts. For full details, take a look at [ErgoHack Wonders: The Ergo Raffle](https://ergoplatform.org/en/blog/2021-11-30-ergohack-wonders-i-the-ergo-raffle/) for more details! 
-2. **SmartPools:** This project was proposed during ErgoHack I as a solution to the risk of mining pool centralization. The concept of SmartPools is an on-chain governed mining alternative to centralized pools. In the second hackathon, another team adopted the idea and built it into [GetBlok.io](https://ergoplatform.org/en/blog/2021-11-19-ergo-smartpools-and-decentralized-mining/). The smart-contract based mining pools help verify all miners have their rightful share from block rewards while also offering more transparency than centralized pools.
+1. **Raffle:** The incentivized crowdfunding platform offers the opportunity to create social change and fundraise for various projects. Raised funds are safe and held in non-interactive boxes governed by smart contracts. For full details, take a look at [ErgoHack Wonders: The Ergo Raffle](https://ergoplatform.org/blog/2021-11-30-ergohack-wonders-i-the-ergo-raffle/) for more details! 
+2. **SmartPools:** This project was proposed during ErgoHack I as a solution to the risk of mining pool centralization. The concept of SmartPools is an on-chain governed mining alternative to centralized pools. In the second hackathon, another team adopted the idea and built it into [GetBlok.io](https://ergoplatform.org/blog/2021-11-19-ergo-smartpools-and-decentralized-mining/). The smart-contract based mining pools help verify all miners have their rightful share from block rewards while also offering more transparency than centralized pools.
 3. **ErgoLend:** The winner of ErgoHack II is not only building a lending platform dApp (ErgoLend) governed by Ergo smart contracts, they are also the team behind Ergo Learn! They have recently rebranded Ergo Learn as DeCo (Decentralized Collaboration) and have developed a curriculum for teaching people about ErgoScript and eUTXO based contracts. Check out their [post](https://www.reddit.com/r/ergonauts/comments/sbisga/ergolearn_now_known_as_deco_will_begin_meetups/) for information on their course!
-4. **ErgoPad:** This project started as a simple framework for tracking native Ergo assets and now has developed into the [first launch pad on the Ergo](https://ergoplatform.org/en/blog/2021-12-14-ergopad-ergos-first-ido-platform/) blockchain. The platform aims to provide a flexible alternative for new projects looking to launch initial DEX offerings on Ergo. 
+4. **ErgoPad:** This project started as a simple framework for tracking native Ergo assets and now has developed into the [first launch pad on the Ergo](https://ergoplatform.org/blog/2021-12-14-ergopad-ergos-first-ido-platform/) blockchain. The platform aims to provide a flexible alternative for new projects looking to launch initial DEX offerings on Ergo. 
 
 
 

@@ -5,7 +5,8 @@ author: mx
 authorPhoto: /img/uploads/mx.png
 blogPhoto: /img/uploads/emily-morter-8xaa0f9yqne-unsplash.jpg
 tags:
-  - Ergo Team
+  - Explaining Ergo
+  - Ecosystem
 ---
 **Robert Kornacki**
 

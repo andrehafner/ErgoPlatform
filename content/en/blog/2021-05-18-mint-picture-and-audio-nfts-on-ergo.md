@@ -5,7 +5,9 @@ author: KPTX
 authorPhoto: /img/uploads/ergoprofil.png
 blogPhoto: /img/uploads/ergauction.png
 tags:
-  - Building Ergo
+  - Basics
+  - NFTs
+  - Tutorials
 ---
 <!--StartFragment-->
 
@@ -27,7 +29,7 @@ As a layer1 project focusing heavily on improving security, scalability, and usa
 
 
 
-In order to encourage the community to try out the NFT features provided in the Ergo ecosystem, we have [launched a NFT artwork contest](https://ergoplatform.org/en/blog/2021-02-12-2000-erg-in-prizes-to-be-won-in-the-ergo-digital-art-competition/) and recently [announced the winners](https://ergoplatform.org/en/blog/2021-03-18-ergo-art-competition-winners-announced/) of the three selected categories. They have received up to 2000 ERG in prizes, split by the winners of three different categories.
+In order to encourage the community to try out the NFT features provided in the Ergo ecosystem, we have [launched a NFT artwork contest](https://ergoplatform.org/blog/2021-02-12-2000-erg-in-prizes-to-be-won-in-the-ergo-digital-art-competition/) and recently [announced the winners](https://ergoplatform.org/blog/2021-03-18-ergo-art-competition-winners-announced/) of the three selected categories. They have received up to 2000 ERG in prizes, split by the winners of three different categories.
 
 ### Part 1: Setting up and funding your ERG wallet
 

@@ -4,8 +4,6 @@ date: 2021-04-26T18:19:48.338Z
 author: Ergo Foundation
 authorPhoto: /img/uploads/logotype_black_circle.svg
 blogPhoto: /img/uploads/ergomanifesto.png
-tags:
-  - Ergo Team
 ---
 ##### Ergo Manifesto dúfa vo vzdelanie a ukážku vízie, čo blockchain technológia môže dosiahnuť. Dúfame, že vybudujeme spoločnosť prostredníctvom horizontálnej spolupráce pomocou rozdeľovania práce, obchodu, výmeny, solidarity a vzájomnej pomoci.
 

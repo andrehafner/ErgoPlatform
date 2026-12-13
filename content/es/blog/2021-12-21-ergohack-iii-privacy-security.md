@@ -1,11 +1,9 @@
 ---
-title: "ErgoHack III: Privacidad y seguridad"
+title: 'ErgoHack III: Privacidad y seguridad'
 date: 2021-12-22T12:31:54.000Z
 author: Ergo Foundation (translated by Daniu, original version will always prevail)
 authorPhoto: /img/uploads/ergo_foundation_logo_vertical.png
 blogPhoto: /img/uploads/ergohack33.png
-tags:
-  - Building Ergo
 ---
 <!--StartFragment-->
 
@@ -57,7 +55,7 @@ El evento comenzará el viernes 11 de febrero y finalizará el domingo 13 de feb
 
 ### Evaluación y Premios: 
 
-El jurado se reunirá una semana después del final de ErgoHack III para decidir los ganadores. Se evaluará a los equipos por su familiaridad con ErgoScript y la implementación de las ideas y su presentación. Consulte los resultados de [ErgoHack I](https://curiaregiscrypto.medium.com/ergohack-results-f7d72711a9db) y [ErgoHack II](https://ergoplatform.org/en/blog/2021-10-21-ergohack-ii-results/) Para ver a los ganadores del pasado.
+El jurado se reunirá una semana después del final de ErgoHack III para decidir los ganadores. Se evaluará a los equipos por su familiaridad con ErgoScript y la implementación de las ideas y su presentación. Consulte los resultados de [ErgoHack I](https://curiaregiscrypto.medium.com/ergohack-results-f7d72711a9db) y [ErgoHack II](https://ergoplatform.org/blog/2021-10-21-ergohack-ii-results/) Para ver a los ganadores del pasado.
 
 Todos los participantes deberán documentar sus proyectos y enviar sus presentaciones al final del evento.
 

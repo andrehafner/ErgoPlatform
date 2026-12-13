@@ -1,11 +1,12 @@
 ---
 title: Proof of Work, Energy and Ergo
 date: 2022-03-29T15:53:03.342Z
-author: "Ergo Platform "
+author: Ergo Platform
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/news-blog-50.png
 tags:
-  - Building Ergo
+  - Explaining Ergo
+  - Mining
 ---
 ## Introduction
 
@@ -59,9 +60,9 @@ Every blockchain has unique characteristics that result from different design ch
 
 * [Sigma Protocols](https://docs.ergoplatform.com/dev/scs/#sigma-protocols): Efficient and composable proof-of-knowledge protocols that are necessary to create some kinds of dApps.
 * [Autolykos](https://ergoplatform.org/docs/ErgoPow.pdf): PoW algorithm with efficient use of electricity. It is [ASIC resistant](https://safex.org/asic-resistant-cryptocurrencies-the-key-to-decentralization/), which improves mining decentralization.\[1]
-* [eUTXO](https://docs.ergoplatform.com/dev/protocol/eutxo/): Extended unspent transaction output eliminates the need to maintain blockchain state. It also allows for transaction [cost predictability](https://ergoplatform.org/en/blog/2022-02-09-ergos-hybrid-method-for-counting-costs/).
+* [eUTXO](https://docs.ergoplatform.com/dev/protocol/eutxo/): Extended unspent transaction output eliminates the need to maintain blockchain state. It also allows for transaction [cost predictability](https://ergoplatform.org/blog/2022-02-09-ergos-hybrid-method-for-counting-costs/).
 * [Non-Interactive Proofs of Proof-of-Work (NIPoPoW)](https://nipopows.com/): An index to a PoW blockchain that can quickly verify individual transactions. It supports light clients and some sidechain implementations.
-* [Storage Rent](https://ergoplatform.org/en/blog/2022-02-18-ergo-explainer-storage-rent/): Keeps coins in circulation, reduces the size of the chain and incentivizes miners by charging a small fee for storage every four years.
+* [Storage Rent](https://ergoplatform.org/blog/2022-02-18-ergo-explainer-storage-rent/): Keeps coins in circulation, reduces the size of the chain and incentivizes miners by charging a small fee for storage every four years.
 
 Ergo is a PoW blockchain designed to be more energy efficient than Bitcoin. But, how much efficiency is enough? Some features, like the eUTXO model, can work with a variety of consensus mechanisms, including PoW and PoS. 
 

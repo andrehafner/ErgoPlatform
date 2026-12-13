@@ -1,11 +1,12 @@
 ---
-title: Ledger Network integrates Ergo Network
+title: Ledger Integration begins
 date: 2021-05-07T09:51:59.965Z
 author: Ergo Foundation
 authorPhoto: /img/uploads/logotype_black_circle.svg
 blogPhoto: /img/uploads/ledger_integration.jpg
 tags:
-  - Partnerships
+  - Announcements
+  - Tooling
 ---
 <!--StartFragment-->
 
@@ -49,11 +50,11 @@ Founded by some of the leading technologists in the sector. ERGO is a Proof of W
 
 
 
-ERGOs [Sigma protocols](https://ergoplatform.org/en/blog/2020_03_16_ergo_sigma/) and blockchain architecture allow for what otherwise would be very difficult in conventional smart contract platforms. The use cases for financial contracts are endless, including the issuance of decentralized [stablecoins](https://ergoplatform.org/en/blog/2021-02-05-building-ergo-how-the-ageusd-stablecoin-works/), [NFTs](https://ergoplatform.org/en/blog/2020-10-16-announcing-the-auction-house-nft-marketplace-on-ergo/), [Oracle pools](https://ergoplatform.org/en/blog/2020-08-31-ergos-oracle-pools-and-what-they-mean-for-the-ecosystem/), and [decentralized mixers](https://ergoplatform.org/en/blog/2020_03_20_ergo_mixer/), among many other things.
+ERGOs [Sigma protocols](https://ergoplatform.org/blog/2020_03_16_ergo_sigma/) and blockchain architecture allow for what otherwise would be very difficult in conventional smart contract platforms. The use cases for financial contracts are endless, including the issuance of decentralized [stablecoins](https://ergoplatform.org/blog/2021-02-05-building-ergo-how-the-ageusd-stablecoin-works/), [NFTs](https://ergoplatform.org/blog/2020-10-16-announcing-the-auction-house-nft-marketplace-on-ergo/), [Oracle pools](https://ergoplatform.org/blog/2020-08-31-ergos-oracle-pools-and-what-they-mean-for-the-ecosystem/), and [decentralized mixers](https://ergoplatform.org/blog/2020_03_20_ergo_mixer/), among many other things.
 
 
 
-You can read Ergo’s Manifesto [here](https://ergoplatform.org/en/blog/2021-04-26-the-ergo-manifesto/)
+You can read Ergo’s Manifesto [here](https://ergoplatform.org/blog/2021-04-26-the-ergo-manifesto/)
 
 
 

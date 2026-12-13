@@ -5,7 +5,8 @@ author: root7Z
 authorPhoto: /img/uploads/rootz-the-storyteller-4root7z.png
 blogPhoto: /img/uploads/pool.png
 tags:
-  - Building Ergo
+  - Explaining Ergo
+  - Ecosystem
 ---
 <!--StartFragment-->
 
@@ -63,7 +64,7 @@ Because it's in their best interest, individual oracles will choose to behave in
 
 
 
-<https://ergoplatform.org/en/blog/2020-11-09-first-steps-towards-interoperability-with-cardano-oracles/>
+<https://ergoplatform.org/blog/2020-11-09-first-steps-towards-interoperability-with-cardano-oracles/>
 
 
 

@@ -5,8 +5,7 @@ author: Ergo Team
 authorPhoto: /img/uploads/logotype_black_circle.svg
 blogPhoto: /img/uploads/frame-1.png
 tags:
-  - Building Ergo
-  - Ergo Team
+  - Announcements
 ---
 *Your portal to Ergo’s dApp universe is opening.*
 
@@ -20,11 +19,11 @@ As it becomes the default site for accessing dApps, more and more devs will add 
 
 So far, five dApps are listed on Sigmaverse:
 
-* [Ergo Auction House](https://ergoauctions.org/): Ergo’s NFT market ([read more](https://ergoplatform.org/en/blog/2020-10-16-announcing-the-auction-house-nft-marketplace-on-ergo/))
-* [ErgoMixer](https://github.com/ergoMixer/ergoMixBack): trustless, self-sovereign mixing for ERG and Ergo tokens ([read more](https://ergoplatform.org/en/blog/2020_03_20_ergo_mixer/))
+* [Ergo Auction House](https://ergoauctions.org/): Ergo’s NFT market ([read more](https://ergoplatform.org/blog/2020-10-16-announcing-the-auction-house-nft-marketplace-on-ergo/))
+* [ErgoMixer](https://github.com/ergoMixer/ergoMixBack): trustless, self-sovereign mixing for ERG and Ergo tokens ([read more](https://ergoplatform.org/blog/2020_03_20_ergo_mixer/))
 * [ErgoUtils](https://ergoutils.org/): Issue tokens and NFTs on Ergo 
-* [Oracle Pools](https://explorer.ergoplatform.com/en/oracle-pools-list): Ergo’s decentralised, extended UTXO approach to oracles ([read more](https://ergoplatform.org/en/blog/2020-08-31-ergos-oracle-pools-and-what-they-mean-for-the-ecosystem/))
-* [Zero-Knowledge Treasury](https://github.com/anon-real/DistributedSigsServer): create joint digital signatures with bespoke conditions ([read more](https://ergoplatform.org/en/blog/2020-09-04-announcing-the-zk-treasury-on-ergo/))
+* [Oracle Pools](https://explorer.ergoplatform.com/en/oracle-pools-list): Ergo’s decentralised, extended UTXO approach to oracles ([read more](https://ergoplatform.org/blog/2020-08-31-ergos-oracle-pools-and-what-they-mean-for-the-ecosystem/))
+* [Zero-Knowledge Treasury](https://github.com/anon-real/DistributedSigsServer): create joint digital signatures with bespoke conditions ([read more](https://ergoplatform.org/blog/2020-09-04-announcing-the-zk-treasury-on-ergo/))
 
 To include your dApp in Sigmaverse, create a new folder at https://github.com/ergoplatform/sigmaverse folder applications/{dAppName}, and in this folder create a new file, overview.md, with the following contents and structure:
 

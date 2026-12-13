@@ -1,16 +1,13 @@
 ---
-title: "Ergo & Blockchain: Tokenomics and Finance"
+title: 'Ergo & Blockchain: Tokenomics and Finance'
 date: 2021-11-05T11:57:53.343Z
 author: root7Z
 authorPhoto: /img/uploads/rootz-the-storyteller-4root7z.png
 blogPhoto: /img/uploads/covertok-finance.png
-tags:
-  - Building Ergo
-  - Roadmap
 ---
 <!--StartFragment-->
 
-Il seguente articolo esaminerà gli aspetti fondamentali delle criptovalute, della finanza decentralizzata (DeFi), della tokenomica e del percorso del protocollo Ergo. Per il primo episodio della serie Ergo & Blockchain, vedere [Ergo & Blockchain: Cryptocurrency Sphere](https://ergoplatform.org/en/blog/2021-10-26-ergo-blockchain-cryptocurrency-sphere/).
+Il seguente articolo esaminerà gli aspetti fondamentali delle criptovalute, della finanza decentralizzata (DeFi), della tokenomica e del percorso del protocollo Ergo. Per il primo episodio della serie Ergo & Blockchain, vedere [Ergo & Blockchain: Cryptocurrency Sphere](https://ergoplatform.org/blog/2021-10-26-ergo-blockchain-cryptocurrency-sphere/).
 
 ## Crypto, Blockchain e Finanza
 
@@ -48,7 +45,7 @@ Nei progetti PoS in cui i VC hanno un vantaggio, inevitabilmente, la posta in gi
 
 Ergo ha una fornitura hard-capped di 97 milioni di ERG, che saranno emessi in 8 anni. Il programma di emissione può sembrare aggressivo, tuttavia va notato che l'80% della fornitura totale di Bitcoin è già stato emesso durante i suoi primi 8 anni e l'88% è in circolazione a partire da oggi. L'offerta ERG circolante è di 45 milioni, pari al 46% dell'offerta totale. Il resto dell'emissione della fornitura verrà rilasciato nei prossimi sei anni prima che i premi del consenso PoW scendano a zero. Da lì in poi, Storage Rent e le commissioni di transazione pagate dagli utenti forniranno incentivi economici ai minatori per far funzionare le loro attrezzature. 
 
-Ergo’s protocol offers another economic incentive for miners, called [Storage Rent](https://ergoplatform.org/en/blog/2020_04_21_ergo_positioning/). The Storage Rent component is a proposition to eradicate unused data bytes (dust) from the blockchain. Every four years, users will need to pay 0.13 ERGs per unused UTXO box . Unused or lost coins will be mineable and eventually flow back into circulation. This is a commitment to secure future cash flow and create a more liquid crypto economy. Users can simply move their coins every four years to avoid paying unnecessary storage rent.
+Ergo’s protocol offers another economic incentive for miners, called [Storage Rent](https://ergoplatform.org/blog/2020_04_21_ergo_positioning/). The Storage Rent component is a proposition to eradicate unused data bytes (dust) from the blockchain. Every four years, users will need to pay 0.13 ERGs per unused UTXO box . Unused or lost coins will be mineable and eventually flow back into circulation. This is a commitment to secure future cash flow and create a more liquid crypto economy. Users can simply move their coins every four years to avoid paying unnecessary storage rent.
 
 ## Trasformazione sociale
 

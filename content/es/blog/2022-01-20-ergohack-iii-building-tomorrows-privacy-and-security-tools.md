@@ -1,12 +1,9 @@
 ---
-title: "ErgoHack III: Construyendo la privacidad y seguridad del mañana"
+title: 'ErgoHack III: Construyendo la privacidad y seguridad del mañana'
 date: 2022-01-20T20:18:19.351Z
 author: Ergo Foundation (translated by Daniu, original version will always prevail)
 authorPhoto: /img/uploads/logo.png
 blogPhoto: /img/uploads/07_ergoblog_cover_01202022-1-.png
-tags:
-  - Building Ergo
-  - Ergo Team
 ---
 <!--StartFragment-->
 

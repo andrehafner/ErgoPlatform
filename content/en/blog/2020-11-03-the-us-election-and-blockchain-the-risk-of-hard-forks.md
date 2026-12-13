@@ -1,11 +1,11 @@
 ---
-title: "The US Election and Blockchain: the Risk of Hard Forks"
+title: 'The US Election and Blockchain: the Risk of Hard Forks'
 date: 2020-11-03T07:08:08.016Z
 author: Guy Brandon
 authorPhoto: /img/uploads/guy_brandon.jpg
 blogPhoto: /img/uploads/forks.jpg
 tags:
-  - Building Ergo
+  - Basics
 ---
 <!--StartFragment-->
 

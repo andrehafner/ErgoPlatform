@@ -1,12 +1,9 @@
 ---
-title: "Ergo & Blockchain: Economia de Token e Finanças"
+title: 'Ergo & Blockchain: Economia de Token e Finanças'
 date: 2021-11-05T11:57:53.343Z
 author: root7Z
 authorPhoto: /img/uploads/rootz-the-storyteller-4root7z.png
 blogPhoto: /img/uploads/covertok-finance.png
-tags:
-  - Construindo Ergo
-  - Roadmap
 ---
 <!--StartFragment-->
 

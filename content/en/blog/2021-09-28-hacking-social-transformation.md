@@ -5,14 +5,13 @@ author: Ergo Foundation
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/hacking-for-social.png
 tags:
-  - Building Ergo
-  - Roadmap
+  - Events
 ---
 <!--StartFragment-->
 
 As we get closer to ErgoHack II: Social Transformation, the discussion around blockchain and cryptocurrency adoption is attracting more attention. Bitcoin is now recognized as legal tender in El Salvador, thirteen years after its creation as a peer-to-peer cash system. Additionally, smart contracts, DeFi and NFTs are becoming more integrated in our daily lives.  As activity increases in blockchain networks, more users and developers continue to join and access this important technology.
 
-**Alex (Kushti) Chepurnoy writes in the [Ergo Manifesto](https://ergoplatform.org/en/blog/2021-04-26-the-ergo-manifesto/) that:**
+**Alex (Kushti) Chepurnoy writes in the [Ergo Manifesto](https://ergoplatform.org/blog/2021-04-26-the-ergo-manifesto/) that:**
 
 > “Cryptocurrency should provide tools to enrich ordinary people. Their small businesses providing no much above making ends meet, not depersonalized big financial capital. This is what inspired me. This is my dream.”
 

@@ -5,7 +5,8 @@ author: Guy Brandon
 authorPhoto: /img/uploads/guy_brandon.jpg
 blogPhoto: /img/uploads/drew-beamer-xu5mqq0chck-unsplash.jpg
 tags:
-  - Building Ergo
+  - Explaining Ergo
+  - Basics
 ---
 <!--StartFragment-->
 
@@ -37,6 +38,6 @@ Using ErgoScript, developers can neatly and reliably attach customisable conditi
 
 Ergo is therefore the next stage in the evolution of programmable money: a qualitatively better currency, at a time when money is losing its value before our eyes.
 
-**Learn more about [ErgoScript and Ergo’s Sigma Protocols](https://ergoplatform.org/en/software/).**
+**Learn more about [ErgoScript and Ergo’s Sigma Protocols](https://ergoplatform.org/discover/#DiscoverERG/).**
 
 <!--EndFragment-->

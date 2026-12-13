@@ -5,7 +5,7 @@ author: Ergo Platform
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/news-blog-32.png
 tags:
-  - Building Ergo
+  - Ecosystem
 ---
 >*Night Owl aims to harness Ergo’s capabilities to recreate the casino industry utilizing a unique approach that will remove centralization and integrate transparency & fairness as its core values.*
 

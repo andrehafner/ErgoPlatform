@@ -1,16 +1,15 @@
 ---
-title: "Ergo & Blockchain: Tokenomics and Finance"
+title: 'Ergo & Blockchain: Tokenomics and Finance'
 date: 2021-11-05T11:57:53.343Z
 author: root7Z
 authorPhoto: /img/uploads/rootz-the-storyteller-4root7z.png
 blogPhoto: /img/uploads/covertok-finance.png
 tags:
-  - Building Ergo
-  - Roadmap
+  - Basics
 ---
 <!--StartFragment-->
 
-The following article will look into core aspects of cryptocurrencies, decentralized finance (DeFi), tokenomics and the path of the Ergo Protocol. For the first episode in the Ergo & Blockchain series, please see [Ergo & Blockchain: Cryptocurrency Sphere](https://ergoplatform.org/en/blog/2021-10-26-ergo-blockchain-cryptocurrency-sphere/).
+The following article will look into core aspects of cryptocurrencies, decentralized finance (DeFi), tokenomics and the path of the Ergo Protocol. For the first episode in the Ergo & Blockchain series, please see [Ergo & Blockchain: Cryptocurrency Sphere](https://ergoplatform.org/blog/2021-10-26-ergo-blockchain-cryptocurrency-sphere/).
 
 ## Crypto, Blockchain and  Finance
 
@@ -28,11 +27,8 @@ Ergo chose the PoW model with a fair launch and designed a treasury allocation f
 
 In the PoS model launch, there is often a certain amount of foundation/team allocation and generally there is also the VC allocation in pre-sale. These allocations can either be vested linearly or unlocked at launch and investors can get coins at an ICO or secondary markets. Because these proportions can take up to huge numbers or sometimes more than 50%, it means that the core team has the liquidity and therefore the market-making power in the initial phases. Given that ICO prices are usually a couple of times higher than pre-sale rounds, retail investors will have a disadvantageous position compared to VCs. 
 
-Below is an infographic displaying a comparison of token allocations for PoS projects:
-
-![](https://lh4.googleusercontent.com/WD0VaTu3CgW0kuJdJE6BWqR3RtPPOkxAWLlLZWG6jEgeLlOHq9NwLeHuoKeufJJSTTceg8iasKpxpgLm9pltgLOUa8vgQlNaMtxNIJYemsusdtBaq2qK4t9K5B4oszMv0uNAT0np)
-
-by: tortodelivery
+Below is an infographic displaying a comparison of token allocations for various projects
+![Fairest-of-them-all_smol.png](https://storage.googleapis.com/ergo-cms-media/Fairest_of_them_all_smol_9290ccadb3/Fairest_of_them_all_smol_9290ccadb3.png)
 
 ## Tokenomics
 
@@ -48,7 +44,7 @@ In PoS projects where VCs have a head start, inevitably, the bigger stake gets b
 
 Ergo has a hard-capped supply of 97 million ERGs, which will be emitted over 8 years. The emission schedule may seem aggressive, however it should be noted that 80% of Bitcoin’s total supply has already emitted during its first 8 years and 88% is in circulation as of today. The circulating ERG supply is at 45 million, representing 46% of the total supply. The rest of the supply emission will be released over the next six years before PoW consensus rewards drop to zero. From there on, Storage Rent and the transaction fees paid by users will provide economic incentives for miners to run their equipment. 
 
-Ergo’s protocol offers another economic incentive for miners, called [Storage Rent](https://ergoplatform.org/en/blog/2020_04_21_ergo_positioning/). The Storage Rent component is a proposition to eradicate unused data bytes (dust) from the blockchain. Every four years, users will need to pay 0.13 ERGs per unused UTXO box . Unused or lost coins will be mineable and eventually flow back into circulation. This is a commitment to secure future cash flow and create a more liquid crypto economy. Users can simply move their coins every four years to avoid paying unnecessary storage rent.
+Ergo’s protocol offers another economic incentive for miners, called [Storage Rent](https://ergoplatform.org/blog/2020_04_21_ergo_positioning/). The Storage Rent component is a proposition to eradicate unused data bytes (dust) from the blockchain. Every four years, users will need to pay 0.13 ERGs per unused UTXO box . Unused or lost coins will be mineable and eventually flow back into circulation. This is a commitment to secure future cash flow and create a more liquid crypto economy. Users can simply move their coins every four years to avoid paying unnecessary storage rent.
 
 ## Social Transformation
 

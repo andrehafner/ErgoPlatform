@@ -1,11 +1,11 @@
 ---
 title: The Ergo Manifesto
-date: 2021-04-26T18:19:48.338Z
+date: 2022-09-03T18:19:00.000Z
 author: Ergo Foundation
 authorPhoto: /img/uploads/logotype_black_circle.svg
 blogPhoto: /img/uploads/ergomanifesto.png
 tags:
-  - Ergo Team
+  - Manifesto
 ---
 ##### Il Manifesto Ergo desidera educare e offrire una panoramica di ciò che la tecnologia blockchain può raggiungere. Speriamo di costruire una società attraverso la cooperazione orizzontale, attraverso la produzione sotto la divisione del lavoro, il commercio e lo scambio, la solidarietà e l'aiuto reciproco.
 
@@ -229,13 +229,13 @@ L'obiettivo di Ergonomic Money è creare denaro e contratti intelligenti per tut
 
 *In caso di violazione intenzionale di uno qualsiasi di questi principi, il protocollo risultante non dovrebbe essere chiamato Ergo*  
 
-1. **Prima la decentralizzazione**
+1.  **Prima la decentralizzazione**
 
 Ergo dovrebbe essere il più decentralizzato possibile. Sforzati sempre di diffonderti e crescere. I leader sociali di qualsiasi parte, gli sviluppatori di software, i produttori di hardware, i minatori, i fondi devono evitare i punti centrali di fallimento. Tutti gli attori la cui assenza interromperà la funzione del sistema devono disporre di piani di emergenza in caso di interruzione. Il decentramento nasce dall'educazione e dall'adozione. Gli strumenti che costruiamo hanno bisogno di documentazione; la comunità ha bisogno di partecipare e crescere attivamente. Insegna agli altri a utilizzare e adattare gli strumenti. Internet è un potente motore di decentralizzazione e può essere un potente strumento per insegnare. Il decentramento nasce dall'educazione, sia dal lato dello sviluppo che dal lato dell'utenza. 
 
 Dovrebbero essere evitati comportamenti dannosi che potrebbero compromettere la sicurezza della rete. Se questi eventi dovessero comparire durante la vita di Ergo, la comunità dovrebbe considerare modi per ridurre il loro livello di impatto. Ci saranno sempre coloro che cercheranno di distruggere, approfittare, abusare e abusare del loro potere. Qual è la risposta? Formazione scolastica. Educare gli utenti a proteggersi, identificare gli attori malintenzionati, evitarli e collaborare per ridurre al minimo la loro influenza. Incoraggio tutti i membri della comunità a cercare continuamente di apprendere, adottare strumenti, assistere e insegnare in un modo o nell'altro. Una forte comunità nasce attraverso una forte cooperazione. 
 
-1. **Aperto,Senza permessi,Sicuro **
+**Aperto,Senza permessi,Sicuro**
 
 Il protocollo Ergo non limita né limita alcuna categoria di utilizzo. Questo è necessario per rimanere resilienti. Possiamo certamente sostenere la cooperazione, il commercio ei valori umani; tuttavia, non li applichiamo. Ciò richiederebbe un potere centrale. Gli sviluppatori sono liberi di implementare qualsiasi logica vogliano, assumendosi la piena responsabilità dell'etica e della legalità della loro applicazione. 
 
@@ -243,7 +243,7 @@ Tutto il codice per il protocollo principale deve rimanere completamente aperto 
 
 Chiunque può unirsi alla rete e partecipare al protocollo senza autorizzazione. A differenza del sistema finanziario tradizionale, non dovrebbero essere possibili salvataggi, liste nere o altre forme di discriminazione al livello centrale del protocollo Ergo. Il vantaggio per gli addetti ai lavori dovrebbe essere ridotto al minimo. 
 
-Ergo is committed to supporting privacy tools for those that wish to use them. This must remain a voluntary choice if a user wants to use mechanisms to disrupt the public availability of their data entirely within the scope of their power. They must take full responsibility for the ethics and legality of these actions. 
+Ergo si impegna a supportare gli strumenti per la privacy per coloro che desiderano utilizzarli. Questa deve rimanere una scelta volontaria, se un utente desidera utilizzare meccanismi per interrompere la disponibilità pubblica dei propri dati è interamente  nell'ambito delle sue competenze. Deve assumersi la piena responsabilità dell'etica e della legalità di queste azioni.
 
 Ergo si impegna a seguire le migliori pratiche di sicurezza. Questo è un impegno continuo per prevenire attacchi di rete, preservare la privacy e proteggere il valore on-chain. 
 

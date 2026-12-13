@@ -4,8 +4,6 @@ date: 2022-03-17T16:42:03.324Z
 author: Plataforma Ergo
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/news-blog-47.png
-tags:
-  - Construindo Ergo
 ---
 Minerar Ergo como parte de uma *pool* de mineração é fácil, particularmente no Windows. É possível começar a minerar Ergo em um computador com uma GPU (placa de vídeo) em menos de 5 minutos.
 
@@ -19,7 +17,7 @@ Você precisará do seguinte para minerar Ergo:
 
 * uma GPU com no mínimo **4GB de memória RAM** (idealmente mais, se dentro do seu orçamento)
 * [*software* de mineração](https://ergoplatform.org/pt/mining/) compatível com sua placa, e.g. [T-Rex](https://trex-miner.com/) (Nvidia) ou [RedTeamMiner](https://www.teamredminer.com/) (AMD)
-* [uma carteira Ergo](https://ergoplatform.org/pt/wallets/) (e.g. [Nautilus](https://ergoplatform.org/en/blog/2022-03-10-storing-crypto-on-ergo-nautilus-wallet/))
+* [uma carteira Ergo](https://ergoplatform.org/pt/wallets/) (e.g. [Nautilus](https://ergoplatform.org/blog/2022-03-10-storing-crypto-on-ergo-nautilus-wallet/))
 
 ## Custos de Mineração
 

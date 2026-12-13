@@ -5,7 +5,8 @@ author: Ergo Platform
 authorPhoto: /img/uploads/symbol_bold__1080px__black.png
 blogPhoto: /img/uploads/01_ergoblog_cover_02012022-1-.png
 tags:
-  - Building Ergo
+  - Privacy
+  - Tooling
 ---
 <!--StartFragment-->
 
@@ -15,7 +16,7 @@ Bitcoin is a public distributed ledger network that is accessible for everyone w
 
 
 
-Satoshi Nakamoto showed us a genius approach to blockchain technologies by introducing proof-of-work consensus to solve Byzantine General's problem. Bitcoin design eliminates fraud by allowing everyone to validate the network. Cryptographic technology has continued to develop since the Bitcoin genesis block with the recent [Bitcoin Taproot Update](https://ergoplatform.org/en/blog/2021-11-17-bitcoin-taproot-upgrade-and-ergos-sigma-protocols/). This update integrated Schnorr Proofs to create privacy properties for multi-sig wallets, allowing multiple people to sign a transaction without revealing all the information in the contract.
+Satoshi Nakamoto showed us a genius approach to blockchain technologies by introducing proof-of-work consensus to solve Byzantine General's problem. Bitcoin design eliminates fraud by allowing everyone to validate the network. Cryptographic technology has continued to develop since the Bitcoin genesis block with the recent [Bitcoin Taproot Update](https://ergoplatform.org/blog/2021-11-17-bitcoin-taproot-upgrade-and-ergos-sigma-protocols/). This update integrated Schnorr Proofs to create privacy properties for multi-sig wallets, allowing multiple people to sign a transaction without revealing all the information in the contract.
 
 
 
@@ -47,7 +48,7 @@ Zero-knowledge systems are not tools for money laundering - they are tools for b
 
 
 
-LETS is an acronym for [Local Exchange Trading System](https://ergoplatform.org/en/blog/2021-07-01-lets-start-the-discussion/) - a type of mutual credit economy. When considering small economies, LETS can be especially useful during times of crisis. This system can also be seen as a coupon-based system that people will be able to use within their particular trade community in exchange for services and goods. Traditionally, coupon logs are held by a committee database, therefore they are vulnerable to human error.
+LETS is an acronym for [Local Exchange Trading System](https://ergoplatform.org/blog/2021-07-01-lets-start-the-discussion/) - a type of mutual credit economy. When considering small economies, LETS can be especially useful during times of crisis. This system can also be seen as a coupon-based system that people will be able to use within their particular trade community in exchange for services and goods. Traditionally, coupon logs are held by a committee database, therefore they are vulnerable to human error.
 
 
 

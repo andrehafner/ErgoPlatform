@@ -5,8 +5,7 @@ author: Ergo Foundation
 authorPhoto: /img/uploads/logo.png
 blogPhoto: /img/uploads/ergohack3results-2-1-1-.png
 tags:
-  - Building Ergo
-  - Ergo Team
+  - Events
 ---
 <!--StartFragment-->
 
@@ -50,7 +49,7 @@ In the most recent [Developer Update](https://www.youtube.com/watch?v=xo7NvKsxYR
 
 3rd place GuapSwap 100$ in ERG
 
-This last ErgoHack had so much talent and it is clear the future of Ergo is looking very bright with each subsequent hackathon. These projects explored privacy and security and have added a great deal of functionality and infrastructure to the Ergo ecosystem and will continue to improve their projects long after this competition. For a complete overview of all the projects that participated in ErgoHack III, please see the following blog post: [ErgoHack III Wrap-Up](https://ergoplatform.org/en/blog/2022-02-16-ergohack-iii-wrap-up/).
+This last ErgoHack had so much talent and it is clear the future of Ergo is looking very bright with each subsequent hackathon. These projects explored privacy and security and have added a great deal of functionality and infrastructure to the Ergo ecosystem and will continue to improve their projects long after this competition. For a complete overview of all the projects that participated in ErgoHack III, please see the following blog post: [ErgoHack III Wrap-Up](https://ergoplatform.org/blog/2022-02-16-ergohack-iii-wrap-up/).
 
 ### **ErgoHack III was adjudicated by the following jury:**
 

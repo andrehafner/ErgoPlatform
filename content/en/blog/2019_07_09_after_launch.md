@@ -1,12 +1,12 @@
 ---
-title: "After-Launch Thoughts and Ergo Roadmap"
-date: 2019-07-09
-draft: false
-author: "Alex Chepurnoy"
-authorPhoto: "/img/authors/alex_chepurnoy.svg"
-blogPhoto: "/img/blog/thanks.jpg"
+title: After-Launch Thoughts and Ergo Roadmap
+date: 2019-07-09T00:00:00.000Z
+author: Alex Chepurnoy
+authorPhoto: /img/authors/alex_chepurnoy.svg
+blogPhoto: /img/blog/thanks.jpg
+tags:
+  - Explaining Ergo
 ---
-
 Firstly, we would like to thank many enthusiasts, developers, miners, other folks, and our families for measureless help with Ergo development and launching. The launch finishes a few years period of initial research and development by the Team, and also starts a new epoch, where the core technology is mostly set in stone and gradual improvements in protocol implementations and infrastructure projects become the main focus.
   
 The current core Ergo Core Team remains fully committed to the project (at least, while the Foundation Treasury enables that). With that in mind, let me give the light on current status of the project and future plans.

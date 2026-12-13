@@ -1,15 +1,12 @@
 ---
-title: "Nota a Imprensa: A Fundação Ergo faz parceria com a Emurgo para pesquisa e
-  desenvolvimento de novas soluções DeFi"
-date: 2020-06-09
+title: >-
+  Nota a Imprensa: A Fundação Ergo faz parceria com a Emurgo para pesquisa e desenvolvimento de
+  novas soluções DeFi
+date: 2020-06-09T00:00:00.000Z
 author: Guy Brandon
 authorPhoto: /img/authors/guy_brandon.jpg
 blogPhoto: /img/blog/ergo_with_emurgo.png
-tags:
-  - Equipe Ergo
-  - Parcerias
 ---
-
 _A colaboração vai abranger uma variedade de objetivos – incluindo exploração de uma solução de moeda estável descentralizada._
 
 [Ergo](https://ergoplatform.org/pt/), a plataforma de contratos inteligentes desenhada por engenheiros que trabalharam na IOHK, e [Emurgo](https://emurgo.io/en), uma empresa de soluções globais para blockchain e uma das entidades fundadoras da Cardano, entraram em uma parceria com o objetivo de continuar promovendo o espaço DeFi com novas pesquisas e tecnologias ambiciosas.

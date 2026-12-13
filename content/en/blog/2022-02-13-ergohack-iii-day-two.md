@@ -1,12 +1,11 @@
 ---
-title: "ErgoHack III: Day Two"
+title: 'ErgoHack III: Day Two'
 date: 2022-02-13T18:48:32.211Z
 author: Ergo Foundation
 authorPhoto: /img/uploads/logo.png
 blogPhoto: /img/uploads/news-blog-35-1-.png
 tags:
-  - Building Ergo
-  - Ergo Team
+  - Events
 ---
 <!--StartFragment-->
 

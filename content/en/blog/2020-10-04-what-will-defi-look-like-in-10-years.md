@@ -5,7 +5,7 @@ author: Guy Brandon
 authorPhoto: /img/uploads/guy_brandon.jpg
 blogPhoto: /img/uploads/christopher-burns-kj2sanhg-hg-unsplash.jpg
 tags:
-  - Building Ergo
+  - Basics
 ---
 <!--StartFragment-->
 
@@ -19,9 +19,9 @@ While no one can know the future, least of all in this space, a number of trends
 
 **Tokens will be the fuel for DeFi, and everything will be tokenised**
 
-One of the major themes that was becoming apparent, long before the [yield farming craze](https://ergoplatform.org/en/blog/2020-09-03-some-thoughts-about-defi-yield-farming-and-how-open-systems-should-be-used/) brought DeFi to global attention, is tokenisation. We already have blockchain tokens representing cryptocurrencies and digital assets, and the first shares and other securities have been issued on the blockchain. The benefits are such that the direction of travel is clear. Sooner or later, everything will end up as tokens.
+One of the major themes that was becoming apparent, long before the [yield farming craze](https://ergoplatform.org/blog/2020-09-03-some-thoughts-about-defi-yield-farming-and-how-open-systems-should-be-used/) brought DeFi to global attention, is tokenisation. We already have blockchain tokens representing cryptocurrencies and digital assets, and the first shares and other securities have been issued on the blockchain. The benefits are such that the direction of travel is clear. Sooner or later, everything will end up as tokens.
 
-For regular, fungible (interchangeable) assets, a regular token will work. Fiat and cryptocurrencies, shares, bonds, precious metals, ETFs, [CBDCs](https://ergoplatform.org/en/blog/2020-08-17-ergos-vision-for-defi-ergo-vs-cbdcs/) – these will all be freely available on the blockchain.
+For regular, fungible (interchangeable) assets, a regular token will work. Fiat and cryptocurrencies, shares, bonds, precious metals, ETFs, [CBDCs](https://ergoplatform.org/blog/2020-08-17-ergos-vision-for-defi-ergo-vs-cbdcs/) – these will all be freely available on the blockchain.
 
 For other assets, NFTs will proliferate. When you buy a car, house, painting or other unique item of value, whether digital or physical, there’s a good chance that transaction will also include a blockchain token.
 

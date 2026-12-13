@@ -5,7 +5,7 @@ author: Ergo Platform
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/2022-03-31-18.49.32.jpg
 tags:
-  - Roadmap
+  - Events
 ---
 During the last AMA, Joseph Armeanio hosted the show solo since Dan Friedman was still working in Dubai. Although quite busy at the conference, Dan did take the time to record a brief update for the community. 
 

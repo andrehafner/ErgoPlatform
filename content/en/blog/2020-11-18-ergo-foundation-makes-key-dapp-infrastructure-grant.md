@@ -1,12 +1,12 @@
 ---
-title: "Ergo Foundation Makes Key dApp Infrastructure Grant "
+title: Ergo Foundation Makes Key dApp Infrastructure Grant
 date: 2020-11-17T20:28:33.666Z
 author: Guy Brandon
 authorPhoto: /img/uploads/guy_brandon.jpg
 blogPhoto: /img/uploads/plant.jpg
 tags:
-  - Building Ergo
-  - Partnerships
+  - DAOs
+  - Announcements
 ---
 <!--StartFragment-->
 
@@ -18,7 +18,7 @@ The Foundation is actively seeking to make new grants, and has just voted to acc
 
 **Ergo dApp Infrastructure Setup tool**
 
-This latest proposal was made by Marek of [FiveBinaries](https://www.fivebinaries.com/), who was also responsible for building the first [Cardano-Ergo oracle solution](https://ergoplatform.org/en/blog/2020-11-09-first-steps-towards-interoperability-with-cardano-oracles/).
+This latest proposal was made by Marek of [FiveBinaries](https://www.fivebinaries.com/), who was also responsible for building the first [Cardano-Ergo oracle solution](https://ergoplatform.org/blog/2020-11-09-first-steps-towards-interoperability-with-cardano-oracles/).
 
 At present, setting up the necessary infrastructure to support your dApps as a developer is difficult due to the limited documentation. The project targets this ecosystem pain-point by developing a tool which streamlines the process of setting up an Ergo node, explorer backend/frontend instance, and vital monitoring/logging tools. 
 

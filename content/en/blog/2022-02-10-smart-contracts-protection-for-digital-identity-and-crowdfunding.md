@@ -1,11 +1,13 @@
 ---
-title: "Smart Contracts: Protection for Digital Identity and Crowdfunding"
+title: 'Smart Contracts: Protection for Digital Identity and Crowdfunding'
 date: 2022-02-10T18:22:15.745Z
 author: Ergo Platform
 authorPhoto: /img/uploads/symbol_bold__1080px__black.png
 blogPhoto: /img/uploads/05_ergoblog_cover_10022022-1-.png
 tags:
-  - Building Ergo
+  - Basics
+  - Privacy
+  - Tooling
 ---
 <!--StartFragment-->
 

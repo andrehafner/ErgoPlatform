@@ -1,11 +1,9 @@
 ---
-title: "ErgoHack III: Privacidade & Segurança"
+title: 'ErgoHack III: Privacidade & Segurança'
 date: 2021-12-22T12:31:54.000Z
 author: Fundação Ergo
 authorPhoto: /img/uploads/ergo_foundation_logo_vertical.png
 blogPhoto: /img/uploads/ergohack33.png
-tags:
-  - Construindo Ergo
 ---
 <!--StartFragment-->
 

@@ -1,11 +1,11 @@
 ---
-title: "Storing Ergo: SAFEW"
+title: 'Storing Ergo: SAFEW'
 date: 2022-03-25T11:24:11.911Z
 author: Ergo Platform
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/news-blog-41-1-.png
 tags:
-  - Building Ergo
+  - Tooling
 ---
 In this article, we continue our series of guides for setting up and using one of the many new Ergo wallets. For this demonstration, we explore SAFEW (Simple and Fast Ergo Wallet), the 2nd Place winner of ErgoHack III. This web extension wallet offers several features, including ErgoPay, seamless interaction with ErgoDEX, ErgoMixer integration, Ledger hardware wallet integration (awaiting approval from Ledger developers), token minting, and the ability to send multi-asset transactions. When using the ErgoPay feature, the mnemonic seed phrase is stored on another device and transactions are signed in Ergo Wallet (iOS/Android) via QR code.
 
@@ -77,7 +77,7 @@ Hovering your cursor over the other icons will indicate their functions. They in
 
 * Wallet List
 * Mint tokens
-* [ErgoMixer](https://ergoplatform.org/en/blog/2021-05-12-ergomixer/)
+* [ErgoMixer](https://ergoplatform.org/blog/2021-05-12-ergomixer/)
 * Disconnect Wallets
 * Settings
 

@@ -5,8 +5,7 @@ author: Ergo Platform
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/raffle-cover.png
 tags:
-  - Building Ergo
-  - Roadmap
+  - Ecosystem
 ---
 <!--StartFragment-->
 
@@ -25,8 +24,8 @@ Funds will be shared proportionally between charity and raffle, as declared in t
 If you wish to check the contracts for yourself, check Raffle on [GitHub](https://github.com/ErgoRaffle/raffle-documentation)
 
 **\
-To learn about Ergo Raffle and how to use it, see the previous [blog post](https://ergoplatform.org/en/blog/2021-09-02-ergo-raffle/).**
+To learn about Ergo Raffle and how to use it, see the previous [blog post](https://ergoplatform.org/blog/2021-09-02-ergo-raffle/).**
 
-**To learn what has been achieved with ErgoRaffle, see [ErgoHack Wonders](https://ergoplatform.org/en/blog/2021-11-30-ergohack-wonders-i-the-ergo-raffle/).**
+**To learn what has been achieved with ErgoRaffle, see [ErgoHack Wonders](https://ergoplatform.org/blog/2021-11-30-ergohack-wonders-i-the-ergo-raffle/).**
 
 <!--EndFragment-->

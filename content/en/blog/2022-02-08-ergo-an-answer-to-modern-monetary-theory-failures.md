@@ -1,12 +1,11 @@
 ---
-title: "Ergo: An Answer to Modern Monetary Theory Failures"
+title: 'Ergo: An Answer to Modern Monetary Theory Failures'
 date: 2022-02-08T18:06:33.543Z
 author: Ergo Platform
 authorPhoto: /img/uploads/symbol_bold__1080px__black.png
 blogPhoto: /img/uploads/news-blog-30-1-.png
 tags:
-  - Building Ergo
-  - Roadmap
+  - Explaining Ergo
 ---
 <!--StartFragment-->
 
@@ -72,7 +71,7 @@ The Ergo Platform was built upon the idea of permissionless decentralized financ
 
 
 
-Ergo leverages [Multi-Stage Contracts on the UTXO](https://ergoplatform.org/en/blog/2021-04-16-multi-stage-contracts/) model to power decentralized finance platforms. Ergo’s UTXO model supports people with various financial tools by giving an option to protect their privacy. Ergo also provides a good inflation hedge - there will never be more than 97.4 million ERGs in circulation. Ergo had a fair launch with no-premine and with only a 4.37% of funds allocated to ecosystem development (released over the course of two and a half years through the mining protocol).
+Ergo leverages [Multi-Stage Contracts on the UTXO](https://ergoplatform.org/blog/2021-04-16-multi-stage-contracts/) model to power decentralized finance platforms. Ergo’s UTXO model supports people with various financial tools by giving an option to protect their privacy. Ergo also provides a good inflation hedge - there will never be more than 97.4 million ERGs in circulation. Ergo had a fair launch with no-premine and with only a 4.37% of funds allocated to ecosystem development (released over the course of two and a half years through the mining protocol).
 
 
 

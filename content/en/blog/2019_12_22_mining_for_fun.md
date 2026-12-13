@@ -1,13 +1,12 @@
 ---
-title: "Mining Ergo for Fun and Profit"
-date: 2019-12-28
-draft: false
-author: "Ergo Team"
-authorPhoto: "/img/logotype_black_circle.svg"
-blogPhoto: "/img/blog/mining_for_fun.jpg"
-tags: ["Ergo Team"]
+title: Mining Ergo for Fun and Profit
+date: 2019-12-28T00:00:00.000Z
+author: Ergo Team
+authorPhoto: /img/logotype_black_circle.svg
+blogPhoto: /img/blog/mining_for_fun.jpg
+tags:
+  - Mining
 ---
-
 # Ergo GPU Mining
 
 This article will help you start mining Ergo using a GPU. 
@@ -29,7 +28,7 @@ Ergo mining requires a configured and synchronized Ergo node and at least one GP
 The links for setting up the mining software are:
 
 * [Nvidia Miner](https://github.com/ergoplatform/cuda-miner)
-* [AMD Miner](https://ergoplatform.org/en/blog/2019_08_07_amd/)
+* [AMD Miner](https://ergoplatform.org/blog/2019_08_07_amd/)
 
 **!!!WARNING!!! Since Autolykos utilizes private keys, you should never use untrusted mining software. Check that the software is open-source and validated by the community**
 

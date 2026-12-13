@@ -1,11 +1,9 @@
 ---
-title: "Instruções: Cunhando um Token Não-Fungível (NFT) na Blockchain Ergo"
+title: 'Instruções: Cunhando um Token Não-Fungível (NFT) na Blockchain Ergo'
 date: 2022-03-08T20:11:17.629Z
-author: "Plataforma Ergo"
+author: Plataforma Ergo
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/01_ergoblog_cover_08032022.png
-tags:
-  - Construindo Ergo
 ---
 ## O que é um NFT?
 

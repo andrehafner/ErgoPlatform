@@ -1,12 +1,12 @@
 ---
-title: "Ergo use case: ‘hot potato’ monetary policy"
-date: 2020-04-02
-author: "Guy Brandon"
-authorPhoto: "/img/authors/guy_brandon.jpg"
-blogPhoto: "/img/blog/use_potato.jpg"
-tags: ['Building Ergo']
+title: 'Ergo use case: ‘hot potato’ monetary policy'
+date: 2020-04-02T00:00:00.000Z
+author: Guy Brandon
+authorPhoto: /img/authors/guy_brandon.jpg
+blogPhoto: /img/blog/use_potato.jpg
+tags:
+  - Explaining Ergo
 ---
-
 _As the next financial crisis takes hold, it’s clear that conventional monetary policy is at its limit. Smart contract platforms like Ergo enable more innovative, targeted implementations of economic stimulation that the conventional banking sector cannot achieve._
 
 Conventional monetary policy is a hammer. It works as far as it goes, but if all you have is a hammer then every problem starts to look like a nail.

@@ -5,7 +5,7 @@ author: Alex Chepurnoy
 authorPhoto: /img/uploads/alex_chepurnoy.svg
 blogPhoto: /img/uploads/jeremy-bishop-rbx6r5out7s-unsplash.jpg
 tags:
-  - Building Ergo
+  - Basics
 ---
 At the risk of stating the obvious, decentralisation is the hallmark of DeFi. It is decentralisation that brings the benefits of transparency, accessibility, security, immutability, composability, efficiency and more besides to these new financial initiatives. 
 

@@ -1,11 +1,9 @@
 ---
-title: "Armazenando Ergo: SAFEW"
+title: 'Armazenando Ergo: SAFEW'
 date: 2022-03-25T11:24:11.911Z
 author: Plataforma Ergo
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/news-blog-41-1-.png
-tags:
-  - Construindo Ergo
 ---
 Neste artigo, continuamos nossa série de guias para configurar e usar uma das muitas novas carteiras Ergo. Para essa demonstração, nós exploramos a SAFEW (sigla em Inglês para "Carteira Ergo Simples e Rápida"), a 2º Colada do ErgoHack III. Essa carteira de extensão web oferece diversas funcionalidades, incluindo o ErgoPay, interação suave com a ErgoDEX, integração com ErgoMixer, integração com carteira de hardware Ledger (aguardando aprovação dos desenvolvedores da Ledger), cunhagem de token e a habilidade de enviar transações multi-ativos. Enquanto usando a função ErgoPay, a frase-semente mnemônica é armazenada em outro aparelho e as transações são assinadas na carteira Ergo (iOS/Android) via código QR.
 

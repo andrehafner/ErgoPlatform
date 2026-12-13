@@ -1,11 +1,11 @@
 ---
-title: "Ergo Platform 2021: Year in Review"
+title: 'Ergo Platform 2021: Year in Review'
 date: 2021-12-30T17:29:38.524Z
 author: Ergo Platform
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/01_ergo_cover_12_28_2021-1-.png
 tags:
-  - Building Ergo
+  - Events
 ---
 <!--StartFragment-->
 
@@ -13,7 +13,7 @@ As the world tries to recover from the effects of Covid and the different stages
 
 Despite innovations in crypto, particularly in decentralized finance, conflicting regulations and lack of a proper framework have been huge drawbacks in the past. In 2021, we saw legislators and regulatory bodies start to work closely with industry leaders in creating a structure for the steadily growing asset.
 
-Now over two years old, Ergo is a community-driven project. The platform aims to fulfill the key goals of decentralization and the [Ergo Manifesto](https://ergoplatform.org/en/blog/2021-04-26-the-ergo-manifesto/) while continuing to breed innovation amongst developers and within the community. In 2021, Ergo increased partnerships within the DeFi sector, hosted new hackathons that inspired new dApps, and saw the community grow in size.
+Now over two years old, Ergo is a community-driven project. The platform aims to fulfill the key goals of decentralization and the [Ergo Manifesto](https://ergoplatform.org/blog/2021-04-26-the-ergo-manifesto/) while continuing to breed innovation amongst developers and within the community. In 2021, Ergo increased partnerships within the DeFi sector, hosted new hackathons that inspired new dApps, and saw the community grow in size.
 
 ## Tokenomics and Market Cap
 
@@ -57,11 +57,11 @@ These are just a few of the unique dApps available on Ergo. For a comprehensive 
 
 ## Ergo Hackathons
 
-In June 2021, Ergo hosted its first-ever hackathon—[ERGOHACK](https://ergoplatform.org/en/blog/2021-06-04-ergo-community-launches-its-first-hackathon-ergohack/). The event featured the presentation of potentially new solutions for the ecosystem, including tokenization schemes, visual tools for constructing multi signatures, and NFT tools. There were six presenting groups in total and the grand prize was $5000 for first place.
+In June 2021, Ergo hosted its first-ever hackathon—[ERGOHACK](https://ergoplatform.org/blog/2021-06-04-ergo-community-launches-its-first-hackathon-ergohack/). The event featured the presentation of potentially new solutions for the ecosystem, including tokenization schemes, visual tools for constructing multi signatures, and NFT tools. There were six presenting groups in total and the grand prize was $5000 for first place.
 
-The second hackathon—[ERGOHACK II](https://ergoplatform.org/en/blog/2021-10-15-ergohack-ii-wrap-up/) was held in October. The focus was social transformation with the goal of implementing this theme into tools and dApps using ErgoScript and Ergo’s UTXO based smart contracts.
+The second hackathon—[ERGOHACK II](https://ergoplatform.org/blog/2021-10-15-ergohack-ii-wrap-up/) was held in October. The focus was social transformation with the goal of implementing this theme into tools and dApps using ErgoScript and Ergo’s UTXO based smart contracts.
 
-A third hackathon—[ERGOHACK III](https://ergoplatform.org/en/blog/2021-12-21-ergohack-iii-privacy-security/) is scheduled for February 2022. ERGOHACK III will focus on privacy and security and applications will be open from January 4 -31. Like previous iterations of ErgoHack, the goal is to promote innovation and the creation of tools and dApps for the Ergo ecosystem.
+A third hackathon—[ERGOHACK III](https://ergoplatform.org/blog/2021-12-21-ergohack-iii-privacy-security/) is scheduled for February 2022. ERGOHACK III will focus on privacy and security and applications will be open from January 4 -31. Like previous iterations of ErgoHack, the goal is to promote innovation and the creation of tools and dApps for the Ergo ecosystem.
 
 ## Ergo Partnerships and Exchange Listings
 

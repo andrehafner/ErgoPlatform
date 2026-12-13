@@ -1,11 +1,12 @@
 ---
-title: "ErgoHack Wonders: The Ergo Raffle"
+title: 'ErgoHack Wonders: The Ergo Raffle'
 date: 2021-11-30T19:27:36.146Z
 author: Ergo Platform
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/ergohack_wonders_the_ergo_raffle113021.png
 tags:
-  - Building Ergo
+  - Events
+  - Ecosystem
 ---
 <!--StartFragment-->
 

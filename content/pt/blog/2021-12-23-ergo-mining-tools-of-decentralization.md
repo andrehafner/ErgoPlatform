@@ -1,11 +1,9 @@
 ---
-title: "Mineração de Ergo: Ferramentas de Descentralização"
+title: 'Mineração de Ergo: Ferramentas de Descentralização'
 date: 2021-12-23T17:20:48.055Z
 author: Plataforma Ergo
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/mining_ergo_tools_of_decentralization.png
-tags:
-  - Construindo Ergo
 ---
 <!--StartFragment-->
 

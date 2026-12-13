@@ -5,13 +5,13 @@ author: Guy Brandon
 authorPhoto: /img/uploads/guy_brandon.jpg
 blogPhoto: /img/uploads/artem-sapegin-derxvssqndm-unsplash.jpg
 tags:
-  - Building Ergo
+  - Tooling
 ---
 <!--StartFragment-->
 
 *This new development will have a number of implications for the Ergo ecosystem and developers, making it far easier to build applications on Ergo.*
 
-In a recent article, we looked at the idea of [‘Headless’ dApps](https://ergoplatform.org/en/blog/2020-11-27-an-introduction-to-headless-dapps/): portable dApp off-chain code that can be used by anyone to ship dApps easily by plugging different components together and adding an interface. 
+In a recent article, we looked at the idea of [‘Headless’ dApps](https://ergoplatform.org/blog/2020-11-27-an-introduction-to-headless-dapps/): portable dApp off-chain code that can be used by anyone to ship dApps easily by plugging different components together and adding an interface. 
 
 On 30 November, a new release was made from the Emurgo code repository: the [Ergo Headless dApp Framework (HDF)](https://github.com/Emurgo/ergo-headless-dapp-framework)!
 
@@ -28,7 +28,7 @@ The Ergo HDF project makes it easy for developers who are new to blockchain to c
 5. Abstracting the concept of defining and acquiring input UTXOs for a headless dApp by using a novel design pattern, specifying a ‘BoxSpec’ for each required input UTXO.
 6. Enabling scripts, trading bots, and other software to be trivially built on top of multiple headless dApps created with the HDF, thereby offering a standardised interface and high degree of composability.
 
-To give one example, the Ergo HDF makes it really easy to acquire data points from [Ergo’s oracle pools](https://ergoplatform.org/en/blog/2020-08-31-ergos-oracle-pools-and-what-they-mean-for-the-ecosystem/), without needing to understand how they work in depth.
+To give one example, the Ergo HDF makes it really easy to acquire data points from [Ergo’s oracle pools](https://ergoplatform.org/blog/2020-08-31-ergos-oracle-pools-and-what-they-mean-for-the-ecosystem/), without needing to understand how they work in depth.
 
 A tutorial series is being created, providing a step-by-step guide to developing your own headless dApp. Check out the first lesson: the [Math Bounty Headless dApp](https://github.com/Emurgo/ergo-headless-dapp-framework/blob/main/tutorials/Math_Bounty/1-math-bounty-dApp-getting-started.md).
 

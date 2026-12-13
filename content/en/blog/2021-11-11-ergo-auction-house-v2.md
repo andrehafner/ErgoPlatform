@@ -5,11 +5,12 @@ author: Ergo Platform
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/ergoauctions-2-.png
 tags:
-  - Building Ergo
+  - Ecosystem
+  - NFTs
 ---
 <!--StartFragment-->
 
-[The Ergo Auction House](https://ergoauctions.org/) is the open-source, decentralized NFT marketplace on the Ergo blockchain. Whether visual, audio or a custom token, users can list an NFT on Ergo Auctions or search for other NFTs to acquire. The first-ever NFT on Ergo was created almost [a year ago](https://ergoplatform.org/en/blog/2020-10-19-the-first-ergo-nft-auction-is-under-way/), and Ergo Auction House has been welcoming many artists ever since then. 
+[The Ergo Auction House](https://ergoauctions.org/) is the open-source, decentralized NFT marketplace on the Ergo blockchain. Whether visual, audio or a custom token, users can list an NFT on Ergo Auctions or search for other NFTs to acquire. The first-ever NFT on Ergo was created almost [a year ago](https://ergoplatform.org/blog/2020-10-19-the-first-ergo-nft-auction-is-under-way/), and Ergo Auction House has been welcoming many artists ever since then. 
 
 We are proud to present the newly revamped Ergo Auction House v2 website with a renovated user interface and new smart contract upgrades. 
 
@@ -32,7 +33,7 @@ Here are only some of the new features:
 
 If you are an artist there are several things that you should take into consideration for using the Ergo Auction House. Please consult the forum for [Artist Guideline](https://www.ergoforum.org/t/artist-guideline/2929)
 
-The Ergo NFT community is buzzing right now with new drops and new artists appearing every day (See [this previous article](https://ergoplatform.org/en/blog/2021-11-01-ergo-new-standard-for-nfts/) for more). Ergo NFTs are already easy and cost effective to mint, and the gasless approach of Ergo is built to sustain cheap fees in the future. A non-custodial wallet like Yoroi or Android wallet will be enough to get your hands on Ergo NFTs.
+The Ergo NFT community is buzzing right now with new drops and new artists appearing every day (See [this previous article](https://ergoplatform.org/blog/2021-11-01-ergo-new-standard-for-nfts/) for more). Ergo NFTs are already easy and cost effective to mint, and the gasless approach of Ergo is built to sustain cheap fees in the future. A non-custodial wallet like Yoroi or Android wallet will be enough to get your hands on Ergo NFTs.
 
 If you are interested in NFTs, be sure to also visit our [discord](https://discord.com/channels/668903786361651200/892812133593677894)!
 

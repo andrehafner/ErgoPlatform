@@ -1,11 +1,12 @@
 ---
-title: "Ergo community launches its first hackathon ERGOHACK "
+title: Ergo community launches its first hackathon ERGOHACK
 date: 2021-06-04T16:00:20.039Z
 author: Curia Regis Crypto
 authorPhoto: /img/uploads/1_70ukrjwixwgrxoxbgdl3fq.jpeg
 blogPhoto: /img/uploads/2021-06-04-17.01.28.jpg
 tags:
-  - Building Ergo
+  - Announcements
+  - Events
 ---
 **Ergo, a community-centered proof-of-work protocol is launching its first-ever hackathon next week, ERGOHACK.** 
 

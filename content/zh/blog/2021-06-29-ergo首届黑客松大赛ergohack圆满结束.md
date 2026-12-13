@@ -4,9 +4,6 @@ date: 2021-06-29T14:59:19.874Z
 author: Curia Regis Crypto
 authorPhoto: /img/uploads/1_70ukrjwixwgrxoxbgdl3fq.jpeg
 blogPhoto: /img/uploads/2021-06-04-17.01.28.jpg
-tags:
-  - Roadmap
-  - Building Ergo
 ---
 Ergo首届黑客松大赛已经圆满结束，它正如计划那样：规模小而富有实验性，但依然收到了一些很棒的作品提交。Kushti以他的开场视频拉开了活动的序幕，然后我们总共有六个团队，其中来自anon_real（AuctionHouse、SigmaUSD UI等项目的创建者）的团队是在最后一刻加入的。
 
@@ -28,4 +25,4 @@ Ergo首届黑客松大赛已经圆满结束，它正如计划那样：规模小�
 
 各参赛团队的作品现已提交给评委——请关注后续结果！
 
-**原文链接：**<https://ergoplatform.org/en/blog/2021-06-19-ergohack/>
+**原文链接：**<https://ergoplatform.org/blog/2021-06-19-ergohack/>

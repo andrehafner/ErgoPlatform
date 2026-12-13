@@ -5,13 +5,13 @@ author: Guy Brandon
 authorPhoto: /img/uploads/guy_brandon.jpg
 blogPhoto: /img/uploads/robert1.jpg
 tags:
-  - Building Ergo
+  - Tooling
 ---
 <!--StartFragment-->
 
 *The new resources provide a powerful but simple way to learn UTXO-based smart contracts.*
 
-Since its mainnet launch in July 2019, Ergo has steadily been building out both its core tech and its dapps ecosystem, with several unique developments in both. Ergo’s [Sigma Protocols](https://ergoplatform.org/en/blog/2020_03_16_ergo_sigma/) enable safe, customisable zero-knowledge proofs, which underpin such applications as [ErgoMixer](https://ergoplatform.org/en/blog/2020_03_20_ergo_mixer/) and the [ZKTreasury](https://ergoplatform.org/en/blog/2020-09-04-announcing-the-zk-treasury-on-ergo/). And there’s lots more to come!
+Since its mainnet launch in July 2019, Ergo has steadily been building out both its core tech and its dapps ecosystem, with several unique developments in both. Ergo’s [Sigma Protocols](https://ergoplatform.org/blog/2020_03_16_ergo_sigma/) enable safe, customisable zero-knowledge proofs, which underpin such applications as [ErgoMixer](https://ergoplatform.org/blog/2020_03_20_ergo_mixer/) and the [ZKTreasury](https://ergoplatform.org/blog/2020-09-04-announcing-the-zk-treasury-on-ergo/). And there’s lots more to come!
 
 To date, though, Ergo hasn’t been the most user-friendly ecosystem. It’s been far better suited to developers and the tech-savvy. With key functionality now complete, that’s starting to change as the priority shifts towards bringing in users and developers. The [integration of Ergo in Yoroi](https://twitter.com/YoroiWallet/status/1314244618435739648?s=09), a major lite wallet for Cardano developed by Emurgo, is a critical step for users; Yoroi will ultimately serve as a portal for Ergo dApps, acting a lot like MetaMask.
 

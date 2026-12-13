@@ -1,11 +1,9 @@
 ---
-title: "Explicativo Ergo: Aluguel de Armazenamento"
+title: 'Explicativo Ergo: Aluguel de Armazenamento'
 date: 2022-02-18T14:51:13.772Z
 author: Plataforma Ergo
 authorPhoto: /img/uploads/symbol_bold__1080px__black.png
 blogPhoto: /img/uploads/ergoexplainerstoragerent-1-.png
-tags:
-  - Construindo Ergo
 ---
 <!--StartFragment-->
 

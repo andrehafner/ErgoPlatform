@@ -1,19 +1,19 @@
 ---
-title: "Ergo Addresses"
-date: 2019-07-24
-draft: false
-author: "Robert Wolf"
-authorPhoto: "/img/authors/robert_wolf.jpg"
-blogPhoto: "/img/blog/address.jpg"
+title: Ergo Addresses
+date: 2019-07-24T00:00:00.000Z
+author: Robert Wolf
+authorPhoto: /img/authors/robert_wolf.jpg
+blogPhoto: /img/blog/address.jpg
+tags:
+  - Tooling
 ---
-
 In today's article, we will have a closer look into the Ergo address formatting. In addition to that we are going to explain how they work specifically as well as what makes them preferable to other types of blockchain addresses.
 
 Let's start at the very beginning.
 
 The moment you install any cryptocurrency wallet you automatically create an address with it. Very loosely speaking you can compare a wallet to a traditional bank account and an address to the matching account number.
-It is precisely one of these alphanumeric addresses that's needed to either send money from person A to person B, receive money or [withdraw your mining rewards](https://ergoplatform.org/en/blog/2019_07_03_mining_withdrawal/).
-If you want to get started using the Ergo wallet and dive deeper into its functions go check out the [following link](https://ergoplatform.org/en/blog/2019_06_04_wallet-documentation/).
+It is precisely one of these alphanumeric addresses that's needed to either send money from person A to person B, receive money or [withdraw your mining rewards](https://ergoplatform.org/blog/2019_07_03_mining_withdrawal/).
+If you want to get started using the Ergo wallet and dive deeper into its functions go check out the [following link](https://ergoplatform.org/blog/2019_06_04_wallet-documentation/).
 
 Now, what exactly are addresses?
 

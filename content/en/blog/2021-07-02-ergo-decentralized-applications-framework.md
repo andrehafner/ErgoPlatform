@@ -1,11 +1,11 @@
 ---
-title: "Ergo: Decentralized Applications Framework"
+title: 'Ergo: Decentralized Applications Framework'
 date: 2021-07-02T13:28:25.739Z
 author: root7Z
 authorPhoto: /img/uploads/rootz-the-storyteller-4root7z.png
 blogPhoto: /img/uploads/photo_2021-06-01_20-31-14.jpg
 tags:
-  - Building Ergo
+  - Tooling
 ---
 <!--StartFragment-->
 
@@ -13,7 +13,7 @@ tags:
 
 
 
-Ergo offers [a lot of use cases](https://www.ergoforum.org/t/what-apps-can-you-do-on-ergo/819). During the first phase of development, lots of implementations have been explored with [Ergo Contracts](https://ergoplatform.org/en/blog/2020_03_16_ergo_sigma/) ([ErgoScript / ErgoTree](https://ergoplatform.org/docs/ErgoScript.pdf)) with no off-chain parts or UI developed. After the launch of the SigUSD stablecoin, Ergo NFT Auctionhouse, Oracle Pools and soon ErgoDEX, we would like to share the possibilities of Ergo with you. 
+Ergo offers [a lot of use cases](https://www.ergoforum.org/t/what-apps-can-you-do-on-ergo/819). During the first phase of development, lots of implementations have been explored with [Ergo Contracts](https://ergoplatform.org/blog/2020_03_16_ergo_sigma/) ([ErgoScript / ErgoTree](https://ergoplatform.org/docs/ErgoScript.pdf)) with no off-chain parts or UI developed. After the launch of the SigUSD stablecoin, Ergo NFT Auctionhouse, Oracle Pools and soon ErgoDEX, we would like to share the possibilities of Ergo with you. 
 
 
 
@@ -49,7 +49,7 @@ A business, whether small or big, is an enterprise that is running for-profit. T
 
 **5. Trustless Local Exchange Trading Systems**
 
-LETS are implemented on the exchange actions of [small-scale local communities.](https://ergoplatform.org/en/blog/2021-07-01-lets-start-the-discussion/) They enable closed communities to form a programmed financial system without the need for trusted 3rd parties. For example, Alice wants to buy apples from Bob. Both parties must first define the currency for their exchange and the price of the apple before completing any authorization of exchange for that particular asset. Governments take care of these problems on a national level but when creating a local economic system, account tracking would be complicated and centralization would still be a problem. Trustless LETS can be implemented in a village so that everyone can participate in a decentralized and fair economy where the local currency is used to exchange goods.
+LETS are implemented on the exchange actions of [small-scale local communities.](https://ergoplatform.org/blog/2021-07-01-lets-start-the-discussion/) They enable closed communities to form a programmed financial system without the need for trusted 3rd parties. For example, Alice wants to buy apples from Bob. Both parties must first define the currency for their exchange and the price of the apple before completing any authorization of exchange for that particular asset. Governments take care of these problems on a national level but when creating a local economic system, account tracking would be complicated and centralization would still be a problem. Trustless LETS can be implemented in a village so that everyone can participate in a decentralized and fair economy where the local currency is used to exchange goods.
 
 
 

@@ -1,11 +1,11 @@
 ---
-title: "Ergo Mining: Tools Of Decentralization"
+title: 'Ergo Mining: Tools Of Decentralization'
 date: 2021-12-23T17:20:48.055Z
 author: Ergo Platform
 authorPhoto: /img/uploads/symbol_bold__1080px__black.png
 blogPhoto: /img/uploads/news-blog-8.png
 tags:
-  - Building Ergo
+  - Mining
 ---
 <!--StartFragment-->
 
@@ -37,7 +37,7 @@ Since diversifying and increasing mining pools is an important aspect of decentr
 
 
 
-One of the implementations of NIPoPoWs is Logarithmic Space Mining (explained in detail in this [article](https://ergoplatform.org/en/blog/2021-07-19-mining-in-logarithmic-space-nipopow-power-and-ergo/)) and its ability to set up miners with light-bootstrapping. This means that miners do not need to download the whole blockchain when light-mining, allowing miners to greatly reduce the mining costs of an ever-growing blockchain in the future.
+One of the implementations of NIPoPoWs is Logarithmic Space Mining (explained in detail in this [article](https://ergoplatform.org/blog/2021-07-19-mining-in-logarithmic-space-nipopow-power-and-ergo/)) and its ability to set up miners with light-bootstrapping. This means that miners do not need to download the whole blockchain when light-mining, allowing miners to greatly reduce the mining costs of an ever-growing blockchain in the future.
 
 
 
@@ -49,7 +49,7 @@ This was an idea from ErgoHack I that turned into a project during ErgoHack II. 
 
 4. **AMM Bots**
 
-ErgoDEX’s off-chain model led to some debates over the decentralization of the application. As Armeanio [explained here](https://ergoplatform.org/en/blog/2021-10-04-off-chain-logic-and-eutxo/), distributed off-chain bots will solve the problem of centralized nodes for the ErgoDEX. When people have incentives (such as DEX execution fees) to run the AMM bots, an increased number of users running the back-end of ErgoDEX is expected. A similar design can be applied to other DeFi applications on Ergo. 
+ErgoDEX’s off-chain model led to some debates over the decentralization of the application. As Armeanio [explained here](https://ergoplatform.org/blog/2021-10-04-off-chain-logic-and-eutxo/), distributed off-chain bots will solve the problem of centralized nodes for the ErgoDEX. When people have incentives (such as DEX execution fees) to run the AMM bots, an increased number of users running the back-end of ErgoDEX is expected. A similar design can be applied to other DeFi applications on Ergo. 
 
 
 
@@ -61,7 +61,7 @@ ErgoMixer is the first non-interactive, non-custodial mixer on the blockchain. I
 
 6. **Storage Rent:**
 
-This component is explained in [Cryptocurrency Fees: A Solution to Unreasonable State Growth](https://ergoplatform.org/en/blog/2021-07-09-cryptocurrency-fees-a-solution-to-unreasonable-state-growth/). In short, it is useful to eliminate the issue of lost coins and unused smart contracts that consume space on the blockchain. The storage rent component is included in the genesis block to sustain the mining protocol in the future when block rewards start decreasing. Employing this component, unused addresses will pay a storage fee of around 0.13 ERG per UTXO box every four years. This feature allows for the reintegration of ERG into circulation while decreasing network bloat from unused data bytes. Through this process, miners will be able to mine both transaction fees and storage fees when block rewards from the emission drop to zero.
+This component is explained in [Cryptocurrency Fees: A Solution to Unreasonable State Growth](https://ergoplatform.org/blog/2021-07-09-cryptocurrency-fees-a-solution-to-unreasonable-state-growth/). In short, it is useful to eliminate the issue of lost coins and unused smart contracts that consume space on the blockchain. The storage rent component is included in the genesis block to sustain the mining protocol in the future when block rewards start decreasing. Employing this component, unused addresses will pay a storage fee of around 0.13 ERG per UTXO box every four years. This feature allows for the reintegration of ERG into circulation while decreasing network bloat from unused data bytes. Through this process, miners will be able to mine both transaction fees and storage fees when block rewards from the emission drop to zero.
 
 
 

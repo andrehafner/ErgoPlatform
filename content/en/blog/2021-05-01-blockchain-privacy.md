@@ -5,7 +5,8 @@ author: root7Z
 authorPhoto: /img/uploads/rootz-the-storyteller-4root7z.png
 blogPhoto: /img/uploads/privacy-1.jpg
 tags:
-  - Building Ergo
+  - Basics
+  - Privacy
 ---
 <!--StartFragment-->
 

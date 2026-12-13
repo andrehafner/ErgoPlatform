@@ -1,11 +1,9 @@
 ---
-title: "Ergo Rewards de minería: primera reducción de la emisión"
+title: 'Ergo Rewards de minería: primera reducción de la emisión'
 date: 2022-01-04T15:04:51.765Z
 author: Ergo Platform (translated by Daniu, original version will always prevail)
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/01b_logo_ergoblog_cover_01032021-1-.png
-tags:
-  - Roadmap
 ---
 <!--StartFragment-->
 

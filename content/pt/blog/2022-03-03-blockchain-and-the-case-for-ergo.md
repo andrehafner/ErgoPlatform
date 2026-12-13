@@ -4,8 +4,6 @@ date: 2022-03-03T15:58:30.807Z
 author: Plataforma Ergo
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/news-blog-41.png
-tags:
-  - Construindo Ergo
 ---
 Desde o nascimento de Bitcoin, tecnologia blockchain tem sofrido enormes avanços. Melhorias em questões de segurança, acesso e em vários outros protocolos têm permitido que blockchains evoluam para dar conta da sua sempre-crescente demanda. Criptomoedas populares que têm sido desenvolvidas usando tecnologia blockchain incluem: Bitcoin (BTC), Ethereum (ETH), Cardano (ADA), Polkadot (DOT) e Ripple (XRP), apenas nomeando algumas. O propósito deste artigo é ajudar a colocar um holofote sobre como ERG (Ergo) é um competidor viável para blockchains populares atualmente e no futuro. 
 

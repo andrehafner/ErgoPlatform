@@ -5,7 +5,7 @@ author: Sean Rice
 authorPhoto: /img/uploads/sean-rice.jpg
 blogPhoto: /img/uploads/img_20210628_152125_660.jpg
 tags:
-  - Building Ergo
+  - Explaining Ergo
 ---
 ## Why Ergo
 
@@ -39,7 +39,7 @@ variety of DeFi products and financial services. To further explore the intrinsi
 
 ## A Commitment to Continued Open Source Community-Based Work and Collaboration
 
-Community is integral to the identity of Ergo while it continues to build financial frameworks that benefit everyday users. The cryptocurrency industry would not exist if not for decades of collaboration between technologists, scientists and mathematicians. Ergo continues the spirit of collaboration for the benefit of humanity by providing tools to disintermediate power and give it to the people. This is paramount to Alex Chepurnoy’s life work. [The Ergo Manifesto](https://ergoplatform.org/en/blog/2021-04-26-the-ergo-manifesto/) provides a detailed and comprehensive discussion on Chepurnoy’s inspiration for Ergo.
+Community is integral to the identity of Ergo while it continues to build financial frameworks that benefit everyday users. The cryptocurrency industry would not exist if not for decades of collaboration between technologists, scientists and mathematicians. Ergo continues the spirit of collaboration for the benefit of humanity by providing tools to disintermediate power and give it to the people. This is paramount to Alex Chepurnoy’s life work. [The Ergo Manifesto](https://ergoplatform.org/blog/2021-04-26-the-ergo-manifesto/) provides a detailed and comprehensive discussion on Chepurnoy’s inspiration for Ergo.
 
 > Cryptocurrency should provide tools to enrich ordinary people. Their small businesses
 > providing no much above making ends meet, not depersonalized big financial capital. This

@@ -1,11 +1,9 @@
 ---
-title: "Ergoitaly.it "
+title: Ergoitaly.it
 date: 2022-01-28T17:08:19.901Z
 author: ErGonario
 authorPhoto: /img/uploads/io2.png
 blogPhoto: /img/uploads/ergoitaly.jpg
-tags:
-  - Construindo Ergo
 ---
 # A primeira comunidade Ergo oficial na Itália
 

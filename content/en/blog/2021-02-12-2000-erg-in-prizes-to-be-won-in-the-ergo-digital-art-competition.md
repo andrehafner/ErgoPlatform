@@ -5,13 +5,13 @@ author: Guy Brandon
 authorPhoto: /img/uploads/guy_brandon.jpg
 blogPhoto: /img/uploads/art.jpg
 tags:
-  - Building Ergo
+  - Events
 ---
 <!--StartFragment-->
 
 *Create an original piece of digital art and list it for sale on the Ergo NFT Marketplace. The winning entry will receive 1000 ERG, with two further prizes of 500 ERG.*
 
-Digital art and NFTs are hot trends in the blockchain space, and Ergo has pioneered [new approaches to minting NFTs](https://ergoplatform.org/en/blog/2020-09-25-nfts-on-ergo/). 
+Digital art and NFTs are hot trends in the blockchain space, and Ergo has pioneered [new approaches to minting NFTs](https://ergoplatform.org/blog/2020-09-25-nfts-on-ergo/). 
 
 To celebrate the digital art sector and raise awareness of Ergo’s capabilities, we’re holding a digital art competition.
 

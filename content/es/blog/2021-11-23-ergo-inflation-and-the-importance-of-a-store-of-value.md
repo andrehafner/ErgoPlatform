@@ -4,9 +4,6 @@ date: 2021-11-23T15:01:38.107Z
 author: Ergo Foundation (translated by Daniu, original version will always prevail)
 authorPhoto: /img/uploads/logo.png
 blogPhoto: /img/uploads/inflation-2-.png
-tags:
-  - Roadmap
-  - Building Ergo
 ---
 <!--StartFragment-->
 
@@ -38,7 +35,7 @@ Ergo es una respuesta. Ergo es una oportunidad para que las personas recuperen i
 Los desarrolladores de Ergo son algunos de los tecnólogos líderes en la industria blockchain, habiendo creado smartcontract.com (ahora Chainlink). Son ex alumnos de IOHK (la empresa detrás de la creación de Cardano) y fueron fundamentales en proyectos como NXT y Scorex. La cadena de bloques Ergo está diseñada con el libro de contabilidad del modelo UTXO en el que opera Bitcoin, pero con la ventaja adicional de la funcionalidad de contrato inteligente. Esto se llama modelo UTXO extendido.
 Estas poderosas herramientas son los componentes básicos que respaldan un ecosistema ya impresionante de aplicaciones descentralizadas:
 
-[ErgoDEX](https://bit.ly/3oPGwzt) - Una [dApp insignia](https://ergoplatform.org/en/blog/2021-07-21-ergodex-a-cross-chain-workhorse/) en Ergo: es el primer intercambio descentralizado en el modelo UTXO con capacidad de cadena cruzada con Cardano.
+[ErgoDEX](https://bit.ly/3oPGwzt) - Una [dApp insignia](https://ergoplatform.org/blog/2021-07-21-ergodex-a-cross-chain-workhorse/) en Ergo: es el primer intercambio descentralizado en el modelo UTXO con capacidad de cadena cruzada con Cardano.
 
 [SigmaUSD](https://bit.ly/3nFRKHx) - Una solución novedosa e innovadora para un protocolo de moneda estable algorítmica respaldado por criptografía.
 
@@ -50,7 +47,7 @@ Estas poderosas herramientas son los componentes básicos que respaldan un ecosi
 
 [Oracle Pools](https://bit.ly/3kYfIMm) - Mensajeros entre Ergo blockchain y el mundo exterior.
 
-Estas son solo algunas de las dApps actualmente implementadas en Ergo. Para obtener una descripción general completa del ecosistema, visite [Sigmaverse](https://bit.ly/3kRCqpo) y explore las dApps que están en desarrollo desde el [ErgoHack](https://ergoplatform.org/en/blog/2021-10-21-ergohack-ii-results/) más reciente.
+Estas son solo algunas de las dApps actualmente implementadas en Ergo. Para obtener una descripción general completa del ecosistema, visite [Sigmaverse](https://bit.ly/3kRCqpo) y explore las dApps que están en desarrollo desde el [ErgoHack](https://ergoplatform.org/blog/2021-10-21-ergohack-ii-results/) más reciente.
 
 Como este artículo intenta transmitir, Ergo está diseñado para ser una solución para el empoderamiento financiero. Con el aumento de la inflación y la incertidumbre que acompaña a esa realidad, creemos que Ergo y las herramientas que está construyendo serán cada vez más importantes en tiempos de incertidumbre financiera. Si tiene más preguntas sobre las posibilidades de Ergo, le recomendamos que explore nuestro [sitio web] (https://ergoplatform.org/es/) y [ErgoWiki] (https://bit.ly/3x6Iak8) y acceda a conozca la comunidad en [Telegram](https://t.me/ergoplatform), [Twitter](https://twitter.com/ergoplatformes) y [Discord](https://discord.com/invite/kj7s7nb). La comunidad Ergonaut es uno de los mejores aspectos de Ergo y son la razón por la que estamos construyendo esta cadena de bloques. En última instancia, somos más fuertes como comunidad y los comentarios que recibimos nos informan sobre las herramientas y dApps en las que debemos enfocarnos para satisfacer las necesidades financieras de la sociedad.
 

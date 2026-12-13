@@ -1,11 +1,11 @@
 ---
-title: "Building Ergo: How the AgeUSD stablecoin works"
+title: 'Building Ergo: How the AgeUSD stablecoin works'
 date: 2021-02-05T11:54:21.753Z
 author: Guy Brandon
 authorPhoto: /img/uploads/guy_brandon.jpg
 blogPhoto: /img/uploads/stable.jpg
 tags:
-  - Building Ergo
+  - Ecosystem
 ---
 <!--StartFragment-->
 
@@ -13,7 +13,7 @@ tags:
 
 As part of an ongoing joint initiative, Ergo and Cardano unveiled the design of a new stablecoin at the online [Ergo Summit](https://www.youtube.com/watch?v=zG-rxMCDIa0&ab_channel=ErgoPlatform) event, held on 23 January.
 
-Named AgeUSD and inspired by StatiCoin, the stablecoin is the result of a collaboration between research and development teams across three organisations: [IOG (IOHK)](https://iohk.io/en/), the company leading Cardano core development; [Ergo Foundation](https://ergoplatform.org/en/foundation/); and blockchain technology company, [Emurgo](https://emurgo.io/), also one of the founding members of Cardano.
+Named AgeUSD and inspired by StatiCoin, the stablecoin is the result of a collaboration between research and development teams across three organisations: [IOG (IOHK)](https://iohk.io/en/), the company leading Cardano core development; [Ergo Foundation](https://ergoplatform.org/community/#Foundation/); and blockchain technology company, [Emurgo](https://emurgo.io/), also one of the founding members of Cardano.
 
 **How does it work?**
 
@@ -39,6 +39,6 @@ Each action incurs a small fee in ERG – provisionally set at 1% – which is a
 
 ‘It’s a simple, elegant design,’ comments Ergo’s founder and lead developer, Alexander Chepurnoy. ‘Its economic model maintains the conservative settings for collateral reserves and avoids the need for liquidations. Along with that, it supports a fully decentralised stablecoin emission setup. Thus, AgeUSD will offer the world a stable, simple, and decentralised stablecoin.'
 
-After launch, scheduled for mid-February, AgeUSD will be available via the [Sigmaverse](https://sigmaverse.io/), [Ergo’s dApp portal](https://ergoplatform.org/en/blog/2020-12-27-introducing-the-sigmaverse/). To find out more, read the documentation at <https://github.com/Emurgo/age-usd>.
+After launch, scheduled for mid-February, AgeUSD will be available via the [Sigmaverse](https://sigmaverse.io/), [Ergo’s dApp portal](https://ergoplatform.org/blog/2020-12-27-introducing-the-sigmaverse/). To find out more, read the documentation at <https://github.com/Emurgo/age-usd>.
 
 <!--EndFragment-->

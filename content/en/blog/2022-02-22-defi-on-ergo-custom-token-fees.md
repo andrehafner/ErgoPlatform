@@ -1,12 +1,12 @@
 ---
-title: "DeFi on Ergo: Custom Token Fees"
+title: 'DeFi on Ergo: Custom Token Fees'
 date: 2022-02-22T16:11:26.585Z
 author: Ergo Platform
 authorPhoto: /img/uploads/symbol_bold__1080px__black.png
 blogPhoto: /img/uploads/08_ergoblog_cover_22022022b-1-1-.png
 tags:
-  - Building Ergo
-  - Roadmap
+  - Tooling
+  - Core
 ---
 <!--StartFragment-->
 

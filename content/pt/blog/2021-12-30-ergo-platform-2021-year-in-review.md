@@ -1,11 +1,9 @@
 ---
-title: "Plataforma Ergo em 2021: Retrospectiva"
+title: 'Plataforma Ergo em 2021: Retrospectiva'
 date: 2021-12-30T17:29:38.524Z
 author: Plataforma Ergo
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/01_ergo_cover_12_28_2021-1-.png
-tags:
-  - Construindo Ergo
 ---
 <!--StartFragment-->
 

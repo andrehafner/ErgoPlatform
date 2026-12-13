@@ -1,12 +1,13 @@
 ---
-title: "Building Ergo: Oracles"
-date: 2020-04-23
-author: "Guy Brandon"
-authorPhoto: "/img/authors/guy_brandon.jpg"
-blogPhoto: "/img/blog/network.jpg"
-tags: ['Building Ergo']
+title: 'Building Ergo: Oracles'
+date: 2020-04-23T00:00:00.000Z
+author: Guy Brandon
+authorPhoto: /img/authors/guy_brandon.jpg
+blogPhoto: /img/blog/network.jpg
+tags:
+  - Explaining Ergo
+  - Tooling
 ---
-
 __Blockchains are siloed systems that can only reference their own data, established by consensus. Oracles are the solution to the problem of working with external information, which is vital for many everyday use cases.__
 
 Blockchains are intentionally self-contained. They reference information only recorded within their immediate ecosystem, that has been agreed upon by a majority of miners. Since the whole point of a blockchain, based on consensus, is that there are no sources of centralisation or single points of failure, that poses a problem.

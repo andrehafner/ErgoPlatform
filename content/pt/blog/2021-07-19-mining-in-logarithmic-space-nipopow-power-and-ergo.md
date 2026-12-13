@@ -1,11 +1,9 @@
 ---
-title: "Mineração em Espaço Logarítmico: Poder de NIPoPoW e Ergo"
+title: 'Mineração em Espaço Logarítmico: Poder de NIPoPoW e Ergo'
 date: 2021-07-19T16:10:57.037Z
 author: Fundação Ergo
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/img_20210719_190901_375.jpg
-tags:
-  - Construindo Ergo
 ---
 <!--StartFragment-->
 

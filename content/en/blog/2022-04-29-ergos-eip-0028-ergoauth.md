@@ -1,11 +1,12 @@
 ---
-title: "Ergo’s EIP-0028: ErgoAuth"
+title: 'Ergo’s EIP-0028: ErgoAuth'
 date: 2022-04-29T06:16:44.861Z
 author: Ergo Platform
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/news-blog-31.png
 tags:
-  - Building Ergo
+  - Tooling
+  - Core
 ---
 When discussing blockchain, it is important to remember that wallets are completely anonymous. On Ergo, you do not know who owns a particular wallet. Due to all transactions being public, this is an important aspect of blockchain wallets - if you know who owns a wallet, you can see all of their assets, transactions and any other wallets that they interact with.
 

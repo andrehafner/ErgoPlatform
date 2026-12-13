@@ -5,13 +5,13 @@ author: Guy Brandon
 authorPhoto: /img/uploads/guy_brandon.jpg
 blogPhoto: /img/uploads/nick-karvounis-fmd8tikf8bo-unsplash.jpg
 tags:
-  - Building Ergo
+  - NFTs
 ---
 <!--StartFragment-->
 
 *As with almost every other area of DeFi, Ergo Platform takes a different approach to NFTs that offers some interesting and unique use cases and benefits.*
 
-NFTs look set to become the next major frontier for blockchain. Over the course of this year, crypto has become an accepted and [practically mainstream](https://ir.microstrategy.com/news-releases/news-release-details/microstrategy-adopts-bitcoin-primary-treasury-reserve-asset) (if still new) means of hedging against inflation and storing value. The [emergence of DeFi](https://ergoplatform.org/en/blog/2020-09-03-some-thoughts-about-defi-yield-farming-and-how-open-systems-should-be-used/) as a use case for blockchain has similarly been impressive over the past few months, regardless of the [issues that still need to be solved](https://ergoplatform.org/en/blog/2020-09-17-defi-finance-but-not-always-decentralised/).
+NFTs look set to become the next major frontier for blockchain. Over the course of this year, crypto has become an accepted and [practically mainstream](https://ir.microstrategy.com/news-releases/news-release-details/microstrategy-adopts-bitcoin-primary-treasury-reserve-asset) (if still new) means of hedging against inflation and storing value. The [emergence of DeFi](https://ergoplatform.org/blog/2020-09-03-some-thoughts-about-defi-yield-farming-and-how-open-systems-should-be-used/) as a use case for blockchain has similarly been impressive over the past few months, regardless of the [issues that still need to be solved](https://ergoplatform.org/blog/2020-09-17-defi-finance-but-not-always-decentralised/).
 
 Building on both of these, NFTs are an intriguing new asset class that offers functionality that is at once familiar to real-world users, but goes far beyond anything that has ever before been possible.
 
@@ -23,7 +23,7 @@ NFTs are becoming very big business. It’s an emerging sub-sector for blockchai
 
 Most NFTs are currently hosted on Ethereum, while large marketplaces like [Rarible](https://rarible.com/) allow creators to sell their works and other users to buy and trade them on the secondary market. With soaring transaction fees, the costs associated with minting and trading NFTs can now be prohibitively high. Whatever the other pros and cons, there are benefits to using a platform that has both lower transaction fees and a long-term scaling plan.
 
-However, just as Ergo’s extended UTXO model enables a [different approach to Oracles](https://ergoplatform.org/en/blog/2020-08-31-ergos-oracle-pools-and-what-they-mean-for-the-ecosystem/) and other core blockchain infrastructure like smart contracts, so it also enables innovation for NFTs.
+However, just as Ergo’s extended UTXO model enables a [different approach to Oracles](https://ergoplatform.org/blog/2020-08-31-ergos-oracle-pools-and-what-they-mean-for-the-ecosystem/) and other core blockchain infrastructure like smart contracts, so it also enables innovation for NFTs.
 
 One interesting feature is that Ergo can be used to create PoW-backed NFTs. For most NFTs, a user simply generates a UTXO with the token contract attached. But it’s also possible for miners to create special NFTs, where the id of the newly minted token is the id of a coinbase transaction. This has [all kinds of potential use cases](https://www.ergoforum.org/t/proof-of-work-backed-tokens/224/2), but the core idea is that a miner has the opportunity to create a special NFT when they mine a block. While any number of NFTs can be created via a regular smart contract, a finite number of these PoW-backed NFTs can exist.
 

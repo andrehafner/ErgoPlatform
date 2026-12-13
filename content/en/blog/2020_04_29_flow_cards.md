@@ -1,11 +1,12 @@
 ---
-title: "FlowCards: A Declarative Framework for Development of Ergo dApps"
-date: 2020-04-29
-author: "Alexander Slesarenko"
-authorPhoto: "/img/authors/alexander_slesarenko.jpg"
-blogPhoto: "/img/blog/flow_cards.jpg"
+title: 'FlowCards: A Declarative Framework for Development of Ergo dApps'
+date: 2020-04-29T00:00:00.000Z
+author: Alexander Slesarenko
+authorPhoto: /img/authors/alexander_slesarenko.jpg
+blogPhoto: /img/blog/flow_cards.jpg
+tags:
+  - Tooling
 ---
-
 > With thanks to [Robert Kornacki](https://github.com/robkorn) for polishing of the draft.
 
 ## Introduction 
@@ -541,7 +542,7 @@ verified and controlled by the tooling.
 
 - [Ergo](https://ergoplatform.org/)
 - [Ergo Appkit](https://github.com/ergoplatform/ergo-appkit)
-- [Introduction to Appkit](https://ergoplatform.org/en/blog/2019_12_03_top5/)
+- [Introduction to Appkit](https://ergoplatform.org/blog/2019_12_03_top5/)
 - [Appkit Examples](https://github.com/aslesarenko/ergo-appkit-examples)
 - [ErgoDex ScalaDocs](https://ergoplatform.github.io/ergo-dex/api/org/ergoplatform/dex/ErgoDexTool$.html)
 - [ErgoTree Specification](https://ergoplatform.org/docs/ErgoTree.pdf)

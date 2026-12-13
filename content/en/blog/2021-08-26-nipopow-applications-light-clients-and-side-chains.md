@@ -1,11 +1,11 @@
 ---
-title: "NIPoPoW Applications: Light Clients and Side Chains"
+title: 'NIPoPoW Applications: Light Clients and Side Chains'
 date: 2021-08-26T19:29:21.989Z
 author: root7Z
 authorPhoto: /img/uploads/rootz-the-storyteller-4root7z.png
 blogPhoto: /img/uploads/nipopows.jpg
 tags:
-  - Building Ergo
+  - Explaining Ergo
 ---
 <!--StartFragment-->
 
@@ -17,7 +17,7 @@ tags:
 
 
 
-**Light Clients** (aka [SPV](https://ergoplatform.org/en/blog/2020_05_1_spv_security/)) are important when considering the hurdles cryptocurrency faces with mass adoption. Most crypto users do not have the necessary tools to run a full node. Running a full node means having a strong processor with high electricity wattage and more than a hundred gigabytes of memory to store the entire blockchain. Light clients are useful because they enable verification with a limited supply of data providers (nodes) and therefore significantly reduce the amount of data storage and bandwidth needed for everyday users.
+**Light Clients** (aka [SPV](https://ergoplatform.org/blog/2020_05_1_spv_security/)) are important when considering the hurdles cryptocurrency faces with mass adoption. Most crypto users do not have the necessary tools to run a full node. Running a full node means having a strong processor with high electricity wattage and more than a hundred gigabytes of memory to store the entire blockchain. Light clients are useful because they enable verification with a limited supply of data providers (nodes) and therefore significantly reduce the amount of data storage and bandwidth needed for everyday users.
 
 
 

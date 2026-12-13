@@ -1,12 +1,9 @@
 ---
-title: "Ergo & Blockchain: Privacidade e Segurança"
+title: 'Ergo & Blockchain: Privacidade e Segurança'
 date: 2021-12-02T16:51:17.118Z
 author: Plataforma Ergo
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/securityprivacy.jpg
-tags:
-  - Construindo Ergo
-  - Roadmap
 ---
 <!--StartFragment-->
 

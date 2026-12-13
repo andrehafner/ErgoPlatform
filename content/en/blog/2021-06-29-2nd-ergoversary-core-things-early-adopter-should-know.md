@@ -5,8 +5,7 @@ author: root7Z
 authorPhoto: /img/uploads/rootz-the-storyteller-4root7z.png
 blogPhoto: /img/uploads/2nd-ergoversary.jpg
 tags:
-  - Roadmap
-  - Building Ergo
+  - Events
 ---
 <!--StartFragment-->
 
@@ -33,7 +32,7 @@ Ergo is a Proof of Work blockchain that has fairness packed into its core. It ha
 
 Thereafter, all future rewards will be delegated solely to the miners. Future funding for the Ergo Foundation will be facilitated through the ErgoFund and other grassroots strategies, allowing the community to actively decide and guide the types of projects they want to see developed and pursued.
 
-The maximum number of ERG is capped at 97,739,925 ERG and is set to be fully mined by July 2027. At this point, approximately 39 million ERG (or ~40%) are in circulation. For more details, please see the [emission schedule](https://ergoplatform.org/en/blog/2019_05_20-curve/). In comparison, Bitcoin’s emission is to be completed over a staggering one hundred years --- with almost 75% of that to be mined within its first eight years. So how does Ergo plan to secure the blockchain after all ERG has been mined?
+The maximum number of ERG is capped at 97,739,925 ERG and is set to be fully mined by July 2027. At this point, approximately 39 million ERG (or ~40%) are in circulation. For more details, please see the [emission schedule](https://ergoplatform.org/blog/2019_05_20-curve/). In comparison, Bitcoin’s emission is to be completed over a staggering one hundred years --- with almost 75% of that to be mined within its first eight years. So how does Ergo plan to secure the blockchain after all ERG has been mined?
 
 The Ergo protocol has ‘storage rent’ built into the protocol which allows lost, frozen or otherwise inaccessible ERG (that is unmoved for four years) to slowly return into circulation (~0.13ERG every four years). This is an insignificant amount for any individual person but helps ensure the resiliency of the protocol going forward, as mentioned in "[A Systematic Approach To Cryptocurrency Fees](https://fc18.ifca.ai/bitcoin/papers/bitcoin18-final18.pdf)", by preventing the cost of unreasonable storage growth. By developing this strategy, the protocol helps prevent the situation we see in Bitcoin today where 20% of all BTC are lost forever.
 
@@ -47,6 +46,6 @@ Autolykos is written in Scala, a functional programming language similar to Card
 
 ## Ergo’s Vision
 
-Ergo was envisioned to be a platform for the people, a network where individuals are not at the mercy of centralized entities, banks and/or monopolized power. The tools, products and services of blockchain technology should benefit all, regardless of country or background. Community is at the core of Ergo’s identity. This grassroots initiative grows stronger every day with the input from community developers and the desire to build a leading cryptocurrency that creates value and security for all people. Please see the [Ergo Manifesto](https://ergoplatform.org/en/blog/2021-04-26-the-ergo-manifesto/) for further insight into the vision and inspiration behind Ergo.
+Ergo was envisioned to be a platform for the people, a network where individuals are not at the mercy of centralized entities, banks and/or monopolized power. The tools, products and services of blockchain technology should benefit all, regardless of country or background. Community is at the core of Ergo’s identity. This grassroots initiative grows stronger every day with the input from community developers and the desire to build a leading cryptocurrency that creates value and security for all people. Please see the [Ergo Manifesto](https://ergoplatform.org/blog/2021-04-26-the-ergo-manifesto/) for further insight into the vision and inspiration behind Ergo.
 
 <!--EndFragment-->

@@ -5,9 +5,9 @@ author: Ergo Platform
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/news-blog-48.png
 tags:
-  - Building Ergo
+  - Mining
 ---
-Have you ever wanted to mine Ergo but thought you might not have the technical knowledge? Surprisingly, it is not as inaccessible an activity as you might have thought. Whether you are a novice or experienced crypto miner, it is actually quite easy to mine Ergo. In our previous blog post, we offered steps on how to mine Ergo on Windows ([Mining Ergo on Windows](https://ergoplatform.org/en/blog/2022-03-17-mining-ergo-on-windows/)). With this article, we will guide readers through the steps of mining Ergo with the popular crypto mining operating system, HiveOS.
+Have you ever wanted to mine Ergo but thought you might not have the technical knowledge? Surprisingly, it is not as inaccessible an activity as you might have thought. Whether you are a novice or experienced crypto miner, it is actually quite easy to mine Ergo. In our previous blog post, we offered steps on how to mine Ergo on Windows ([Mining Ergo on Windows](https://ergoplatform.org/blog/2022-03-17-mining-ergo-on-windows/)). With this article, we will guide readers through the steps of mining Ergo with the popular crypto mining operating system, HiveOS.
 
 You do not necessarily need to have a mining rig to mine Ergo. If you have a personal PC with a compatible GPU, you can easily mine Ergo and earn passive income.
 
@@ -15,7 +15,7 @@ You will need the following to mine Ergo:
 
 * a computer (or mining rig) with a GPU video card that has a minimum of 4GB of RAM (ideally more if within your budget)
 * An external SSD or USB key (minimum 6 GB) to create a bootable drive - this writer has had greater success using HiveOS on an SSD but many miners also use a USB key.
-* [an Ergo wallet](https://ergoplatform.org/en/wallets/) (such as [Nautilus](https://ergoplatform.org/en/blog/2022-03-10-storing-crypto-on-ergo-nautilus-wallet/))
+* [an Ergo wallet](https://ergoplatform.org/get-erg/#Wallets/) (such as [Nautilus](https://ergoplatform.org/blog/2022-03-10-storing-crypto-on-ergo-nautilus-wallet/))
 * a HiveOS account - we will guide you through setting this up.
 
 Let’s start by getting your HiveOS account. 

@@ -1,11 +1,9 @@
 ---
-title: "ErgoPad: A Primeira Plataforma de IDO da Ergo"
+title: 'ErgoPad: A Primeira Plataforma de IDO da Ergo'
 date: 2021-12-14T16:17:34.371Z
 author: Plataforma Ergo
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/ergopad-3-2-.png
-tags:
-  - Construindo Ergo
 ---
 <!--StartFragment-->
 

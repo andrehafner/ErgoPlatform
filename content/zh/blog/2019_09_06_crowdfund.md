@@ -1,19 +1,17 @@
 ---
-title: "尔格和众筹"
-date: 2019-09-06
-draft: false
-author: "Robert Wolf"
-authorPhoto: "/img/authors/robert_wolf.jpg"
-blogPhoto: "/img/blog/crowdfund.jpg"
+title: 尔格和众筹
+date: 2019-09-06T00:00:00.000Z
+author: Robert Wolf
+authorPhoto: /img/authors/robert_wolf.jpg
+blogPhoto: /img/blog/crowdfund.jpg
 ---
-
 ## 什么是众筹？
 
 众筹是一种通过许多人的努力实现一种融资方式。众筹多通过全球网站启动，使项目和企业可以通过众多个人的小额出资来完成融资。通过众筹方式成功创业的最经典案例之一就是虚拟现实耳麦 - Oculus Rift。Oculus VR公司在2012年发起众筹，仅在两年后就被脸书以20亿美元的价格所收购。除了常规创业企业以外，还有许多区块链项目也选择采取众筹模式，例如：乙太坊、Tron和EOS。目前市场上有无数众筹平台。部分较大的众筹平台包括Indiegogo、Kickstarter和Gofundme，不一而足。众筹方式有很多好处：覆盖面广、高效以及最具说服力的营销… 但是现在，让我们看一下其最核心的一点！
 
 ## 为尔格引入众筹模式
 
-就在几天前的8月28日，核心开发者 [Kushti](https://www.ergoforum.org/u/kushti) 在（尔格论坛上）[www.ergoforum.org]表示他成功写出并且实施可以让用户在尔格区块链开展众筹活动的代码（如[白皮书第6页](https://ergoplatform.org/docs/ErgoScript.pdf). 所述。该代码甚至与当前的钱包API相结合。[这里](https://ergoplatform.org/en/blog/2019_06_04_wallet-documentation/)是如何建立钱包的快速指南。在这篇文章中，你将学习如何具体开展尔格众筹工作！还将带你看一下有史以来首次众筹建议书，其将为[EIP1后](https://github.com/ergoplatform/eips/blob/master/eip-0001.md)众筹文本撰写工作提供资金支持。如果你想了解更多细节，请阅读以下“脚本”章节。此外，你也可以跳过这一章，直接阅读后面“如何捐款”、“如何收集捐款”以及“众筹项目建议书”等章节。
+就在几天前的8月28日，核心开发者 [Kushti](https://www.ergoforum.org/u/kushti) 在（尔格论坛上）[www.ergoforum.org]表示他成功写出并且实施可以让用户在尔格区块链开展众筹活动的代码（如[白皮书第6页](https://ergoplatform.org/docs/ErgoScript.pdf). 所述。该代码甚至与当前的钱包API相结合。[这里](https://ergoplatform.org/blog/2019_06_04_wallet-documentation/)是如何建立钱包的快速指南。在这篇文章中，你将学习如何具体开展尔格众筹工作！还将带你看一下有史以来首次众筹建议书，其将为[EIP1后](https://github.com/ergoplatform/eips/blob/master/eip-0001.md)众筹文本撰写工作提供资金支持。如果你想了解更多细节，请阅读以下“脚本”章节。此外，你也可以跳过这一章，直接阅读后面“如何捐款”、“如何收集捐款”以及“众筹项目建议书”等章节。
 
 ## 脚本
 

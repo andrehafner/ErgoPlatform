@@ -1,12 +1,10 @@
 ---
-title: "Construindo Ergo: Aluguel de armazenamento"
-date: 2020-04-21
-author: "Guy Brandon"
-authorPhoto: "/img/authors/guy_brandon.jpg"
-blogPhoto: "/img/blog/rent_storage.jpg"
-tags: ['Construindo Ergo']
+title: 'Construindo Ergo: Aluguel de armazenamento'
+date: 2020-04-21T00:00:00.000Z
+author: Guy Brandon
+authorPhoto: /img/authors/guy_brandon.jpg
+blogPhoto: /img/blog/rent_storage.jpg
 ---
-
 __Nós desenvolvemos Ergo com sustentabilidade de longo prazo em mente, e o aluguel de armazenamento é um dos meios de garantir que mineração seja uma atividade lucrativa por muito tempo no futuro. Um membro da comunidade, Robert, descreveu essa função como "coleta de lixo" que ajuda a reduzir o problema de inchaço na blockchain – e até a torna lucrativa.__
 
 A redução de recompensas por bloco em 2020 provavelmente será o mais importante [*halving*](https://cointelegraph.com.br/explained/bitcoin-halving-explained) da história do Bitcoin. No contexto do do declínio econômico mais abrupto dos últimos tempos, esse é o momento que as narrativas de "escassez programática" e "ouro digital" serão verdadeiramente provadas. Nos halvings anteriores, Bitcoin ainda estava em sua infância, ainda era um experimento voltado a um nicho. Halvings futuros confirmarão os princípios mencionados anteriormente, mas este é o divisor de águas.

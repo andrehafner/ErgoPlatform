@@ -5,8 +5,7 @@ author: Ergo Foundation
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/how-ergo-changes-crypto.jpg
 tags:
-  - Building Ergo
-  - Roadmap
+  - Explaining Ergo
 ---
 <!--StartFragment-->
 

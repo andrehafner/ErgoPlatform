@@ -1,15 +1,15 @@
 ---
-title: "Ergo & Blockchain: Technology and Innovation"
+title: 'Ergo & Blockchain: Technology and Innovation'
 date: 2021-12-28T20:47:56.308Z
 author: Ergo Platform
 authorPhoto: /img/uploads/symbol_bold__1080px__black.png
 blogPhoto: /img/uploads/news-blog-21.png
 tags:
-  - Building Ergo
+  - Explaining Ergo
 ---
 <!--StartFragment-->
 
-In this fourth article of the [Ergo & Blockchain series](https://ergoplatform.org/en/blog/2021-10-26-ergo-blockchain-cryptocurrency-sphere/), we will describe blockchain technology on different infrastructure layers. Currently, there are over ten thousand cryptocurrencies listed on CoinGecko, yet there are only a few building innovative decentralized financial platforms. 
+In this fourth article of the [Ergo & Blockchain series](https://ergoplatform.org/blog/2021-10-26-ergo-blockchain-cryptocurrency-sphere/), we will describe blockchain technology on different infrastructure layers. Currently, there are over ten thousand cryptocurrencies listed on CoinGecko, yet there are only a few building innovative decentralized financial platforms. 
 
 The initial idea behind Bitcoin relied on the promise of commerce protected from centralized points of failure. 
 
@@ -64,7 +64,7 @@ Bitcoin lacks a Turing complete language and does not employ complex smart contr
 
 Today, an Ethereum developer needs to own a full node that contains all of the network’s data. [Ethereum’s current state](https://etherscan.io/chartsync/chaindefault) is over 340 GB and increases at a massive rate. The developers find solutions by renting virtual computers from firms like AWS or Google Cloud. In return, we see that only a few nodes host all of the so-called decentralized apps. Ethereum's accounts logic is more limited in distributing back-end storage because all the nodes need to be aware of all the blockchain. Therefore, the storage problem continually leads to a more expensive blockchain for individuals.
 
-On Ergo, the eUTXO design introduces a unique way to overcome security and scalability problems on the application layer. Users of applications will be able to own light nodes to directly participate in the governance of an application. By introducing light nodes and light clients and creating truly stateless clients, developers, miners and users can distribute the network with [light-bootstrapping](https://ergoplatform.org/en/blog/2021-07-19-mining-in-logarithmic-space-nipopow-power-and-ergo/) and increase collaboration on the platform. For more information about off-chain logic and the eUTXO design, please see this [article](https://ergoplatform.org/en/blog/2021-10-04-off-chain-logic-and-eutxo/). 
+On Ergo, the eUTXO design introduces a unique way to overcome security and scalability problems on the application layer. Users of applications will be able to own light nodes to directly participate in the governance of an application. By introducing light nodes and light clients and creating truly stateless clients, developers, miners and users can distribute the network with [light-bootstrapping](https://ergoplatform.org/blog/2021-07-19-mining-in-logarithmic-space-nipopow-power-and-ergo/) and increase collaboration on the platform. For more information about off-chain logic and the eUTXO design, please see this [article](https://ergoplatform.org/blog/2021-10-04-off-chain-logic-and-eutxo/). 
 
 ### Optional Privacy 
 
@@ -82,10 +82,10 @@ Apart from network and application layers, there is also Layer 2, which includes
 
 **Previous Articles:**
 
-[Ergo & Blockchain: Cryptocurrency Sphere](https://ergoplatform.org/en/blog/2021-10-26-ergo-blockchain-cryptocurrency-sphere/)
+[Ergo & Blockchain: Cryptocurrency Sphere](https://ergoplatform.org/blog/2021-10-26-ergo-blockchain-cryptocurrency-sphere/)
 
-[Ergo & Blockchain: Tokenomics and Finance](https://ergoplatform.org/en/blog/2021-11-05-ergo-blockchain-tokenomics-and-finance/)
+[Ergo & Blockchain: Tokenomics and Finance](https://ergoplatform.org/blog/2021-11-05-ergo-blockchain-tokenomics-and-finance/)
 
-[Ergo & Blockchain: Privacy and Security](https://ergoplatform.org/en/blog/2021-12-02-ergo-blockchain-privacy-and-security/)
+[Ergo & Blockchain: Privacy and Security](https://ergoplatform.org/blog/2021-12-02-ergo-blockchain-privacy-and-security/)
 
 <!--EndFragment-->

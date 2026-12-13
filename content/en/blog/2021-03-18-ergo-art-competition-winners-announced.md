@@ -1,15 +1,17 @@
 ---
-title: "Ergo art competition: Winners Announced!"
+title: 'Ergo art competition: Winners Announced!'
 date: 2021-03-18T19:24:09.349Z
 author: Guy Brandon
 authorPhoto: /img/uploads/guy_brandon.jpg
 blogPhoto: /img/uploads/winners.jpg
+tags:
+  - Community
 ---
 *The competition prompted some great entries. 2,000 ERG in prizes were ultimately distributed via bids to the winners.*
 
 
 
-Just over a month ago we announced the [Ergo Digital Art Competition](https://ergoplatform.org/en/blog/2021-02-12-2000-erg-in-prizes-to-be-won-in-the-ergo-digital-art-competition/), celebrating the launch of NFTs and the Ergo Auction house on the Ergo blockchain.
+Just over a month ago we announced the [Ergo Digital Art Competition](https://ergoplatform.org/blog/2021-02-12-2000-erg-in-prizes-to-be-won-in-the-ergo-digital-art-competition/), celebrating the launch of NFTs and the Ergo Auction house on the Ergo blockchain.
 
 
 

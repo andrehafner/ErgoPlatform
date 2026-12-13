@@ -1,12 +1,12 @@
 ---
-title: "ErgoHack III: Building Tomorrow's Privacy and Security Tools"
+title: 'ErgoHack III: Building Tomorrow''s Privacy and Security Tools'
 date: 2022-01-20T20:18:19.351Z
 author: Ergo Foundation
 authorPhoto: /img/uploads/logo.png
 blogPhoto: /img/uploads/07_ergoblog_cover_01202022-1-.png
 tags:
-  - Building Ergo
-  - Ergo Team
+  - Events
+  - Privacy
 ---
 <!--StartFragment-->
 

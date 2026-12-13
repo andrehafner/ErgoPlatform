@@ -5,7 +5,7 @@ author: Curia Regis Crypto
 authorPhoto: /img/uploads/1_70ukrjwixwgrxoxbgdl3fq.jpeg
 blogPhoto: /img/uploads/2021-06-04-17.01.28.jpg
 tags:
-  - Building Ergo
+  - Events
 ---
 <!--StartFragment-->
 
@@ -19,7 +19,7 @@ Commencing the development marathon, we had the [familiar face](https://www.yout
 
 Even after a day, ErgoHack’s quintuplets had already learned to run & have a strong idea of what they’re aiming for.
 
-Team SmartPools is diving into [Ergo’s Oracle solution](https://ergoplatform.org/en/blog/2020-08-31-ergos-oracle-pools-and-what-they-mean-for-the-ecosystem/) in a quest for building smart contracts that seek to gather collateral with current fundraising functionality, determining the hashing weight of the pools for each other and the network. This idea is lucrative in the redistributing of a defined excess in rewards for the fundraising contracts of similar pools.
+Team SmartPools is diving into [Ergo’s Oracle solution](https://ergoplatform.org/blog/2020-08-31-ergos-oracle-pools-and-what-they-mean-for-the-ecosystem/) in a quest for building smart contracts that seek to gather collateral with current fundraising functionality, determining the hashing weight of the pools for each other and the network. This idea is lucrative in the redistributing of a defined excess in rewards for the fundraising contracts of similar pools.
 
 Competitor Shrimp, also an already adept party evidenced from their [shrimp-pegged stablecoin](https://twitter.com/SHMPCoin) project, is taking a different route within this gauntlet with the vision of delivering an informational themed -pedagog- game which is making use of inspiration taken from the [Zachtronics](https://en.wikipedia.org/wiki/Zachtronics) game studio; Shrimp’s ideas are a first in the realms of [eUTxO architecture](https://iohk.io/en/research/library/papers/the-extended-utxo-model/).
 

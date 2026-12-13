@@ -1,12 +1,11 @@
 ---
-title: "ErgoHack III: Last Week to Register"
+title: 'ErgoHack III: Last Week to Register'
 date: 2022-01-25T19:36:29.984Z
 author: Ergo Foundation
 authorPhoto: /img/uploads/logo.png
 blogPhoto: /img/uploads/news-blog-20-1-.png
 tags:
-  - Building Ergo
-  - Ergo Team
+  - Events
 ---
 <!--StartFragment-->
 
@@ -16,13 +15,13 @@ The theme of the third hackathon explores privacy and security as we aim to buil
 
 The UTXO (Unspent Transaction Output) model has a different logic than Ethereum's Accounts model. In UTXO, public addresses are the total of one-time use UTXO boxes (not single Accounts) so every transaction changes the UTXO state. That means, every transaction spends the old Unspent Transaction Output (UTXO) and creates new UTXO boxes with new information. UTXO is also useful for providing higher privacy by obfuscating any other addresses linked to the same spending key. Additionally, it enables parallel computations and has the potential to achieve higher scalability.
 
-Ergo's security design is based on Sigma Protocols, a subset of Schnorr Proofs. If you are new to Ergo, you may have read that Schnorr Proofs were recently integrated with [Bitcoin's Taproot Upgrade](https://ergoplatform.org/en/blog/2021-11-17-bitcoin-taproot-upgrade-and-ergos-sigma-protocols/). Sigma Protocols are efficient for signing multiple keys in a single transaction, reducing the size of multi-sig transactions and enabling light payment channels. With Sigma Protocols, it is possible to create stateless clients (light wallets and light miners) and create a friendly blockchain ecosystem for developers, miners and users.
+Ergo's security design is based on Sigma Protocols, a subset of Schnorr Proofs. If you are new to Ergo, you may have read that Schnorr Proofs were recently integrated with [Bitcoin's Taproot Upgrade](https://ergoplatform.org/blog/2021-11-17-bitcoin-taproot-upgrade-and-ergos-sigma-protocols/). Sigma Protocols are efficient for signing multiple keys in a single transaction, reducing the size of multi-sig transactions and enabling light payment channels. With Sigma Protocols, it is possible to create stateless clients (light wallets and light miners) and create a friendly blockchain ecosystem for developers, miners and users.
 
 Ergo believes in grassroots initiatives and community collaboration to build tomorrow's DeFi tools. The goal of the Ergo Platform is to welcome more people who believe in the emancipation of individuals and build secure and personal finance tools for those who are at a disadvantage in joining global markets in underdeveloped economies.
 
 Our goal is to build powerful smart contract platforms for the people, by the people.
 
-For this reason, we are building communication channels between new developers and core developers in our Discord. ErgoHacks are for creating a sustainable ecosystem with the help of collaboration. There are multiple teams from [ErgoHack I](https://curiaregiscrypto.medium.com/ergohack-results-f7d72711a9db) and [ErgoHack II](https://ergoplatform.org/en/blog/2021-10-21-ergohack-ii-results/) that have since stayed on with Ergo and continue to develop their own projects. With this kind of progress, we believe Ergo’s ecosystem is ripe for the development of a nurturing and active environment that cultivates collaboration and produces the dApps and tools of tomorrow.
+For this reason, we are building communication channels between new developers and core developers in our Discord. ErgoHacks are for creating a sustainable ecosystem with the help of collaboration. There are multiple teams from [ErgoHack I](https://curiaregiscrypto.medium.com/ergohack-results-f7d72711a9db) and [ErgoHack II](https://ergoplatform.org/blog/2021-10-21-ergohack-ii-results/) that have since stayed on with Ergo and continue to develop their own projects. With this kind of progress, we believe Ergo’s ecosystem is ripe for the development of a nurturing and active environment that cultivates collaboration and produces the dApps and tools of tomorrow.
 
 ## Learn ErgoScript and Build Your dApps!
 

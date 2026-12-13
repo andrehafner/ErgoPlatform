@@ -4,8 +4,6 @@ date: 2022-04-28T12:11:10.376Z
 author: Ergo Foundation
 authorPhoto: /img/uploads/group-1.png
 blogPhoto: /img/uploads/news-blog-52-7-.png
-tags:
-  - Partnerships
 ---
 ### Ergo Trading is Now Live on Indodax
 

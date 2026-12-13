@@ -1,12 +1,11 @@
 ---
 title: Security Audit (by Jean Philippe Aumasson)
-date: 2020-01-12
-draft: false
+date: 2020-01-12T00:00:00.000Z
 author: Ergo Team
 authorPhoto: /img/uploads/logotype_black_circle.svg
 blogPhoto: /img/blog/security.jpg
 tags:
-  - Ergo Team
+  - Announcements
 ---
 We would like to announce that Ergo has successfully passed security audit of certain (most critical) parts of the code. This time the audit was done by Jean-Philipee Aumasson (aka veorq, <https://aumasson.jp/> ).
 

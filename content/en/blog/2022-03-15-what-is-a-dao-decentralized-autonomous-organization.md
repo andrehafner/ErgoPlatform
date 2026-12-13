@@ -1,11 +1,11 @@
 ---
 title: What is a DAO (Decentralized Autonomous Organization)?
 date: 2022-03-15T17:07:24.427Z
-author: "Ergo Platform "
+author: Ergo Platform
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/news-blog-46.png
 tags:
-  - Building Ergo
+  - Basics
 ---
 ### Introduction
 

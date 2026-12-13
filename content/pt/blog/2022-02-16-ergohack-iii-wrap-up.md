@@ -4,9 +4,6 @@ date: 2022-02-16T14:07:34.817Z
 author: Fundação Ergo
 authorPhoto: /img/uploads/logo.png
 blogPhoto: /img/uploads/06_ergoblog_cover_15022022-1-.png
-tags:
-  - Construindo Ergo
-  - Equipe Ergo
 ---
 <!--StartFragment-->
 

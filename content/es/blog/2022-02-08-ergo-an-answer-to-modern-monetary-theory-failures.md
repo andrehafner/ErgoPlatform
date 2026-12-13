@@ -1,12 +1,9 @@
 ---
-title: "Ergo: una respuesta a los fallos de la teoría monetaria moderna"
+title: 'Ergo: una respuesta a los fallos de la teoría monetaria moderna'
 date: 2022-02-08T18:06:33.543Z
 author: Ergo Platform (Translated by Comet Community, original version will always prevail)
 authorPhoto: /img/uploads/spanish_logo.jpg
 blogPhoto: /img/uploads/news-blog-30-1-.png
-tags:
-  - Building Ergo
-  - Roadmap
 ---
 <!--StartFragment-->
 
@@ -56,7 +53,7 @@ Bitcoin fue sólo el principio. Poco después, se fundó Ethereum para dar a la 
 La Plataforma Ergo se construyó sobre la idea de las finanzas descentralizadas sin permisos. Para proteger a las personas que utilizan blockchains, fue necesario introducir opciones de diseño más complejas. Una blockchain pública abierta y sin permisos es la plataforma necesaria para las personas que quieren acceder a los mercados financieros globales, pero lo hace renunciando a un grado significativo de privacidad. Si no se preserva la privacidad, los inversores astutos con gran capital pueden seguir fácilmente nuestras actividades y adelantarse a nuestras transacciones para beneficiarse de la asimetría de la información.
 
 
-Ergo aprovecha los contratos [multietapa del modelo UTXO](https://ergoplatform.org/en/blog/2021-04-16-multi-stage-contracts/) para impulsar las plataformas financieras descentralizadas. El modelo UTXO de Ergo apoya a las personas con varias herramientas financieras dando una opción para proteger su privacidad. Ergo también proporciona una buena cobertura contra la inflación: nunca habrá más de 97,4 millones de ERG en circulación. Ergo tuvo un lanzamiento justo, sin preminado y con sólo un 4,37% de los fondos asignados al desarrollo del ecosistema (liberados en el transcurso de dos años y medio a través del protocolo de minería).
+Ergo aprovecha los contratos [multietapa del modelo UTXO](https://ergoplatform.org/blog/2021-04-16-multi-stage-contracts/) para impulsar las plataformas financieras descentralizadas. El modelo UTXO de Ergo apoya a las personas con varias herramientas financieras dando una opción para proteger su privacidad. Ergo también proporciona una buena cobertura contra la inflación: nunca habrá más de 97,4 millones de ERG en circulación. Ergo tuvo un lanzamiento justo, sin preminado y con sólo un 4,37% de los fondos asignados al desarrollo del ecosistema (liberados en el transcurso de dos años y medio a través del protocolo de minería).
 
 
 La estructura actual de los mercados financieros está rota. Un pequeño número de élites puede acceder fácilmente a todos los aspectos del mercado global, en detrimento del ciudadano medio.  Las tecnologías blockchain ofrecen ahora las herramientas para que la gente de a pie pueda protegerse. Ergo pretende ser un líder en este mercado construyendo continuamente herramientas y características que promuevan y mantengan la descentralización, la privacidad y el acceso abierto.

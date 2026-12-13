@@ -1,11 +1,11 @@
 ---
-title: "Cryptocurrency Fees: A Solution to Unreasonable State Growth"
+title: 'Cryptocurrency Fees: A Solution to Unreasonable State Growth'
 date: 2021-07-09T15:28:18.620Z
 author: root7Z
 authorPhoto: /img/uploads/rootz-the-storyteller-4root7z.png
 blogPhoto: /img/uploads/cryptofees.jpg
 tags:
-  - Building Ergo
+  - Explaining Ergo
 ---
 <!--StartFragment-->
 

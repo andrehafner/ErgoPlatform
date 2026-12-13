@@ -1,12 +1,9 @@
 ---
-title: "ErgoHack III: Informações para Inscrições"
+title: 'ErgoHack III: Informações para Inscrições'
 date: 2022-01-06T15:36:16.948Z
 author: Fundação Ergo
 authorPhoto: /img/uploads/logo.png
 blogPhoto: /img/uploads/02_ergoblog_cover_01052021.png
-tags:
-  - Construindo Ergo
-  - Equipe Ergo
 ---
 <!--StartFragment-->
 

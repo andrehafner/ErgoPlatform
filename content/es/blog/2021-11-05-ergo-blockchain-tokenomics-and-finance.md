@@ -1,16 +1,13 @@
 ---
-title: "Ergo & Blockchain: Tokenomics y Finanzas"
+title: 'Ergo & Blockchain: Tokenomics y Finanzas'
 date: 2021-11-05T11:57:53.343Z
 author: root7Z (translated by Daniu, original version will always prevail)
 authorPhoto: /img/uploads/rootz-the-storyteller-4root7z.png
 blogPhoto: /img/uploads/covertok-finance.png
-tags:
-  - Building Ergo
-  - Roadmap
 ---
 <!--StartFragment-->
 
-El siguiente artículo analizará los aspectos centrales de las criptomonedas, las finanzas descentralizadas (defi), las economías de los token (tokenomics) y la trayectoria del protocolo ERGO.Para el primer episodio en la serie Ergo & Blockchain, consulte [Ergo y Blockchain: Esfera de criptomonedas](https://ergoplatform.org/en/blog/2021-10-26-ergo-blockchain-cryptocurrency-sphere/).
+El siguiente artículo analizará los aspectos centrales de las criptomonedas, las finanzas descentralizadas (defi), las economías de los token (tokenomics) y la trayectoria del protocolo ERGO.Para el primer episodio en la serie Ergo & Blockchain, consulte [Ergo y Blockchain: Esfera de criptomonedas](https://ergoplatform.org/blog/2021-10-26-ergo-blockchain-cryptocurrency-sphere/).
 
 ## Crypto, Blockchain y Finanzas
 
@@ -46,7 +43,7 @@ En los proyectos de PoS donde los VC tienen una ventaja, inevitablemente, la apu
 
 Ergo tiene un suministro limitado de 97 millones de ERG, que se emitirán durante 8 años. El calendario de emisiones puede parecer agresivo, sin embargo, debe tenerse en cuenta que el 80% del suministro total de Bitcoin ya se ha emitido durante sus primeros 8 años y el 88% está en circulación a partir de hoy. El suministro circulante de ERG es de 45 millones, lo que representa el 46% del suministro total. El resto de las emisiones de suministro se liberará durante los próximos seis años antes de que las recompensas de consenso de PoW caigan a cero. A partir de ahí, Storage Rent y las tarifas de transacción pagadas por los usuarios proporcionarán incentivos económicos para que los mineros utilicen sus equipos. 
 
-El protocolo de Ergo ofrece otro incentivo económico para los mineros, llamado [Storage Rent](https://ergoplatform.org/en/blog/2020_04_21_ergo_positioning/). El componente Storage Rent es una propuesta para erradicar los bytes de datos no utilizados (polvo) de la cadena de bloques. Cada cuatro años, los usuarios deberán pagar 0,13 ERG por caja UTXO no utilizada. Las monedas no utilizadas o perdidas se podrán extraer y eventualmente volverán a circular. Este es un compromiso para asegurar el flujo de efectivo futuro y crear una economía criptográfica más líquida. Los usuarios pueden simplemente mover sus monedas cada cuatro años para evitar pagar un alquiler de almacenamiento innecesario.
+El protocolo de Ergo ofrece otro incentivo económico para los mineros, llamado [Storage Rent](https://ergoplatform.org/blog/2020_04_21_ergo_positioning/). El componente Storage Rent es una propuesta para erradicar los bytes de datos no utilizados (polvo) de la cadena de bloques. Cada cuatro años, los usuarios deberán pagar 0,13 ERG por caja UTXO no utilizada. Las monedas no utilizadas o perdidas se podrán extraer y eventualmente volverán a circular. Este es un compromiso para asegurar el flujo de efectivo futuro y crear una economía criptográfica más líquida. Los usuarios pueden simplemente mover sus monedas cada cuatro años para evitar pagar un alquiler de almacenamiento innecesario.
 
 ## Transformación social
 La tecnología Blockchain y el desarrollo de contratos inteligentes se están moviendo a un ritmo cada vez más rápido. Vemos que se están aprobando nuevas leyes a nivel mundial, las instituciones financieras han comenzado a asignar carteras de cifrado y, recientemente, la SEC aprobó el primer fondo de comercio de intercambio de Bitcoin en el NASDAQ. Sin embargo, existe una fuerte oposición a la institucionalización de Bitcoin y las criptomonedas. ¿Quién controlará sus fondos en el futuro? ¿Pueden las criptomonedas convertirse realmente en una herramienta para la gente común contra las entidades centralizadas?

@@ -5,7 +5,8 @@ author: Glasgow
 authorPhoto: /img/uploads/2021-07-01-09.18.09.jpg
 blogPhoto: /img/uploads/bearwhale.jpg
 tags:
-  - Building Ergo
+  - Announcements
+  - Events
 ---
 <!--StartFragment-->
 
@@ -51,7 +52,7 @@ In our scenario, the Bearwhale was taking advantage of this by minting SigUSD ea
 
 We decided at this stage to freeze the oracle price to allow people to redeem. The contract would then be relaunched with a higher fee, and governance tokens enabled.
 
-Read the full blog post regarding this on the blog: [Finding The Right Balance](https://ergoplatform.org/en/blog/2021_03_04-finding-right-balance/).
+Read the full blog post regarding this on the blog: [Finding The Right Balance](https://ergoplatform.org/blog/2021_03_04-finding-right-balance/).
 
 ## SigmaUSD V2
 
@@ -93,7 +94,7 @@ The team is also working on SigUSD/USDx stablecoin pairs which would enable robu
 
 [Discussions are already budding on the forums](https://www.ergoforum.org/t/sigmausd-dao-bank-is-a-complex-beast/767/14) of how we can improve these contracts so that we can ensure the robustness and resilience of the protocol going forward. 
 
-If you've made it this far, check out [The Ergo Manifesto](https://ergoplatform.org/en/blog/2021-04-26-the-ergo-manifesto/) to see what Ergo is really about. Head over to [ergonaut.space/en/SigmaUSD](https://ergonaut.space/en/SigmaUSD) for more information on the protocol, or [r/ergonauts/faq](https://www.reddit.com/r/ergonauts/search?q=bearwhale&restrict_sr=on&sort=relevance&t=all) for a comprehensive overview of all the components that make up Erg. 
+If you've made it this far, check out [The Ergo Manifesto](https://ergoplatform.org/blog/2021-04-26-the-ergo-manifesto/) to see what Ergo is really about. Head over to [ergonaut.space/en/SigmaUSD](https://ergonaut.space/en/SigmaUSD) for more information on the protocol, or [r/ergonauts/faq](https://www.reddit.com/r/ergonauts/search?q=bearwhale&restrict_sr=on&sort=relevance&t=all) for a comprehensive overview of all the components that make up Erg. 
 
 We're not sure who minted the graphic above (a developer working on an NFT gallery stumbled on it). But it's [up for sale](https://ergoauctions.org/#/auction/specific/83643ed47afb08fab54a89b26f0077ddde3a02c01ee15aa52f5980231cf13e8e) on the auction house.
 

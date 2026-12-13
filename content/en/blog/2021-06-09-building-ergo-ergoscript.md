@@ -1,11 +1,11 @@
 ---
-title: "Building Ergo: ErgoScript"
+title: 'Building Ergo: ErgoScript'
 date: 2021-06-09T15:23:35.828Z
 author: root7Z
 authorPhoto: /img/uploads/rootz-the-storyteller-4root7z.png
 blogPhoto: /img/uploads/ergcode.png
 tags:
-  - Building Ergo
+  - Tooling
 ---
 <!--StartFragment-->
 
@@ -35,7 +35,7 @@ To put it simply, NiPoPoWs act as sidechains. Two or more separate chains can in
 
 NIPoPoW is a strong tool in creating blockchain networks and provides easier access to clients. They’re also useful for enhancing scalability by creating Layer 2 organizations. 
 
-We are getting close to ErgoHack and there is still so much to explore about use cases in ErgoScript. So if you’re looking for ways to contribute to the Ergo Ecosystem, [check here](https://ergoplatform.org/en/blog/2021-06-04-ergo-community-launches-its-first-hackathon-ergohack/) and get in touch on Telegram or Discord!
+We are getting close to ErgoHack and there is still so much to explore about use cases in ErgoScript. So if you’re looking for ways to contribute to the Ergo Ecosystem, [check here](https://ergoplatform.org/blog/2021-06-04-ergo-community-launches-its-first-hackathon-ergohack/) and get in touch on Telegram or Discord!
 
 **Sources:**
 

@@ -1,11 +1,11 @@
 ---
-title: "Building Ergo: Developer Tools"
+title: 'Building Ergo: Developer Tools'
 date: 2021-06-10T12:10:59.669Z
 author: Curia Regis Crypto
 authorPhoto: /img/uploads/1_70ukrjwixwgrxoxbgdl3fq.jpeg
 blogPhoto: /img/uploads/2021-06-04-17.01.28.jpg
 tags:
-  - Building Ergo
+  - Tooling
 ---
 With Ergo’s recent developments like oracle pools, the AgeUSD protocol, NFTAuctionhouse and ErgoDEX, we would like to share what tools you can use as a developer to start building Ergo. If you’re a front-end or back-end developer and looking for ways to start coding then this article is for you.
 

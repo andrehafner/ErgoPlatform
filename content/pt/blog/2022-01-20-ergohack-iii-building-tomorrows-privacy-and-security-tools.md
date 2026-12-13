@@ -1,12 +1,9 @@
 ---
-title: "ErgoHack III: Construindo as ferramentas de Privacidade e Segurança do Futuro"
+title: 'ErgoHack III: Construindo as ferramentas de Privacidade e Segurança do Futuro'
 date: 2022-01-20T20:18:19.351Z
 author: Fundação Ergo
 authorPhoto: /img/uploads/logo.png
 blogPhoto: /img/uploads/07_ergoblog_cover_01202022-1-.png
-tags:
-  - Construindo Ergo
-  - Equipe Ergo
 ---
 <!--StartFragment-->
 

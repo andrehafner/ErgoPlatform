@@ -5,7 +5,7 @@ author: Ergo Platform
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/ama_wrapup.png
 tags:
-  - Building Ergo
+  - Events
 ---
 <!--StartFragment-->
 

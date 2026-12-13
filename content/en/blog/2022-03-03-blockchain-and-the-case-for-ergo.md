@@ -1,11 +1,12 @@
 ---
 title: Blockchain and the Case for Ergo
 date: 2022-03-03T15:58:30.807Z
-author: "Ergo Platform "
+author: Ergo Platform
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/news-blog-41.png
 tags:
-  - Building Ergo
+  - Basics
+  - Explaining Ergo
 ---
 From the inception of Bitcoin, blockchain technology has undergone enormous advancements over the twenty-first century. Enhancements to security, access and various protocols have allowed blockchains to evolve to compete with their ever-growing demand. Popular cryptocurrencies that have been developed on blockchain technologies include: Bitcoin (BTC), Ethereum (ETH), Cardano (ADA), Polkadot (DOT) and Ripple (XRP), to name a few. The purpose of this article is to help shed some light on how ERG (Ergo) is a viable competitor to current popular blockchains and future ones. 
 
@@ -17,7 +18,7 @@ From the inception of Bitcoin, blockchain technology has undergone enormous adva
 
 Currently, there are three generations of blockchain, each capable of more complex behaviors than the last. First generation refers to the original use BTC was intended for, that is to provide a reliable and accurate method of maintaining a public transaction ledger. Second generation blockchains were created with implementation of smart contracts as priority, with the most popular one being ETH (Ethereum). One of the big differences in ETH is the language used to code smart-contracts. ETH utilizes a [turing complete](https://www.cs.odu.edu/~zeil/cs390/latest/Public/turing-complete/index.html) language (known as Solidity), meaning it is computationally universal. 
 
-The third generation of blockchain technology now focuses on solving issues with congestion and scalability. As this technology becomes more decentralized, there will inevitably be an exponential increase in the number of users interacting with the blockchain. DOT, ADA and ERG are third generation blockchains, meaning they have smart-contract capabilities while proposing solutions to scalability for a global audience. Third generation blockchains generally have the ability to process off-chain transactions, helping speed up transactions significantly. Ergo also has various innovations to address scalability. NIPoPows on Ergo allow for connection to side chains and light chains, opening up a whole world of possibilities. Readers can learn more about NIPoPoWs here: [NIPoPoW Applications: Light Clients and Side Chains | Ergo (ergoplatform.org](https://ergoplatform.org/en/blog/2021-08-26-nipopow-applications-light-clients-and-side-chains/)). 
+The third generation of blockchain technology now focuses on solving issues with congestion and scalability. As this technology becomes more decentralized, there will inevitably be an exponential increase in the number of users interacting with the blockchain. DOT, ADA and ERG are third generation blockchains, meaning they have smart-contract capabilities while proposing solutions to scalability for a global audience. Third generation blockchains generally have the ability to process off-chain transactions, helping speed up transactions significantly. Ergo also has various innovations to address scalability. NIPoPows on Ergo allow for connection to side chains and light chains, opening up a whole world of possibilities. Readers can learn more about NIPoPoWs here: [NIPoPoW Applications: Light Clients and Side Chains | Ergo (ergoplatform.org](https://ergoplatform.org/blog/2021-08-26-nipopow-applications-light-clients-and-side-chains/)). 
 
 Smart contracts on ERG are programmed using ErgoScript, a turing-complete programming language. ErgoScript is specifically designed to be friendly to cryptographic protocols and applications, which allows for the development of all kinds of dApps for countless use cases. Learn more about ErgoScript here: [ErgoScript.pdf](https://ergoplatform.org/docs/ErgoScript.pdf).
 
@@ -41,8 +42,8 @@ In conclusion, Ergo is a powerful blockchain capable of dethroning current and f
 
 For those who are interested in additional reading, please see the following articles:
 
-*[Building Ergo: UTXO vs Account | Ergo (ergoplatform.org)](https://ergoplatform.org/en/blog/2020_03_03_building_utxo/)*
+*[Building Ergo: UTXO vs Account | Ergo (ergoplatform.org)](https://ergoplatform.org/blog/2020_03_03_building_utxo/)*
 
-*[UTXO Model Transaction | Ergo (ergoplatform.org)](https://ergoplatform.org/en/blog/2021-10-07-utxo-model-transaction/)*
+*[UTXO Model Transaction | Ergo (ergoplatform.org)](https://ergoplatform.org/blog/2021-10-07-utxo-model-transaction/)*
 
-*[Off-chain Logic and eUTXO | Ergo (ergoplatform.org)](https://ergoplatform.org/en/blog/2021-10-04-off-chain-logic-and-eutxo/)*
+*[Off-chain Logic and eUTXO | Ergo (ergoplatform.org)](https://ergoplatform.org/blog/2021-10-04-off-chain-logic-and-eutxo/)*

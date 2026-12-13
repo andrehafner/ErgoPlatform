@@ -4,9 +4,6 @@ date: 2022-01-06T15:36:16.948Z
 author: Ergo Foundation (translated by Daniu, original version will always prevail)
 authorPhoto: /img/uploads/logo.png
 blogPhoto: /img/uploads/02_ergoblog_cover_01052021.png
-tags:
-  - Building Ergo
-  - Ergo Team
 ---
 <!--StartFragment-->
 

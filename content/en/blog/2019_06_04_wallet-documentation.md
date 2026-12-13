@@ -1,10 +1,11 @@
 ---
-title: "Wallet documentation"
-date: 2019-06-04
-draft: false
-author: "Ilya Oskin"
-authorPhoto: "/img/authors/ilya_oskin.jpg"
-blogPhoto: "/img/blog/wallet-documentation.jpg"
+title: Wallet documentation
+date: 2019-06-04T00:00:00.000Z
+author: Ilya Oskin
+authorPhoto: /img/authors/ilya_oskin.jpg
+blogPhoto: /img/blog/wallet-documentation.jpg
+tags:
+  - Tooling
 ---
 An Ergo node provides a built-in wallet for storing private keys and signing transactions. The following describes how to set up and protect your Ergo wallet. 
 

@@ -5,7 +5,7 @@ author: root7Z
 authorPhoto: /img/uploads/rootz-the-storyteller-4root7z.png
 blogPhoto: /img/uploads/ergodex.png
 tags:
-  - Building Ergo
+  - Ecosystem
 ---
 *Trustless Exchange models vary in their use cases e.g AMMs for low liquidity pairs and Order Books for high liquidity pairs. But you don’t have to choose anymore because ErgoDEX can bring both - and with partial filling support!*
 
@@ -43,6 +43,6 @@ Now, after years of building, we are reaching maturity.  With the core design c
 \
 <https://github.com/ergoplatform/eips/blob/eip14/eip-0014.md>
 
-<https://ergoplatform.org/en/blog/2020-12-02-new-ergo-smart-dex-orders-with-buyback-guarantees/>
+<https://ergoplatform.org/blog/2020-12-02-new-ergo-smart-dex-orders-with-buyback-guarantees/>
 
 <https://github.com/ergoplatform/ergo/wiki/An-ICO-Example-On-Top-Of-Ergo>

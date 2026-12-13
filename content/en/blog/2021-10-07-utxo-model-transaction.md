@@ -5,7 +5,8 @@ author: Ergo Platform
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/photo_2021-10-07_16-52-48.jpg
 tags:
-  - Building Ergo
+  - Basics
+  - Tooling
 ---
 <!--StartFragment-->
 
@@ -13,7 +14,7 @@ As the Ergo ecosystem grows, our community can now enjoy the functions for sever
 
 
 
-*For an in-depth comparison about UTXO and Accounts models, please read our previous blog post:* [Ergo: Advancing on Bitcoin](https://ergoplatform.org/en/blog/2021-08-17-ergo-advancing-on-bitcoin/)
+*For an in-depth comparison about UTXO and Accounts models, please read our previous blog post:* [Ergo: Advancing on Bitcoin](https://ergoplatform.org/blog/2021-08-17-ergo-advancing-on-bitcoin/)
 
 
 

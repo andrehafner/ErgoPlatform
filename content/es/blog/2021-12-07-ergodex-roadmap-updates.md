@@ -4,9 +4,6 @@ date: 2021-12-07T19:01:11.608Z
 author: Ergo Foundation (translated by Daniu, original version will always prevail)
 authorPhoto: /img/uploads/logo.png
 blogPhoto: /img/uploads/ergodexroadmap.jpg
-tags:
-  - Building Ergo
-  - Roadmap
 ---
 <!--StartFragment-->
 Yasha e Ilya del equipo ErgoDEX hicieron recientemente una entrevista en el canal de Youtube de [Adaverse](https://www.youtube.com/watch?v=sl-GSgyXDqU). El equipo habló sobre el roadmap de desarrollo de ErgoDEX, la interoperabilidad con Cardano y el muy esperado token ErgoDEX.

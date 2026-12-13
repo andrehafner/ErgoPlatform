@@ -1,11 +1,9 @@
 ---
-title: "Construindo Ergo: Nossa Visão sobre DeFi"
+title: 'Construindo Ergo: Nossa Visão sobre DeFi'
 date: 2020-08-13T19:27:46.799Z
 author: Guy Brandon
 authorPhoto: /img/uploads/guy_brandon.jpg
 blogPhoto: /img/uploads/joshua-earle-dwheufds6kq-unsplash.jpg
-tags:
-  - Construindo Ergo
 ---
 <!--StartFragment-->
 

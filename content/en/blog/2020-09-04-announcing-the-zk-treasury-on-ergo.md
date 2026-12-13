@@ -5,7 +5,8 @@ author: Guy Brandon
 authorPhoto: /img/uploads/guy_brandon.jpg
 blogPhoto: /img/uploads/aziz-acharki-puvpzckrnog-unsplash.jpg
 tags:
-  - Building Ergo
+  - Announcements
+  - Privacy
 ---
 <!--StartFragment-->
 

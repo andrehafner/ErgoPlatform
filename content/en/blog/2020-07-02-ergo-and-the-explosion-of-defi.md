@@ -4,6 +4,8 @@ date: 2020-07-02T21:04:13.218Z
 author: Guy Brandon
 authorPhoto: /img/uploads/guy_brandon.jpg
 blogPhoto: /img/uploads/ergo_of_defi.png
+tags:
+  - Explaining Ergo
 ---
 *DeFi is the next major frontier for blockchain technology – but what does the current surge of interest mean for Ergo?*
 
@@ -29,7 +31,7 @@ Compound’s rise goes hand-in-hand with the rise of other DeFi initiatives beca
 
 DeFi demands some unconventional thinking. Instead of viewing the sector in the fairly natural human terms of competition, who is #1 and what their lead is over #2, it requires a paradigm shift and a recognition that composability means collaboration by default. It’s not only desirable, but unstoppable – inseparable from what DeFi is, at its core. Open, collaborative financial services.
 
-For Ergo, the surge of interest in the sector is an exciting development and confirms the decision to prioritise [diverse smart contract and DeFi functionality](https://ergoplatform.org/en/blog/2020_03_16_ergo_sigma/). It also points to the need for interoperability between blockchains, enabling any smart contract protocol to interact with any other.
+For Ergo, the surge of interest in the sector is an exciting development and confirms the decision to prioritise [diverse smart contract and DeFi functionality](https://ergoplatform.org/blog/2020_03_16_ergo_sigma/). It also points to the need for interoperability between blockchains, enabling any smart contract protocol to interact with any other.
 
 Ergo is well on the way to that end with atomic swaps, which will facilitate cross-platform activity – and ultimately, the use of ERG and Ergo assets in Ethereum and other blockchains’ DeFi services, and vice versa.
 

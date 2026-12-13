@@ -5,7 +5,7 @@ author: Guy Brandon
 authorPhoto: /img/uploads/guy_brandon.jpg
 blogPhoto: /img/uploads/joshua-coleman-sl1tleuklsi-unsplashc.jpg
 tags:
-  - Building Ergo
+  - Explaining Ergo
 ---
 <!--StartFragment-->
 
@@ -13,7 +13,7 @@ tags:
 
 Despite the open source nature of the blockchain world, crypto projects have always tended to have an ‘us-and-them’ mentality. The assumption is that for one platform to succeed, it must be at the expense of all the others. Hence marketing strategies that position one or other platform as the ‘Ethereum killer’, and other such claims.
 
-The reality is quite different, as 2020 should have proven beyond doubt. New DeFi projects bring users and volume to each other; [composability is important](https://ergoplatform.org/en/blog/2020-12-18-2021-the-next-battlegrounds-for-defi/) because it allows dApps to provide reciprocal benefits and build mutual network effect. So why should the blockchain platforms themselves be any different?
+The reality is quite different, as 2020 should have proven beyond doubt. New DeFi projects bring users and volume to each other; [composability is important](https://ergoplatform.org/blog/2020-12-18-2021-the-next-battlegrounds-for-defi/) because it allows dApps to provide reciprocal benefits and build mutual network effect. So why should the blockchain platforms themselves be any different?
 
 **Seamless interoperability**
 
@@ -37,7 +37,7 @@ How might this look in practice? Here’s just one potential use case.
 
 Imagine a project raises funds via a crowdsale. It makes sense that cash should be raised in BTC, among other currencies, since this is the largest community and pool of funds. But Bitcoin does not offer the optimal way to administrate and disburse the money.
 
-Using [Ergo’s ZK Treasury](https://ergoplatform.org/en/blog/2020-09-04-announcing-the-zk-treasury-on-ergo/), an address is created with bespoke conditions. A team of seven people needs to create a digital signature to access the funds. Five of seven accounts need to sign a transaction, or else the CEO, CTO and CFO together.
+Using [Ergo’s ZK Treasury](https://ergoplatform.org/blog/2020-09-04-announcing-the-zk-treasury-on-ergo/), an address is created with bespoke conditions. A team of seven people needs to create a digital signature to access the funds. Five of seven accounts need to sign a transaction, or else the CEO, CTO and CFO together.
 
 BTC is then locked in a bridge to the Ergo blockchain, so that an equal amount of BTC proxy tokens on Ergo (much like RenBTC on Ethereum) are deposited to the treasury account. The team can disburse funds from this account, and either use ErgBTC on the Ergo chain, or unlock them on Bitcoin to pay for development and marketing.
 

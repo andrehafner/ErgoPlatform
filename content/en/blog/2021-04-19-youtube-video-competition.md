@@ -5,7 +5,7 @@ author: root7Z
 authorPhoto: /img/uploads/rootz-the-storyteller-4root7z.png
 blogPhoto: /img/uploads/welcometo.jpg
 tags:
-  - Ergo Team
+  - Events
 ---
 *It's time for sharing what you know about Ergo and win prizes in return! We are conducting a video competition to show what Ergo provides to its users from the users. We are getting closer to Hackathon and we need your help to spread the word about Ergo Blockchain's benefits and properties.* 
 

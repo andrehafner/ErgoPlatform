@@ -1,11 +1,9 @@
 ---
-title: "DeFi: Finanças, mas nem sempre descentralizadas?"
+title: 'DeFi: Finanças, mas nem sempre descentralizadas?'
 date: 2020-09-17T19:04:49.277Z
 author: Guy Brandon
 authorPhoto: /img/uploads/guy_brandon.jpg
 blogPhoto: /img/uploads/patryk-gradys-4ppzkfd6beg-unsplash.jpg
-tags:
-  - Construindo Ergo
 ---
 <!--StartFragment-->
 

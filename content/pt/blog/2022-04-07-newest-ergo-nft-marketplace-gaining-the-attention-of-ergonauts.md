@@ -4,8 +4,6 @@ date: 2022-04-07T15:04:51.735Z
 author: Plataforma Ergo
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/news-blog-52-2-.png
-stags:
-  - Construindo Ergo
 ---
 Em Outubro de 2020, NFTs na blockchain Ergo foram lançados. Olhando para trás, parece incrível como tantas coisas foram alcançadas em somente um ano e meio. Nos primórdios de NFTs em Ergo, foi graças ao trabalho do desenvolvedor conhecido como *anon_real* que artistas podiam facilmente (e de forma barata) cunhar seus trabalhos e leiloá-los ao maior pagador.
 

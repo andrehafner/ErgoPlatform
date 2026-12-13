@@ -1,12 +1,9 @@
 ---
-title: "ErgoHack III Começa Hoje: Programação do Evento & Equipes"
+title: 'ErgoHack III Começa Hoje: Programação do Evento & Equipes'
 date: 2022-02-11T10:44:34.995Z
 author: Fundação Ergo
 authorPhoto: /img/uploads/logo.png
 blogPhoto: /img/uploads/ergo-hack-3-1-1-.png
-tags:
-  - Construindo Ergo
-  - Equipe Ergo
 ---
 <!--StartFragment-->
 

@@ -5,7 +5,7 @@ author: mx
 authorPhoto: /img/uploads/mx.png
 blogPhoto: /img/uploads/mirko-blicke-v_y81v_li4k-unsplash.jpg
 tags:
-  - Building Ergo
+  - Events
 ---
 <!--StartFragment-->
 
@@ -19,6 +19,6 @@ Top article - 1000 ERGs\
 Second place - 700 ERGs\
 Third place - 500 ERGs\
 \
-Ergo Foundation aims to establish partnerships with organizations that will contribute to developing the Ergo ecosystem or that share the values of the Ergo Foundation <https://ergoplatform.org/en/foundation/>.
+Ergo Foundation aims to establish partnerships with organizations that will contribute to developing the Ergo ecosystem or that share the values of the Ergo Foundation <https://ergoplatform.org/community/#Foundation/>.
 
 <!--EndFragment-->

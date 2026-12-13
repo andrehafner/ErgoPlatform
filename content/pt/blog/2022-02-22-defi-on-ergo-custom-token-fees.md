@@ -1,12 +1,9 @@
 ---
-title: "DeFi em Ergo: Taxas usando Tokens Personalizados"
+title: 'DeFi em Ergo: Taxas usando Tokens Personalizados'
 date: 2022-02-22T16:11:26.585Z
 author: Plataforma Ergo
 authorPhoto: /img/uploads/symbol_bold__1080px__black.png
 blogPhoto: /img/uploads/08_ergoblog_cover_22022022b-1-1-.png
-tags:
-  - Construindo Ergo
-  - Roadmap
 ---
 <!--StartFragment-->
 

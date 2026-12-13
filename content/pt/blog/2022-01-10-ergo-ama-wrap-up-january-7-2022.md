@@ -4,8 +4,6 @@ date: 2022-01-10T20:33:03.033Z
 author: Plataforma Ergo
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/ama-2-2-.png
-tags:
-  - Roadmap
 ---
 <!--StartFragment-->
 

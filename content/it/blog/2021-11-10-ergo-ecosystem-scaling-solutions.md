@@ -1,12 +1,9 @@
 ---
-title: "Ergo Ecosystem: Scaling Solutions"
+title: 'Ergo Ecosystem: Scaling Solutions'
 date: 2021-10-29T13:47:53.833Z
 author: Ergo Foundation
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/ergoscale.jpg
-tags:
-  - Building Ergo
-  - Roadmap
 ---
 <!--StartFragment-->
 
@@ -14,7 +11,7 @@ L'aspetto del ridimensionamento nel design di Ergo Platform è stato un'alta pri
 
 
 
-Inizialmente, il livello 0 è il livello di riferimento in cui sono collegati i nodi. Questo è il livello dell'infrastruttura peer-to-peer. Il client Ergo Node è migliorato molto dalla v4.0.8 e ha ancora 20 volte più spazio per lo sviluppo. [Light bootstrapping](https://ergoplatform.org/en/blog/2021-07-19-mining-in-logarithmic-space-nipopow-power-and-ergo/) utilizzando NIPoPoWs è prevista anche l'integrazione tramite un Forchetta morbida in velluto.
+Inizialmente, il livello 0 è il livello di riferimento in cui sono collegati i nodi. Questo è il livello dell'infrastruttura peer-to-peer. Il client Ergo Node è migliorato molto dalla v4.0.8 e ha ancora 20 volte più spazio per lo sviluppo. [Light bootstrapping](https://ergoplatform.org/blog/2021-07-19-mining-in-logarithmic-space-nipopow-power-and-ergo/) utilizzando NIPoPoWs è prevista anche l'integrazione tramite un Forchetta morbida in velluto.
 
 
 
@@ -30,7 +27,7 @@ I client stateless consentono sia ai portafogli leggeri che ai minatori leggeri 
 
 
 
-Ergo utilizza "[Storage Rent Fee](https://ergoplatform.org/en/blog/2021-07-09-cryptocurrency-fees-a-solution-to-unreasonable-state-growth/)" per prevenire lo spam e il ricircolo byte di dati inutilizzati, noti come polvere. Storage Rent Fee aiuta a pulire l'inquinamento della rete e incoraggia gli utenti a essere più attivi.
+Ergo utilizza "[Storage Rent Fee](https://ergoplatform.org/blog/2021-07-09-cryptocurrency-fees-a-solution-to-unreasonable-state-growth/)" per prevenire lo spam e il ricircolo byte di dati inutilizzati, noti come polvere. Storage Rent Fee aiuta a pulire l'inquinamento della rete e incoraggia gli utenti a essere più attivi.
 
 
 

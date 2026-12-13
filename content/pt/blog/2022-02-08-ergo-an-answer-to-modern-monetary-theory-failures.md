@@ -1,12 +1,9 @@
 ---
-title: "Ergo: Uma Resposta para as Falhas da Teoria Monetária Moderna"
+title: 'Ergo: Uma Resposta para as Falhas da Teoria Monetária Moderna'
 date: 2022-02-08T18:06:33.543Z
 author: Plataforma Ergo
 authorPhoto: /img/uploads/symbol_bold__1080px__black.png
 blogPhoto: /img/uploads/news-blog-30-1-.png
-tags:
-  - Construindo Ergo
-  - Roadmap
 ---
 <!--StartFragment-->
 

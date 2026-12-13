@@ -5,8 +5,7 @@ author: Ergo Platform
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/ergodex-ui.png
 tags:
-  - Building Ergo
-  - Roadmap
+  - Ecosystem
 ---
 <!--StartFragment-->
 

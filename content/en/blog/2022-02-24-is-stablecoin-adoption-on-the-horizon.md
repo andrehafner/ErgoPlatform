@@ -5,7 +5,7 @@ author: Ergo Platform
 authorPhoto: /img/uploads/symbol_bold__1080px__black.png
 blogPhoto: /img/uploads/news-blog-21-1-1-.png
 tags:
-  - Building Ergo
+  - Basics
 ---
 <!--StartFragment-->
 
@@ -23,7 +23,7 @@ Researchers are exploring whether dollar-pegged stablecoins can be a safe haven 
 2. What are stablecoin use cases?
 3. How will the traditional credit system integrate?
 
-In this article, we will give an overview of these three questions. If you would like to learn more about stablecoins, please visit [Introduction to Stablecoins](https://ergoplatform.org/en/blog/2020_05_05_stablecoins/).
+In this article, we will give an overview of these three questions. If you would like to learn more about stablecoins, please visit [Introduction to Stablecoins](https://ergoplatform.org/blog/2020_05_05_stablecoins/).
 
 ### **There are two main types of stable coins: cash equivalent asset-backed stablecoins and crypto-backed stablecoins.** 
 

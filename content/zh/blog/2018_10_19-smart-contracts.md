@@ -1,12 +1,10 @@
 ---
-title: "为客户提供智能合约"
-date: 2018-10-19
-draft: false
-author: "Alex Chepurnoy"
-authorPhoto: "/img/authors/alex_chepurnoy.svg"
-blogPhoto: "/img/blog/getting_startet.svg"
+title: 为客户提供智能合约
+date: 2018-10-19T00:00:00.000Z
+author: Alex Chepurnoy
+authorPhoto: /img/authors/alex_chepurnoy.svg
+blogPhoto: /img/blog/getting_startet.svg
 ---
-
 如今，很多与区块链相关的新闻都在告诉我们，银行X或Y公司将使用“区块链”来“降低成本”。基本上，这意味着大银行家认为另一个流行术语只是另一种以更有效的方式从某处提取价值的工具，也可以通过裁员来节省成本。
 
 虽然我不想对“Satoshi的愿景”说什么（他离开后只能去猜测），但我在网络论坛用户早期见证下的广泛观点是加密货币应该提供能使普通人变得富裕的工具，他们的小企业背后提供的不是生活收入，而不是非个人化的大金融资本。从最初广泛的社区愿景看来，加密货币的工具应该允许人们进行经济活动，而不依赖于业务规模，地理位置，大公司设定的利率等等。这些工具应该允许人们签订合同（没有纸质合约，而是数字化，自我执行和合理智能的合约），这取决于司法管辖区，传统，遵循商业惯例等方面的差异。

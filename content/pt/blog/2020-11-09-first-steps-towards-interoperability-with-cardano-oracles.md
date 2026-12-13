@@ -4,8 +4,6 @@ date: 2020-11-09T18:01:39.573Z
 author: Guy Brandon
 authorPhoto: /img/uploads/guy_brandon.jpg
 blogPhoto: /img/uploads/joshua-hoehne-xhnbw5x63mw-unsplash.jpg
-tags:
-  - Construindo Ergo
 ---
 <!--StartFragment-->
 

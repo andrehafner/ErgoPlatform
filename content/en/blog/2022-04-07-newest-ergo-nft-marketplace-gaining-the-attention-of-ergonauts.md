@@ -5,7 +5,8 @@ author: Ergo Platform
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/news-blog-52-2-.png
 tags:
-  - Building Ergo
+  - Ecosystem
+  - NFTs
 ---
 In October 2020, NFTs on the Ergo blockchain were launched. Looking back, it seems incredible how so much has been achieved in barely a year and a half. In the early days of Ergo NFTs, it was thanks to the work of the developer known as anon_real that artists could easily (and cheaply) mint their works and auction them to the highest bidder.
 

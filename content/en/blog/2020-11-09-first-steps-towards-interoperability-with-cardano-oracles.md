@@ -5,13 +5,13 @@ author: Guy Brandon
 authorPhoto: /img/uploads/guy_brandon.jpg
 blogPhoto: /img/uploads/joshua-hoehne-xhnbw5x63mw-unsplash.jpg
 tags:
-  - Building Ergo
+  - Announcements
 ---
 <!--StartFragment-->
 
 *The oracle solution for Cardano will post data from Ergo’s oracle pools, treating the pre-processed data as a trusted source for its own records to the blockchain.*
 
-Back at the end of August, we announced [Oracle Pools](https://ergoplatform.org/en/blog/2020-08-31-ergos-oracle-pools-and-what-they-mean-for-the-ecosystem/): a new approach to oracles, powered by Ergo’s extended-UTXO model. The benefits of these oracles over existing models are considerable, and they allow the creation of new types of dApp.
+Back at the end of August, we announced [Oracle Pools](https://ergoplatform.org/blog/2020-08-31-ergos-oracle-pools-and-what-they-mean-for-the-ecosystem/): a new approach to oracles, powered by Ergo’s extended-UTXO model. The benefits of these oracles over existing models are considerable, and they allow the creation of new types of dApp.
 
 Now, one of Cardano’s oracles is using data provided by Ergo’s oracle pools. Marek, a Cardano Stake Pool operator, has created a simple solution for Cardano. Information from Ergo’s oracle is posted onto the Cardano blockchain via tx metadata.
 

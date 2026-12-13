@@ -1,11 +1,9 @@
 ---
-title: Ergo piscinas inteligentes y minería descentralizada 
+title: Ergo piscinas inteligentes y minería descentralizada
 date: 2021-11-19T17:38:43.147Z
 author: Ergo Platform (translated by Daniu, original version will always prevail)
 authorPhoto: /img/uploads/logo.png
 blogPhoto: /img/uploads/smartpools.png
-tags:
-  - Building Ergo
 ---
 <!--StartFragment-->
 

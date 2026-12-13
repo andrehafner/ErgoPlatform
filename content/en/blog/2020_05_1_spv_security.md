@@ -1,12 +1,13 @@
 ---
-title: "Building Ergo: SPV security"
-date: 2020-05-01
-author: "Guy Brandon"
-authorPhoto: "/img/authors/guy_brandon.jpg"
-blogPhoto: "/img/blog/spv_payment.jpg"
-tags: ['Building Ergo']
+title: 'Building Ergo: SPV security'
+date: 2020-05-01T00:00:00.000Z
+author: Guy Brandon
+authorPhoto: /img/authors/guy_brandon.jpg
+blogPhoto: /img/blog/spv_payment.jpg
+tags:
+  - Explaining Ergo
+  - Tooling
 ---
-
 _There’s often a tension in the crypto world between security and convenience. That trade-off is unacceptable if we want these technologies to be widely used. Here’s how Ergo addresses one common and very important issue._
 
 We all know that the most secure way to use Bitcoin, or any crypto, is to download a copy of the blockchain and run a full node yourself. That way, every time you or anyone else makes a transaction, your client checks the blockchain to ensure it’s valid. You don’t have to trust anyone else.

@@ -4,9 +4,6 @@ date: 2022-01-01T12:02:45.749Z
 author: Daniu
 authorPhoto: /img/uploads/spanish_logo.jpg
 blogPhoto: /img/uploads/how-ergo-changes-crypto.jpg
-tags:
-  - Ergo Team
-  - Building Ergo
 ---
 <!--StartFragment-->
 
@@ -104,7 +101,7 @@ Se habla de ellos al inicio del apartado 2, si no lo has leído, pincha [aquí](
 - [x] ¿Son públicos los fundadores y no personajes sin rostro?
 
 ### Regla nº 2: Hay un whitepaper existente
-Si, Ergo posee un [whitepaper](https://ergoplatform.org/en/documents/), y como Max dice en el vídeo, a pesar de que es algo muy técnico y extenso, si vas a invertir miles de dólares en un proyecto, debería de leerse.
+Si, Ergo posee un [whitepaper](https://ergoplatform.org/discover/#Documents/), y como Max dice en el vídeo, a pesar de que es algo muy técnico y extenso, si vas a invertir miles de dólares en un proyecto, debería de leerse.
 - [x] Whitepaper existente
 
 ### Regla nº 3: ¿Hay justicia en sus tokenomics?
@@ -129,9 +126,9 @@ Pero eso es solo algo del futuro, en cuanto a asociaciones ya realizadas:
 - Cardano, Ergo, IOHK, Komodo, Topl, Nervos, DigiByte, Alephium. Todos estos nombres forman parte de la [UTXO Alliance](https://utxo-alliance.org/)
 - [Waves & Ergo, el futuro de los grupos de oráculos](https://finance.yahoo.com/news/ergo-waves-enterprise-partnership-building-111500365.html?guccounter=1&guce_referrer=aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS8&guce_referrer_sig=AQAAAHTI_BFHU2uIqdLomDGxqkRBE2hKgyaGyA5DeI7SquG6O5CB7o14O-WhdmuWt5FiUWnyxvVHOXak5E3cSFdD6Pn8aX7v-O7rdAZ_Cs9W1a7Gj3aJsM4-GvFSt__ymfQFcSnQyKlTMs5fj0gvdUOBLxhEQGcvTeYi6ESpDr6KIiCQ)
 - [Ergo & Kairon Labs, volumen y liquidez](https://finance.yahoo.com/news/ergo-partners-kairon-labs-093300165.html)
-- [Ergo & BPSAA, seguridad y privacidad](https://ergoplatform.org/en/blog/2021-07-28-ergo-bpsaa-a-shared-vision-of-the-future/)
+- [Ergo & BPSAA, seguridad y privacidad](https://ergoplatform.org/blog/2021-07-28-ergo-bpsaa-a-shared-vision-of-the-future/)
 - [Ergo & CCX, más privacidad](https://ergoplatform.org/es/blog/2021-11-01-ergo-ccx-a-new-partnership/)
-- [Ergo & Graviton, experiencia cross-chain](https://ergoplatform.org/en/blog/2021-08-16-ergo-graviton-partnership/)
+- [Ergo & Graviton, experiencia cross-chain](https://ergoplatform.org/blog/2021-08-16-ergo-graviton-partnership/)
 
 Por lo tanto:
 - [x] Nombres de asociaciones destacables

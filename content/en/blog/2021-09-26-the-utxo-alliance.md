@@ -5,8 +5,7 @@ author: Glasgow
 authorPhoto: /img/uploads/2021-07-01-09.18.09.jpg
 blogPhoto: /img/uploads/title-1-.png
 tags:
-  - Building Ergo
-  - Partnerships
+  - Announcements
 ---
 # The UTXO Alliance
 
@@ -61,7 +60,7 @@ Ergo has previously partnered with Emurgo (a founding partner of Cardano) in its
 
 The design of Ergo’s oracle pools is more efficient and programmable than using multiple single oracle data points, such as in Chainlink’s oracle design. We build hierarchies of confidence using oracle pools and pools of oracle pools in Ergo. It’s faster, cheaper, and more beneficial to the end-user.
 
-* [Chainlink Oracles vs Ergo Oracle Pools](https://ergoplatform.org/en/blog/2021-04-27-chainlink-oracles-vs-ergo-oracle-pools/)
+* [Chainlink Oracles vs Ergo Oracle Pools](https://ergoplatform.org/blog/2021-04-27-chainlink-oracles-vs-ergo-oracle-pools/)
 * [Emurgo Research: Oracle Pools](https://github.com/Emurgo/Emurgo-Research/blob/master/oracles/Oracle-Pools.md)
 * See [this thread on r/cardano](https://www.reddit.com/r/cardano/comments/hgdy1d/emurgo_new_research_released_presenting_a_brand/) for a healthy discussion of the benefits it brings in the comments.
 
@@ -87,4 +86,4 @@ To see the current roadmap and check progress, please visit https://ergodex.io/
 
 Alexander Chepurnoy (aka Kushti) is a core developer of Ergo Platform and he has been active in blockchain development and smart contracts since 2011. He was a core developer for NXT (first pure PoS), started smartcontract.com (now Chainlink) in 2014 with Sergey Nazarov, and is an IOHK researcher with over 20 academic papers to his name. When working on NXT, he started an ‘utterly simple blockchain framework,’ ScoreX. This project was used to build real-work blockchains like Waves and garnered the attention of Charles Hoskinson, Cardano and Ethereum co-founder.
 
-Using the knowledge he amassed across these projects, Alex shifted his focus from IOHK and Cardano to designing a truly fair PoW that would be uniquely useful as contractual money. Read [The Ergo Manifesto](https://ergoplatform.org/en/blog/2021-04-26-the-ergo-manifesto/) for more information.
+Using the knowledge he amassed across these projects, Alex shifted his focus from IOHK and Cardano to designing a truly fair PoW that would be uniquely useful as contractual money. Read [The Ergo Manifesto](https://ergoplatform.org/blog/2021-04-26-the-ergo-manifesto/) for more information.

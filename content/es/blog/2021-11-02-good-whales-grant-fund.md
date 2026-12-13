@@ -4,9 +4,6 @@ date: 2021-11-02T12:02:45.749Z
 author: Ergo Foundation (translated by Daniu, original version will always prevail)
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/good-whale-cover-1-.png
-tags:
-  - Ergo Team
-  - Building Ergo
 ---
 <!--StartFragment-->
 
@@ -18,7 +15,7 @@ La ballena buena está interesado principalmente en los siguientes temas:
 
 * Desarrollar un estándar para certificados basados en Nipopow para NFTS
 * Desarrollo de contratos y UI para el Ergo Name System (alternativa para Namecoin, HandShake, Ethereum Name Service)
-* Desarrollar aplicaciones en la parte superior de Ergodex, como DEXYUSD [DEXY USD - STABLECOIN DE DISEÑO SIMPLE] (https://www.ergoforum.org/t/dexy-usd-simplest-stablecoin-design/1430), Ventas de tokens con garantías de recompra [Smart Dex, Pedidos con garantías de recompra | Ergo](https://ergoplatform.org/en/blog/2020-12-02-new-ergo-smart-dex-orders-with-buyback-guarantees/), etc.
+* Desarrollar aplicaciones en la parte superior de Ergodex, como DEXYUSD [DEXY USD - STABLECOIN DE DISEÑO SIMPLE] (https://www.ergoforum.org/t/dexy-usd-simplest-stablecoin-design/1430), Ventas de tokens con garantías de recompra [Smart Dex, Pedidos con garantías de recompra | Ergo](https://ergoplatform.org/blog/2020-12-02-new-ergo-smart-dex-orders-with-buyback-guarantees/), etc.
 * Desarrollo de Standard Defi Stack: Aplicaciones de préstamos, instrumentos financieros (futuros, opciones), etc.
 * [MIXICLES](https://research.chain.link/mixicles.pdf) y otras aplicaciones de defi privadas
 * Sistemas de crédito mutuos, microcréditos dirigidos, cooperativas de ahorro y otros defi de la comunidad.

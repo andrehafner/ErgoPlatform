@@ -5,7 +5,7 @@ author: Ergo Platform
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/news-blog-47.png
 tags:
-  - Building Ergo
+  - Mining
 ---
 Mining Ergo as part of a mining pool is easy, particularly on Windows. It is possible to start mining Ergo on a computer with a GPU video card in less than 5 minutes.
 
@@ -18,8 +18,8 @@ Mining is the engine that drives the Ergo blockchain. Ergo uses the [Autolykos](
 You will need the following to mine Ergo:
 
 * a GPU video card with a minimum of **4GB of RAM** (ideally more if within your budget)
-* [mining software](https://ergoplatform.org/en/mining/) compatible with your card, such as [T-Rex](https://trex-miner.com/) (Nvidia) or [RedTeamMiner](https://www.teamredminer.com/) (AMD)
-* [an Ergo wallet](https://ergoplatform.org/en/wallets/) (such as [Nautilus](https://ergoplatform.org/en/blog/2022-03-10-storing-crypto-on-ergo-nautilus-wallet/))
+* [mining software](https://ergoplatform.org/get-erg/#Mining/) compatible with your card, such as [T-Rex](https://trex-miner.com/) (Nvidia) or [RedTeamMiner](https://www.teamredminer.com/) (AMD)
+* [an Ergo wallet](https://ergoplatform.org/get-erg/#Wallets/) (such as [Nautilus](https://ergoplatform.org/blog/2022-03-10-storing-crypto-on-ergo-nautilus-wallet/))
 
 ## Costs of Mining
 
@@ -31,7 +31,7 @@ Both mining software and mining pools charge a fee for using mining software (ty
 
 Suppose you want to mine on a computer with a GPU card appropriate for Ergo, running Microsoft Windows and wish to join the [GetBlok.io](https://ergo.getblok.io/) mining pool.  
 
-Download [mining software](https://ergoplatform.org/en/mining/) compatible with your card, such as [T-Rex](https://trex-miner.com/) (Nvidia) or [RedTeamMiner](https://www.teamredminer.com/) (AMD). Extract the mining software file in your Download directory. Open a text editor, and type in (or copy & paste) the following:
+Download [mining software](https://ergoplatform.org/get-erg/#Mining/) compatible with your card, such as [T-Rex](https://trex-miner.com/) (Nvidia) or [RedTeamMiner](https://www.teamredminer.com/) (AMD). Extract the mining software file in your Download directory. Open a text editor, and type in (or copy & paste) the following:
 
 `setx GPU_FORCE_64BIT_PTR 0`
 

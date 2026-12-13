@@ -1,12 +1,11 @@
 ---
-title: "Ergo & Blockchain: Privacy and Security"
+title: 'Ergo & Blockchain: Privacy and Security'
 date: 2021-12-02T16:51:17.118Z
 author: Ergo Platform
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/securityprivacy.jpg
 tags:
-  - Building Ergo
-  - Roadmap
+  - Privacy
 ---
 <!--StartFragment-->
 
@@ -14,15 +13,15 @@ For this third article in the Ergo & Blockchain series, we will explore the vari
 
 ## Decentralization
 
-Cryptocurrency and DeFi ecosystems are growing at a fast pace and there are differing views on the benefits of blockchain. It should be noted that a self-proclaimed decentralized cryptocurrency, where ten or twenty validators control [50% of the network](https://ergoplatform.org/en/blog/2021-11-05-ergo-blockchain-tokenomics-and-finance/), is not necessarily decentralized or immutable. [The search for efficiency](https://forkast.news/headlines/solana-transaction-less-energy-two-google/), at the expense of decentralization, has sometimes been a higher priority among blockchain projects. Facing the risk of becoming centralized databases, it seems that cryptocurrencies are under the threat of surveillance and censorship.   
+Cryptocurrency and DeFi ecosystems are growing at a fast pace and there are differing views on the benefits of blockchain. It should be noted that a self-proclaimed decentralized cryptocurrency, where ten or twenty validators control [50% of the network](https://ergoplatform.org/blog/2021-11-05-ergo-blockchain-tokenomics-and-finance/), is not necessarily decentralized or immutable. [The search for efficiency](https://forkast.news/headlines/solana-transaction-less-energy-two-google/), at the expense of decentralization, has sometimes been a higher priority among blockchain projects. Facing the risk of becoming centralized databases, it seems that cryptocurrencies are under the threat of surveillance and censorship.   
 
-History has shown that centralization will not create an alternative way of finance. As we have learned with the advent of smart contracts, cryptocurrencies are more than just mere tools for faster finance. For a deeper understanding of how Ergo views the spirit and application of cryptocurrencies, please see the [Ergo Manifesto](https://ergoplatform.org/en/blog/2021-04-26-the-ergo-manifesto/).
+History has shown that centralization will not create an alternative way of finance. As we have learned with the advent of smart contracts, cryptocurrencies are more than just mere tools for faster finance. For a deeper understanding of how Ergo views the spirit and application of cryptocurrencies, please see the [Ergo Manifesto](https://ergoplatform.org/blog/2021-04-26-the-ergo-manifesto/).
 
 Bitcoin was created as an alternative to fiat currencies and centralized structures by offering a decentralized way of data storage and authentication. Cryptocurrencies have erased the need for an intermediary party and changed how we perceive finance, ownership and transparency. However, this is not necessarily the case when one analyzes the tokenomics of certain cryptocurrencies. 
 
-Some smart contract mining models, like [SmartPools](https://ergoplatform.org/en/blog/2021-11-19-ergo-smartpools-and-decentralized-mining/) or [Logarithmic Space Mining](https://ergoplatform.org/en/blog/2021-07-19-mining-in-logarithmic-space-nipopow-power-and-ergo/), can increase the decentralization of mining power. These types of models help to prevent [51% attacks](https://www.investopedia.com/terms/1/51-attack.asp) and increase security. The number of mining pools that support Ergo has increased by over twenty with two of those operating as community launched pools.
+Some smart contract mining models, like [SmartPools](https://ergoplatform.org/blog/2021-11-19-ergo-smartpools-and-decentralized-mining/) or [Logarithmic Space Mining](https://ergoplatform.org/blog/2021-07-19-mining-in-logarithmic-space-nipopow-power-and-ergo/), can increase the decentralization of mining power. These types of models help to prevent [51% attacks](https://www.investopedia.com/terms/1/51-attack.asp) and increase security. The number of mining pools that support Ergo has increased by over twenty with two of those operating as community launched pools.
 
-In the case of centralized exchanges, the saying goes: not your keys, not your coins. Every person needs to own a [non-custodial wallet](https://ergoplatform.org/en/wallets/) for the safety of their funds. Your seed phrase is unique to you and your funds are under your control and immune to exchange hacks. Additionally, non-custodial wallets allow users access to dApps so that they can benefit from secure interactions.
+In the case of centralized exchanges, the saying goes: not your keys, not your coins. Every person needs to own a [non-custodial wallet](https://ergoplatform.org/get-erg/#Wallets/) for the safety of their funds. Your seed phrase is unique to you and your funds are under your control and immune to exchange hacks. Additionally, non-custodial wallets allow users access to dApps so that they can benefit from secure interactions.
 
 ## Accessibility of Information
 
@@ -40,7 +39,7 @@ Now that we see that cryptocurrencies are (supposed to) offer opportunities for 
 
 This was a huge leap for privacy but still an early version of digital anonymity.
 
-Later, Bitcoin users could obfuscate their transactions through the use of centralized mixers. A non-interactive mixer was hard to implement on Bitcoin, although the [Taproot Upgrade](https://www.research.arcane.no/blog/what-is-taproot-the-next-bitcoin-upgrade) opens the possibility for newer privacy models. There are also privacy-oriented cryptocurrencies, such as Monero, that obfuscate all transactions. Ergo has the flexibility to implement privacy in various use cases. Although it is not a privacy-oriented blockchain, Sigma Protocols allow privacy-oriented dApps like [ErgoMixer](https://ergoplatform.org/en/blog/2021-05-12-ergomixer/), or private side-chains, to obfuscate specific transactions.
+Later, Bitcoin users could obfuscate their transactions through the use of centralized mixers. A non-interactive mixer was hard to implement on Bitcoin, although the [Taproot Upgrade](https://www.research.arcane.no/blog/what-is-taproot-the-next-bitcoin-upgrade) opens the possibility for newer privacy models. There are also privacy-oriented cryptocurrencies, such as Monero, that obfuscate all transactions. Ergo has the flexibility to implement privacy in various use cases. Although it is not a privacy-oriented blockchain, Sigma Protocols allow privacy-oriented dApps like [ErgoMixer](https://ergoplatform.org/blog/2021-05-12-ergomixer/), or private side-chains, to obfuscate specific transactions.
 
 With blockchain, hierarchical layers of privacy can be created to select which data can be shared with whom. In this sense, blockchains are perfectly suited for the security needs of businesses and other institutions. Inevitably, this will lead to some resistance from centralized institutions because gatekeepers will likely not want to lose their powers to peer-to-peer networks. 
 
@@ -50,8 +49,8 @@ Therefore, it is important to understand and analyse one’s own actions. If cry
 
 For the next article in this series, we will dive into blockchain technology and innovation. If you are curious about the previous articles in the Ergo & Blockchain series, please see the following: 
 
-[Ergo & Blockchain: Cryptocurrency Sphere](https://ergoplatform.org/en/blog/2021-10-26-ergo-blockchain-cryptocurrency-sphere/) 
+[Ergo & Blockchain: Cryptocurrency Sphere](https://ergoplatform.org/blog/2021-10-26-ergo-blockchain-cryptocurrency-sphere/) 
 
-[Ergo & Blockchain: Tokenomics & Finance](https://ergoplatform.org/en/blog/2021-11-05-ergo-blockchain-tokenomics-and-finance/)
+[Ergo & Blockchain: Tokenomics & Finance](https://ergoplatform.org/blog/2021-11-05-ergo-blockchain-tokenomics-and-finance/)
 
 <!--EndFragment-->

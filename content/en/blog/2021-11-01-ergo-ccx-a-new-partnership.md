@@ -1,11 +1,11 @@
 ---
-title: "Ergo & CCX: A New Partnership"
+title: 'Ergo & CCX: A New Partnership'
 date: 2021-11-01T13:38:15.422Z
 author: Ergo Foundation
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/ccx.png
 tags:
-  - Partnerships
+  - Announcements
 ---
 <!--StartFragment-->
 

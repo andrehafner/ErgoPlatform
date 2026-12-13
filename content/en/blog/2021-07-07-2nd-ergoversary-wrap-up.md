@@ -5,8 +5,7 @@ author: Ergo Platform
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/2nd-ergoversary.jpg
 tags:
-  - Building Ergo
-  - Roadmap
+  - Events
 ---
 <!--StartFragment-->
 
@@ -18,7 +17,7 @@ Last week we celebrated the 2nd year of Ergo’s mainnet launch and it has been 
 
 
 
-Ergo's core developer team is hard at work and continues to grow with six new developer teams competing in our first ever ErgoHack event (please [read here](https://ergoplatform.org/en/blog/2021-06-19-ergohack/) for more details). This summer promises to be very exciting as we see the release of the [ErgoDex](https://ergodex.io/) and the [Yoroi dApp connector](https://www.emurgo.io/blog/emurgo-launches-beta-version-of-yoroi-wallet-dapp-connector).
+Ergo's core developer team is hard at work and continues to grow with six new developer teams competing in our first ever ErgoHack event (please [read here](https://ergoplatform.org/blog/2021-06-19-ergohack/) for more details). This summer promises to be very exciting as we see the release of the [ErgoDex](https://ergodex.io/) and the [Yoroi dApp connector](https://www.emurgo.io/blog/emurgo-launches-beta-version-of-yoroi-wallet-dapp-connector).
 
 
 
@@ -61,8 +60,8 @@ Ergo's Business Development Manager, Armeanio, also issued a [video address](htt
 ### About Ergo Reading
 
 **\
-Help us [Grow Ergo](https://ergoplatform.org/en/blog/2021-07-01-grow-ergo/)!** 
+Help us [Grow Ergo](https://ergoplatform.org/blog/2021-07-01-grow-ergo/)!** 
 
-**Check out [The Manifesto](https://ergoplatform.org/en/blog/2021-04-26-the-ergo-manifesto/) and be informed on [Core Things Early Adopters Should Know](https://ergoplatform.org/en/blog/2021-06-29-2nd-ergoversary-core-things-early-adopter-should-know/)!**
+**Check out [The Manifesto](https://ergoplatform.org/blog/2021-04-26-the-ergo-manifesto/) and be informed on [Core Things Early Adopters Should Know](https://ergoplatform.org/blog/2021-06-29-2nd-ergoversary-core-things-early-adopter-should-know/)!**
 
 <!--EndFragment-->

@@ -1,12 +1,11 @@
 ---
-title: "Why Choose Crypto? Blockchain: A Better Way to Bank"
+title: 'Why Choose Crypto? Blockchain: A Better Way to Bank'
 date: 2021-07-14T12:25:07.040Z
 author: root7Z
 authorPhoto: /img/uploads/rootz-the-storyteller-4root7z.png
 blogPhoto: /img/uploads/whycryp.jpg
 tags:
-  - Building Ergo
-  - Roadmap
+  - Basics
 ---
 <!--StartFragment-->
 
@@ -39,7 +38,7 @@ Banks charge certain fees in order to match depositors and borrowers. The matchi
 This is where smart contracts come into play on a decentralized network. Instead of using your bank, you can use blockchain based immutable smart contracts and verify smart contract pools with on-chain metrics. Through the use of the blockchain, individuals will be able to reclaim their economic freedom by controlling their finances through decentralized autonomous organizations(DAO).
 
 \
-*You can learn what kind of applications are being developed for DeFi Ecosystems [here](https://ergoplatform.org/en/blog/2021-05-10-defi-ecosystem/).*
+*You can learn what kind of applications are being developed for DeFi Ecosystems [here](https://ergoplatform.org/blog/2021-05-10-defi-ecosystem/).*
 
 \
 **It should be noted that blockchains are more than just vehicles for providing cheap and fast transactions. Distributed ledgers can expand to cover every aspect of virtual data processing services, including cloud storage, cloud computing, governance and finance.**

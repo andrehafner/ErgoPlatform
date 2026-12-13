@@ -1,11 +1,9 @@
 ---
-title: "Taxas em criptomoedas: Uma solução para o crescimento exorbitante do estado da rede"
+title: 'Taxas em criptomoedas: Uma solução para o crescimento exorbitante do estado da rede'
 date: 2021-07-09T15:28:18.620Z
 author: root7Z
 authorPhoto: /img/uploads/rootz-the-storyteller-4root7z.png
 blogPhoto: /img/uploads/cryptofees.jpg
-tags:
-  - Construindo Ergo
 ---
 <!--StartFragment-->
 

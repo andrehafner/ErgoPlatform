@@ -4,9 +4,6 @@ date: 2022-04-13T11:12:36.827Z
 author: Plataforma Ergo
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/news-blog-21.png
-tags:
-  - Construindo Ergo
-  - Parcerias
 ---
 > “Quando olhamos para as coisas que Alex tem feito, a equipe tem feito e a comunidade tem feito, eles são logicamente consistentes com o que Bitcoin teria sido se tivesse sido desenvolvida em um período mais recente.”
 

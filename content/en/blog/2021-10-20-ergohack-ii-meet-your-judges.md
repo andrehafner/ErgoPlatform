@@ -1,11 +1,11 @@
 ---
-title: "ErgoHack II: Meet Your Judges"
+title: 'ErgoHack II: Meet Your Judges'
 date: 2021-10-20T14:40:36.068Z
 author: Ergo Foundation
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/judges1.jpg
 tags:
-  - Ergo Team
+  - Events
 ---
 <!--StartFragment-->
 

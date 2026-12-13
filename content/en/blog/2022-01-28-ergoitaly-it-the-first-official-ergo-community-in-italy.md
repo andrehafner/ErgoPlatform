@@ -1,11 +1,9 @@
 ---
-title: "Ergoitaly.it "
+title: Ergoitaly.it was born
 date: 2022-01-28T17:08:19.901Z
 author: ErGonario
-authorPhoto: /img/uploads/io2.png
-blogPhoto: /img/uploads/news-blog-32.png
 tags:
-  - Building Ergo
+  - Community
 ---
 # The first official Ergo community in Italy
 

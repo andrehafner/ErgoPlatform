@@ -1,13 +1,12 @@
 ---
-title: "How to set up and configure a full Ergo node"
-date: 2019-12-02
-draft: false
-author: "Ergo Team"
-authorPhoto: "/img/logotype_black_circle.svg"
-blogPhoto: "/img/blog/how_to_setup.jpg"
-tags: ["Ergo Team"]
+title: How to set up and configure a full Ergo node
+date: 2019-12-02T00:00:00.000Z
+author: Ergo Team
+authorPhoto: /img/logotype_black_circle.svg
+blogPhoto: /img/blog/how_to_setup.jpg
+tags:
+  - Tooling
 ---
-
 This tutorial explains how to install and run a full Ergo node. It does not cover mining.
 
 ## Node security

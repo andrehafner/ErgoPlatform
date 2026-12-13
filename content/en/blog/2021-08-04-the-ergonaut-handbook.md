@@ -5,7 +5,8 @@ author: root7Z
 authorPhoto: /img/uploads/rootz-the-storyteller-4root7z.png
 blogPhoto: /img/uploads/theergonauthandbook.jpg
 tags:
-  - Building Ergo
+  - Community
+  - Announcements
 ---
 <!--StartFragment-->
 
@@ -21,9 +22,9 @@ The lead developer of Ergo, Alex (Kushti) Chepurnoy, has been in the blockchain 
 
 Ergo’s Proof of Work is based on the Autolykos v2 consensus algorithm which is a GPU mineable cryptocurrency. Ergo did not hold any ICO in the launch and the genesis block started fairly without any VC funding. Ergo first went live on Waves and was mineable as the Ergo First Year Token (EFYT).
 
-There were no pre-mined coins reserved for the Ergo Foundation. Ergo’s ecosystem is funded through a distribution model that designates  10% of the mining rewards to the Ergo Treasury until the [end of 2nd year](https://ergoplatform.org/en/blog/2021-07-07-2nd-ergoversary-wrap-up/) (of the mainnet launch). From this point onwards, the Treasury allocation will be halved every month for 6 months, afterwhich the Treasury will cease to receive any further allotment from the protocol. At the end of the distribution schedule, the Treasury funds represent only 4.37% of the total ERG supply. This model helps to build full decentralization.
+There were no pre-mined coins reserved for the Ergo Foundation. Ergo’s ecosystem is funded through a distribution model that designates  10% of the mining rewards to the Ergo Treasury until the [end of 2nd year](https://ergoplatform.org/blog/2021-07-07-2nd-ergoversary-wrap-up/) (of the mainnet launch). From this point onwards, the Treasury allocation will be halved every month for 6 months, afterwhich the Treasury will cease to receive any further allotment from the protocol. At the end of the distribution schedule, the Treasury funds represent only 4.37% of the total ERG supply. This model helps to build full decentralization.
 
-The total coin supply is hard-capped at 97 million ERGs with an emission schedule of 8 years. This timetable, which is contrary to Bitcoin’s never-ending emission schedule, might seem very brief. However, Bitcoin is programmed to distribute 75% of its supply during the first 8 years, so Ergo’s emission design is not too far-off from Bitcoin’s. Rather than develop a protocol that continually mints coins as rewards for building the blockchain, Ergo has adopted a new and novel incentive for miners in the form of [Storage Rent](https://ergoplatform.org/en/blog/2021-07-09-cryptocurrency-fees-a-solution-to-unreasonable-state-growth/).
+The total coin supply is hard-capped at 97 million ERGs with an emission schedule of 8 years. This timetable, which is contrary to Bitcoin’s never-ending emission schedule, might seem very brief. However, Bitcoin is programmed to distribute 75% of its supply during the first 8 years, so Ergo’s emission design is not too far-off from Bitcoin’s. Rather than develop a protocol that continually mints coins as rewards for building the blockchain, Ergo has adopted a new and novel incentive for miners in the form of [Storage Rent](https://ergoplatform.org/blog/2021-07-09-cryptocurrency-fees-a-solution-to-unreasonable-state-growth/).
 
 Token emission graphic can be seen below.
 
@@ -37,7 +38,7 @@ Every type of transaction such as NFT minting, smart contract deployment, and sw
 
 **Sigmaverse:** [sigmaverse.io](http://sigmaverse.io) is the decentralized applications hub of the Ergo Ecosystem.
 
-**Oracle Pools:** Oracles are the messengers of blockchain networks. They connect off-chain and on-chain data and create the backbone of DeFi systems. Ergo has an UTXO based approach to oracles with [oracle pools](https://ergoplatform.org/en/blog/2021-04-27-chainlink-oracles-vs-ergo-oracle-pools/) that will be cheaper and easier to access for decentralized information.
+**Oracle Pools:** Oracles are the messengers of blockchain networks. They connect off-chain and on-chain data and create the backbone of DeFi systems. Ergo has an UTXO based approach to oracles with [oracle pools](https://ergoplatform.org/blog/2021-04-27-chainlink-oracles-vs-ergo-oracle-pools/) that will be cheaper and easier to access for decentralized information.
 
 **SigUSD:** [Ergo’s algorithmic stable coin](https://sigmausd.io/#/) application is based on the AgeUSD protocol. Smart contracts secure SigUSD’s peg to the US dollar by backing it with SigRSV reserve coins.
 
@@ -59,17 +60,17 @@ Every type of transaction such as NFT minting, smart contract deployment, and sw
 
 [Yoroi Web Wallet](https://yoroi-wallet.com/#/)
 
-[Android Wallet](https://ergoplatform.org/en/blog/2021-07-29-ergo-for-android-released/) (a mobile wallet on [Google Play Store](https://play.google.com/store/apps/details?id=org.ergoplatform.android))
+[Android Wallet](https://ergoplatform.org/blog/2021-07-29-ergo-for-android-released/) (a mobile wallet on [Google Play Store](https://play.google.com/store/apps/details?id=org.ergoplatform.android))
 
 ## Roadmap
 
-Alex Chepurnoy’s [latest update](https://ergoplatform.org/en/blog/2021-07-13-updated-2021-roadmap-from-kushti/) offers insights into ongoing developments on the Ergo Platform.
+Alex Chepurnoy’s [latest update](https://ergoplatform.org/blog/2021-07-13-updated-2021-roadmap-from-kushti/) offers insights into ongoing developments on the Ergo Platform.
 
 Readers can also refer to the following infographic about Ergo Platform’s Roadmap.
 
 ![](/img/uploads/screenshot-2021-08-04-at-17.01.57.png)
 
-After the overwhelming success of our very first hackathon, [ErgoHack](https://ergoplatform.org/en/blog/2021-06-19-ergohack/), we are pleased to announce that plans are underway to organize a second one very soon. 
+After the overwhelming success of our very first hackathon, [ErgoHack](https://ergoplatform.org/blog/2021-06-19-ergohack/), we are pleased to announce that plans are underway to organize a second one very soon. 
 
 ## Exchanges
 
@@ -79,7 +80,7 @@ ERG is currently listed on gate.io, coinex, bitcoin.com, waves.exchange, swop.fi
 
 <https://www.ergoforum.org/>
 
-<https://ergoplatform.org/en/documents/>
+<https://ergoplatform.org/discover/#Documents/>
 
 <https://github.com/ergoplatform/ergo/wiki>
 

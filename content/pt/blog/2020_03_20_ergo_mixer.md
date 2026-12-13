@@ -1,12 +1,10 @@
 ---
-title: "Introduzindo Σ3 – ErgoMixer"
-date: 2020-03-16
+title: Introduzindo Σ3 – ErgoMixer
+date: 2020-03-16T00:00:00.000Z
 author: Equipe Ergo
-authorPhoto: "/img/logotype_black_circle.svg"
-blogPhoto: "/img/blog/ergo_mixer.jpg"
-tags: [Equipe Ergo]
+authorPhoto: /img/logotype_black_circle.svg
+blogPhoto: /img/blog/ergo_mixer.jpg
 ---
-
 _O projeto usa os Protocolos Sigma de Ergo para permitir uma eficiente e descrente mistura de fundos, habilitando um alto grau de privacidade e sem comprometer segurança._
 
 _Ferramenta de demonstração do ErgoMixer via linha de comando com descrição dos detalhes técnicos pode ser encontrada em https://github.com/anon92048/ergo-mixer-demo ._

@@ -1,11 +1,11 @@
 ---
-title: "Ergo UTXO Model: The Evolution From Bitcoin To Ergo"
+title: 'Ergo UTXO Model: The Evolution From Bitcoin To Ergo'
 date: 2021-07-23T18:02:37.817Z
 author: root7Z
 authorPhoto: /img/uploads/rootz-the-storyteller-4root7z.png
 blogPhoto: /img/uploads/ergoutxo.png
 tags:
-  - Building Ergo
+  - Explaining Ergo
 ---
 Ergo is built on the UTXO model, a model that Bitcoin first introduced. This is a model where a total of the Unspent Transaction Outputs (immutable and short-lived data bits) are created after each transaction. It is a completely different approach than Ethereum’s long-living mutable Accounts. Ethereum’s Accounts operate on a shared context where every Account needs to be checked - this necessity can cause drawbacks on storage utilization. 
 

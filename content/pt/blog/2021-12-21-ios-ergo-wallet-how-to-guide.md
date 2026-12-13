@@ -1,11 +1,9 @@
 ---
-title: "Carteira Ergo para iOS: Guia de como usar"
+title: 'Carteira Ergo para iOS: Guia de como usar'
 date: 2021-12-21T19:00:15.051Z
 author: Plataforma Ergo
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/ergoios.png
-tags:
-  - Construindo Ergo
 ---
 <!--StartFragment-->
 

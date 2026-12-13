@@ -1,11 +1,12 @@
 ---
-title: "Introduction to stablecoins"
-date: 2020-05-05
-author: "Guy Brandon"
-authorPhoto: "/img/authors/guy_brandon.jpg"
-blogPhoto: "/img/blog/stablecoin.jpg"
+title: Introduction to stablecoins
+date: 2020-05-05T00:00:00.000Z
+author: Guy Brandon
+authorPhoto: /img/authors/guy_brandon.jpg
+blogPhoto: /img/blog/stablecoin.jpg
+tags:
+  - Basics
 ---
-
 *Stablecoins are a major use case for DeFi but come in various different forms. The stablecoin space is still relatively young and underserved – but that’s changing fast.*
 
 Stablecoins are one of the most important and popular DeFi products, enabling users to hedge and store value on the blockchain, without having to use exchanges or other centralised providers.
@@ -36,4 +37,4 @@ Meanwhile Dai, as the foremost algorithmic stablecoin, has historically done wel
 
 And so the existing stablecoins take one or more of several approaches to keeping the token pegged to the dollar. The simplest, but also the most centralised, is to back the token with actual dollars. You can also back it with crypto, so long as you ensure there is enough collateral to cover the tokens issued in the event of market volatility. Algorithmic stablecoins use price feeds and decentralised monetary policy to make it more or less attractive to buy or sell the tokens, helping to ensure the price gravitates towards $1.
 
-Every approach has its strengths and weaknesses. Ergo will be announcing details of its own implementations in the coming weeks, and explaining why its developers are taking the approach they are. 
+Every approach has its strengths and weaknesses. Ergo will be announcing details of its own implementations in the coming weeks, and explaining why its developers are taking the approach they are.

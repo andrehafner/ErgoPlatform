@@ -5,9 +5,10 @@ author: Glasgow
 authorPhoto: /img/uploads/2021-07-01-09.18.09.jpg
 blogPhoto: /img/uploads/ergodex2.png
 tags:
-  - Building Ergo
+  - Announcements
+  - Ecosystem
 ---
- We're pleased to announce that the ErgoDEX team have launched their first beta!
+We're pleased to announce that the ErgoDEX team have launched their first beta!
 
 To access the beta, you’ll need to follow the steps below and install Yoroi Nightly, the dApp connector - and get your hands on some test tokens. 
 

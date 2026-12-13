@@ -1,12 +1,12 @@
 ---
-title: "Ergo: New Standard For NFTs"
+title: 'Ergo: New Standard For NFTs'
 date: 2021-11-01T16:28:02.434Z
 author: Ergo Platform
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/ergonfts.jpg
 tags:
-  - Building Ergo
-  - Ergo Team
+  - Explaining Ergo
+  - NFTs
 ---
 <!--StartFragment-->
 

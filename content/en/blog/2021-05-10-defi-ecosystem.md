@@ -5,7 +5,7 @@ author: root7Z
 authorPhoto: /img/uploads/rootz-the-storyteller-4root7z.png
 blogPhoto: /img/uploads/futureball.jpg
 tags:
-  - Building Ergo
+  - Ecosystem
 ---
 <!--StartFragment-->
 
@@ -21,7 +21,7 @@ Launched in February, Ergo’s native stablecoin SigUSD is based on AgeUSD proto
 
 Oracles are the backbone of a decentralized financial system. It connects off-chain data with the on-chain world. Normally, ETH has no info about the current market price. During a swap order in a decentralized exchange, a swap contract needs to call the data from various data sources to obtain market price. Thus, oracles are the messengers of the crypto ecosystem. Not only in atomic swaps but also in more complex interactions such as lending/borrowing assets or dynamic market-making need the data feeds provided by oracles. DeFi ecosystem suffered from Flash Loan attacks, caused by [misinformation from centralized price oracles](https://insights.glassnode.com/defi-attacks-flash-loans-centralized-price-oracles/).
 
-Ergo developed [Oracle Pools](https://ergoplatform.org/en/blog/2020-08-31-ergos-oracle-pools-and-what-they-mean-for-the-ecosystem/) to maintain a robust DeFi ecosystem. Because of the eUTXO design and its rich programming language ErgoScript, oracle networks can be more decentralized. In the extended UTXO model, we have a lot of flexibility and power available to build new protocols. This can be utilized to construct oracle datapoint hierarchies of confidence. In short, they are an abstraction above oracle pools which allows us to scale the benefits of oracle pools as much as we desire, at the cost of price and speed. [ERG/USD oracle pool](https://explorer.ergoplatform.com/en/oracle-pools-list) is running on Ergo Blockchain.
+Ergo developed [Oracle Pools](https://ergoplatform.org/blog/2020-08-31-ergos-oracle-pools-and-what-they-mean-for-the-ecosystem/) to maintain a robust DeFi ecosystem. Because of the eUTXO design and its rich programming language ErgoScript, oracle networks can be more decentralized. In the extended UTXO model, we have a lot of flexibility and power available to build new protocols. This can be utilized to construct oracle datapoint hierarchies of confidence. In short, they are an abstraction above oracle pools which allows us to scale the benefits of oracle pools as much as we desire, at the cost of price and speed. [ERG/USD oracle pool](https://explorer.ergoplatform.com/en/oracle-pools-list) is running on Ergo Blockchain.
 
 ## NFT
 
@@ -33,11 +33,11 @@ Some examples like [Rarible](https://rarible.com/) or [Opensea](https://opensea.
 
 Until 2020 DeFi Summer, Value Locked in DeFi ([TVL](https://medium.com/coinmonks/google-sheets-analytics-total-value-locked-in-defi-33b926c18a9f)) was too low to use the platforms effectively. After an increasing interest and new token issuance every day, Decentralized Exchanges (DEX) came into the sunlight. Their benefits are for people who don’t want to give up the custody of their funds. DEXes democratized the exchange experience for both blockchain developers and crypto investors. 
 
-[ErgoDEX](https://ergonaut.space/ergodex.pdf) can provide more functions than Ethereum based DEXes. ErgoDEX [has more properties](https://ergoplatform.org/en/blog/2021-04-06-ergodex-model-amm-and-order-book-type-exchange/) such as limit orders, partial filling, and buy-back supports. Ergo’s Multi-Stage Contracts allows for timed release payments, so a code implemented in the contract can help investors to cancel their order with a minimal loss if the developers of the project don’t deliver their promises. With the implementation of NIPoPoWS, DEX will be interoperable in both PoS and PoW blockchains. Users can enjoy the freedom of exchanges with self-custodial wallets.
+[ErgoDEX](https://ergonaut.space/ergodex.pdf) can provide more functions than Ethereum based DEXes. ErgoDEX [has more properties](https://ergoplatform.org/blog/2021-04-06-ergodex-model-amm-and-order-book-type-exchange/) such as limit orders, partial filling, and buy-back supports. Ergo’s Multi-Stage Contracts allows for timed release payments, so a code implemented in the contract can help investors to cancel their order with a minimal loss if the developers of the project don’t deliver their promises. With the implementation of NIPoPoWS, DEX will be interoperable in both PoS and PoW blockchains. Users can enjoy the freedom of exchanges with self-custodial wallets.
 
 ## DAO
 
-DAO stands for [Decentral Autonomous Organizations](https://www.investopedia.com/tech/what-dao/). Cryptocurrencies are decentralized (not all of them!), and so their platforms. The governance of these platforms is run by decentralized entities. Every decision is made by pseudo-anonym individuals of DeFi platforms for prohibiting the centralization of power. Therefore, certain tokens are used for voting or making enhancements to these DeFi platforms. [New coin issuances](https://wbtc.network/), redefinition of purposes etc. are all very vital features and can’t be left to a small group of individuals if the crypto ecosystem is for the masses. [Zero-Knowledge Treasury Vaults](https://ergoplatform.org/en/blog/2020-09-04-announcing-the-zk-treasury-on-ergo/) with multi-key signature are the first example of a DAO in Ergo Blockchain.
+DAO stands for [Decentral Autonomous Organizations](https://www.investopedia.com/tech/what-dao/). Cryptocurrencies are decentralized (not all of them!), and so their platforms. The governance of these platforms is run by decentralized entities. Every decision is made by pseudo-anonym individuals of DeFi platforms for prohibiting the centralization of power. Therefore, certain tokens are used for voting or making enhancements to these DeFi platforms. [New coin issuances](https://wbtc.network/), redefinition of purposes etc. are all very vital features and can’t be left to a small group of individuals if the crypto ecosystem is for the masses. [Zero-Knowledge Treasury Vaults](https://ergoplatform.org/blog/2020-09-04-announcing-the-zk-treasury-on-ergo/) with multi-key signature are the first example of a DAO in Ergo Blockchain.
 
 ## Lending - Borrowing
 

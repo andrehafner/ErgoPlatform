@@ -1,11 +1,9 @@
 ---
-title: "ErgoHack II: Conheça os jurados"
+title: 'ErgoHack II: Conheça os jurados'
 date: 2021-10-20T14:40:36.068Z
 author: Fundação Ergo
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/judges1.jpg
-tags:
-  - Equipe Ergo
 ---
 <!--StartFragment-->
 

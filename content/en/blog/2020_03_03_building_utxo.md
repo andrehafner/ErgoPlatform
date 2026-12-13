@@ -1,12 +1,13 @@
 ---
-title: "Building Ergo: UTXO vs Account"
-date: 2020-03-03
-author: "Ergo Team"
-authorPhoto: "/img/logotype_black_circle.svg"
-blogPhoto: "/img/blog/building_ergo.jpg"
-tags: ['Building Ergo', 'Ergo Team']
+title: 'Building Ergo: UTXO vs Account'
+date: 2020-03-03T00:00:00.000Z
+author: Ergo Team
+authorPhoto: /img/logotype_black_circle.svg
+blogPhoto: /img/blog/building_ergo.jpg
+tags:
+  - Explaining Ergo
+  - Basics
 ---
-
 Ergo takes the most secure and best-established features of Bitcoin and implements advanced new cryptographic features on its rock-solid foundations. This series explores the choices we have made in creating Ergo, with the first article unpacking the advantages of the UTXO model.
 
 When you’re dealing with financial value, you cannot afford to take chances. Every architecture decision in a cryptocurrency platform has implications. While there are different ways to solve the same problem, some solutions are better tested and more reliable than others.

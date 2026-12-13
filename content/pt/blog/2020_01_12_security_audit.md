@@ -1,13 +1,10 @@
 ---
-title: "Auditoria de Segurança (por Jean Philippe Aumasson)"
-date: 2020-01-12
-draft: false
-author: "Equipe Ergo"
-authorPhoto: "/img/logotype_black_circle.svg"
-blogPhoto: "/img/blog/security.jpg"
-tags: ["Equipe Ergo"]
+title: Auditoria de Segurança (por Jean Philippe Aumasson)
+date: 2020-01-12T00:00:00.000Z
+author: Equipe Ergo
+authorPhoto: /img/logotype_black_circle.svg
+blogPhoto: /img/blog/security.jpg
 ---
-
 Gostaríamos de anunciar que Ergo passou com sucesso por uma auditoria de segurança em algumas (das mais críticas) partes do código. Dessa vez, a auditoria foi feita por Jean-Philipee Aumasson (também conhecido como "veorq", [https://aumasson.jp/](https://aumasson.jp/) ).
 
 O relatório detalhado se encontra abaixo. Nada crítico foi encontrado. Comentários sobre problemas encontrados:

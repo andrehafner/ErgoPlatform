@@ -5,9 +5,9 @@ author: Glasgow
 authorPhoto: /img/uploads/2021-07-01-09.18.09.jpg
 blogPhoto: /img/uploads/cover.png
 tags:
-  - Building Ergo
+  - Tooling
+  - Announcements
 ---
-
 We’re pleased to announce the release of Ergo’s first mobile wallet! This app was built on top of [Ergo Appkit](https://github.com/aslesarenko/ergo-appkit) - Ergo’s official SDK - and has been [audited by the Ergo team](https://twitter.com/ergoplatformorg/status/1417039106576633857). If you still hesitate to add your secrets to it: you can also use it without giving your mnemonic. You won't be able to send funds then, but you can track your balance.
 
 Just this past weekend the Ergo Foundation approved a one-time grant to Benjamin Schulte (aka MrStahlfelge - [Github](https://github.com/MrStahlfelge)) as a recognition of his development of Ergo Wallet for Android application.

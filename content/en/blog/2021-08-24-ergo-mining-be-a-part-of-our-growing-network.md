@@ -1,11 +1,11 @@
 ---
-title: "Ergo Mining: Be A Part Of Our Growing Network"
+title: 'Ergo Mining: Be A Part Of Our Growing Network'
 date: 2021-08-24T15:00:05.787Z
 author: Ergo Platform
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/photo_2021-08-24_17-59-25.jpg
 tags:
-  - Building Ergo
+  - Mining
 ---
 <!--StartFragment-->
 
@@ -21,11 +21,11 @@ Mining pools that support Ergo have recently doubled. There are now 12 pools sup
 
 ![](https://lh4.googleusercontent.com/lZM4r7o4KCKSgb9otbMYHeW9k1iw-RuhxDyZNySLw5Oq7y-IpVccmux1PoqNmJHrYep9BaNF6sUkhuQzLDr0OQEJSzpypa7TZ1rYlSKlnyJuxLw7DtSQLTix3RPktytpX2xJi7Qz=s0)
 
-The Ergo Team aims to make mining as efficient as possible with the integration of novel components, such as [logarithmic space mining](https://ergoplatform.org/en/blog/2021-07-19-mining-in-logarithmic-space-nipopow-power-and-ergo/) and storage rent. Logarithmic space mining allows for light miners and efficient storage cost while storage rent eradicates the unused data that is stored in the blockchain.
+The Ergo Team aims to make mining as efficient as possible with the integration of novel components, such as [logarithmic space mining](https://ergoplatform.org/blog/2021-07-19-mining-in-logarithmic-space-nipopow-power-and-ergo/) and storage rent. Logarithmic space mining allows for light miners and efficient storage cost while storage rent eradicates the unused data that is stored in the blockchain.
 
 Miners are the electricity source of blockchains that power DeFi platforms. Therefore, it is important to increase the coin circulation to incentivize miners and leverage electricity consumption by creating a highly scalable blockchain network.
 
-It is easy to start mining Ergo with simple 4GB GPU cards, so interested potential miners should check out this guide on [Ergo Mining](https://ergoplatform.org/en/mining/). This resource allows one to see what their potential daily reward would be with their mining setup. We have a vibrant mining community so if you have any questions about your gear and/or the optimal settings for your equipment, please direct your queries towards the [discord](https://discord.com/channels/668903786361651200/668913770059268125) and/or [telegram](https://t.me/ergo_mining) communities.
+It is easy to start mining Ergo with simple 4GB GPU cards, so interested potential miners should check out this guide on [Ergo Mining](https://ergoplatform.org/get-erg/#Mining/). This resource allows one to see what their potential daily reward would be with their mining setup. We have a vibrant mining community so if you have any questions about your gear and/or the optimal settings for your equipment, please direct your queries towards the [discord](https://discord.com/channels/668903786361651200/668913770059268125) and/or [telegram](https://t.me/ergo_mining) communities.
 
 It is suggested that new miners avoid a dominant pool and pick a low hash rate mining pool to support decentralization. To get a sense of the current Ergo mining ecosystem, miners can explore the different pools and current hashrate distribution [here](https://miningpoolstats.stream/ergo). Miners can then easily select a pool and find the relevant tutorials on how to start mining with your selected pool. 
 

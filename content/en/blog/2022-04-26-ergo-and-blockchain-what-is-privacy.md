@@ -1,11 +1,11 @@
 ---
-title: "Ergo and Blockchain: What is Privacy?"
+title: 'Ergo and Blockchain: What is Privacy?'
 date: 2022-04-26T16:33:54.016Z
 author: Ergo Platform
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/news-blog-21-1-.png
 tags:
-  - Building Ergo
+  - Privacy
 ---
 Over the past decade, countless reports from government regulators and the mainstream media have painted a rather dark narrative surrounding the crypto community. That is, cryptocurrencies are for criminals. They claim that private, cashless, electronic payment systems are more useful to drug dealers, terrorists, or sex workers than they are to average people. Without getting into the government’s views on drug use or sex work, true crypto enthusiasts understand that this narrative is dishonest. In reality, Satoshi Nakamoto’s Bitcoin Whitepaper cites unethical behavior on behalf of the US government, not its citizens. Why then, does the government oppose the privacy of its citizens? 
 

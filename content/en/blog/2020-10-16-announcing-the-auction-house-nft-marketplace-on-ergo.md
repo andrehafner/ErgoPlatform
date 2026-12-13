@@ -5,7 +5,8 @@ author: Guy Brandon
 authorPhoto: /img/uploads/guy_brandon.jpg
 blogPhoto: /img/uploads/auctions.jpg
 tags:
-  - Building Ergo
+  - Ecosystem
+  - NFTs
 ---
 <!--StartFragment-->
 
@@ -15,7 +16,7 @@ Non-fungible tokens, or NFTs, aren’t a new development, but with the rise of t
 
 NFTs are indivisible unique or limited-edition tokens that can be used to represent physical or digital items: anything from a house or car to a piece of digital art, a series of images, an in-game item or other collectible. It’s already a booming sector for blockchain, and one that’s forecast to grow rapidly in the coming years.
 
-[Ergo’s NFTs take a different approach](https://ergoplatform.org/en/blog/2020-09-25-nfts-on-ergo/) to conventional non-fungible tokens on platforms like Ethereum. Like so many areas of the Ergo ecosystem, the extended-UTXO model offers benefits and entirely new use cases.
+[Ergo’s NFTs take a different approach](https://ergoplatform.org/blog/2020-09-25-nfts-on-ergo/) to conventional non-fungible tokens on platforms like Ethereum. Like so many areas of the Ergo ecosystem, the extended-UTXO model offers benefits and entirely new use cases.
 
 **NFT auctions**
 

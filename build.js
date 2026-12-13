@@ -51,7 +51,12 @@ function loadCollection(lang, name) {
     const date = toDate(data.date);
     const it = { lang, slug, file, data, title: String(data.title || slug).trim(), date, tags: Array.isArray(data.tags) ? data.tags.filter(Boolean) : [] };
     if (name === 'blog') { it.html = renderBody(body); it.url = `/${lang}/blog/${slug}/`; it.summary = truncate(plain(it.html), 220); it.image = localUrl(data.blogPhoto); it.author = data.author || ''; it.authorPhoto = localUrl(data.authorPhoto); }
-    else { it.url = localUrl(data.link) || ''; it.summary = String(data.subtitle || data.subTitle || '').trim(); }
+    else {
+      // a news item is a link card, unless it has text of its own: then it gets a page
+      it.summary = String(data.subtitle || data.subTitle || '').trim();
+      if (body.trim()) { it.html = renderBody(body); it.url = `/${lang}/news/${slug}/`; it.link = localUrl(data.link); if (!it.summary) it.summary = truncate(plain(it.html), 220); }
+      else it.url = localUrl(data.link) || '';
+    }
     items.push(it);
   }
   return items.sort((a, b) => b.date - a.date || a.slug.localeCompare(b.slug));
@@ -212,6 +217,12 @@ for (const lang of LANGS) {
     const head = `<p class="x-card-date">${fmtDate(p.date, lang)}</p>${p.author ? `<p class="x-author">${p.authorPhoto ? `<img src="${esc(p.authorPhoto)}" alt="" width="48" height="48" loading="lazy">` : ''}<span>${esc(p.author)}</span></p>` : ''}${p.tags.length ? `<p class="x-tags">${p.tags.map(tg => `<a href="/${lang}/tags/${encodeURIComponent(tagSlug(tg))}/">${esc(tg)}</a>`).join('')}</p>` : ''}`;
     const content = `<div class="max-w-[1300px] mx-auto p-4 relative z-10">${before}<div class="flex flex-col md:flex-row"><div class="md:w-1/3 x-post-side"><h1 class="font-vinila-extended x-post-title">${esc(p.title)}</h1>${head}</div><div class="mdPage x-prose md:w-2/3">${p.image ? `<p><img class="x-post-hero" src="${esc(p.image)}" alt=""></p>` : ''}${p.html}</div></div>${related.length ? `<div class="x-related"><div class="x-grid">${related.map(r => postCard(r, lang)).join('')}</div></div>` : ''}</div>`;
     page({ lang, urlPath: p.url, title: p.title, description: truncate(p.summary, 160), content, backdrop: 'blog', source: p.file, image: p.image, alternates: {} });
+  }
+  for (const n of news[lang].filter(n => n.html)) {
+    const before = `<p class="x-back"><a href="/${lang}/news/">← ${t(lang, 'news')}</a></p>`;
+    const more = n.link ? `<p><a href="${esc(n.link)}">${t(lang, 'read_more')}</a></p>` : '';
+    const content = `<div class="max-w-[1300px] mx-auto p-4 relative z-10">${before}<div class="flex flex-col md:flex-row"><div class="md:w-1/3 x-post-side"><h1 class="font-vinila-extended x-post-title">${esc(n.title)}</h1><p class="x-card-date">${fmtDate(n.date, lang)}</p></div><div class="mdPage x-prose md:w-2/3">${n.html}${more}</div></div></div>`;
+    page({ lang, urlPath: n.url, title: n.title, description: truncate(n.summary, 160), content, backdrop: 'blog', source: n.file, alternates: {} });
   }
   if (posts[lang].length) for (const [s, v] of Object.entries(tags)) page({ lang, urlPath: `/${lang}/tags/${s}/`, title: `${i18n[lang].posts_by_tag} “${v.name}”`, content: listShell('Tag', `${t(lang, 'posts_by_tag')} “${esc(v.name)}”`, pagedGrid(v.posts.map(p => postCard(p, lang)), lang), `<p class="x-back"><a href="/${lang}/blog/">← ${t(lang, 'back_to_blog')}</a></p>`), backdrop: 'blog', alternates: {} });
 

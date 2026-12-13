@@ -1,12 +1,11 @@
 ---
-title: "Ergo Ecosystem: Scaling Solutions"
+title: 'Ergo Ecosystem: Scaling Solutions'
 date: 2021-10-29T13:47:53.833Z
 author: Ergo Platform
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/ergoscale.jpg
 tags:
-  - Building Ergo
-  - Roadmap
+  - Explaining Ergo
 ---
 <!--StartFragment-->
 
@@ -14,7 +13,7 @@ The scaling aspect in Ergo Platform's design has been a high priority since the 
 
 
 
-Initially, Layer 0 is the reference layer where nodes are connected. This is the peer-to-peer infrastructure layer. The Ergo Node Client has improved a lot since v4.0.8 and still has 20 times more room to develop. [Light bootstrapping](https://ergoplatform.org/en/blog/2021-07-19-mining-in-logarithmic-space-nipopow-power-and-ergo/) using NIPoPoWs are also planned to be integrated via a Velvet soft fork.
+Initially, Layer 0 is the reference layer where nodes are connected. This is the peer-to-peer infrastructure layer. The Ergo Node Client has improved a lot since v4.0.8 and still has 20 times more room to develop. [Light bootstrapping](https://ergoplatform.org/blog/2021-07-19-mining-in-logarithmic-space-nipopow-power-and-ergo/) using NIPoPoWs are also planned to be integrated via a Velvet soft fork.
 
 
 
@@ -30,7 +29,7 @@ Stateless clients allow for both light wallets and light miners to run with full
 
 
 
-Ergo utilizes "[Storage Rent Fee](https://ergoplatform.org/en/blog/2021-07-09-cryptocurrency-fees-a-solution-to-unreasonable-state-growth/)" to prevent spam and recirculate unused data bytes, known as dust. Storage Rent Fee helps to clean the network pollution and encourages users to be more active.
+Ergo utilizes "[Storage Rent Fee](https://ergoplatform.org/blog/2021-07-09-cryptocurrency-fees-a-solution-to-unreasonable-state-growth/)" to prevent spam and recirculate unused data bytes, known as dust. Storage Rent Fee helps to clean the network pollution and encourages users to be more active.
 
 
 

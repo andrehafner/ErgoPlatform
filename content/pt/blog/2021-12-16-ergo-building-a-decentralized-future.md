@@ -1,11 +1,9 @@
 ---
-title: "Ergo: Construindo um Futuro Descentralizado"
+title: 'Ergo: Construindo um Futuro Descentralizado'
 date: 2021-12-16T20:17:03.289Z
 author: Plataforma Ergo
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/ergf.jpg
-tags:
-  - Construindo Ergo
 ---
 <!--StartFragment-->
 

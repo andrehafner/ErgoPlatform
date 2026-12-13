@@ -4,8 +4,6 @@ date: 2022-02-24T22:57:05.365Z
 author: Plataforma Ergo
 authorPhoto: /img/uploads/symbol_bold__1080px__black.png
 blogPhoto: /img/uploads/news-blog-21-1-1-.png
-tags:
-  - Construindo Ergo
 ---
 <!--StartFragment-->
 

@@ -1,11 +1,11 @@
 ---
-title: "Initial Coin Offerings on ErgoDEX: Security and Peace of Mind "
+title: 'Initial Coin Offerings on ErgoDEX: Security and Peace of Mind'
 date: 2021-08-19T16:02:36.692Z
 author: Ergo Platform
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/ico-on-ergodex.jpg
 tags:
-  - Building Ergo
+  - Ecosystem
 ---
 <!--StartFragment-->
 
@@ -49,6 +49,6 @@ With Ergo, we are trying to create an equal playing field for all users while bu
 
 ### ErgoDEX is coming soon!
 
-It is already designed so that users will be able to provide liquidity pairs for tokens such as SigRSV / SigUSD / ERG / ADA while earning commission fees. For more information on the features of ErgoDEX, please visit [ergodex.io](https://ergodex.io/) and check out this [interview with the ErgoDEX Team](https://en.cryptonomist.ch/2021/08/14/interview-ergodex-decentralized-exchange-ergo/). Additional resources include our article, [ErgoDEX: A Cross Chain Workhorse](https://ergoplatform.org/en/blog/2021-07-21-ergodex-a-cross-chain-workhorse/), as well as a write up on how users can try out the release of [ErgoDEX Beta](https://ergoplatform.org/en/blog/2021-08-11-ergodex-beta/).
+It is already designed so that users will be able to provide liquidity pairs for tokens such as SigRSV / SigUSD / ERG / ADA while earning commission fees. For more information on the features of ErgoDEX, please visit [ergodex.io](https://ergodex.io/) and check out this [interview with the ErgoDEX Team](https://en.cryptonomist.ch/2021/08/14/interview-ergodex-decentralized-exchange-ergo/). Additional resources include our article, [ErgoDEX: A Cross Chain Workhorse](https://ergoplatform.org/blog/2021-07-21-ergodex-a-cross-chain-workhorse/), as well as a write up on how users can try out the release of [ErgoDEX Beta](https://ergoplatform.org/blog/2021-08-11-ergodex-beta/).
 
 <!--EndFragment-->

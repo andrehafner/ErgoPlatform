@@ -1,12 +1,9 @@
 ---
-title: "Fundação Ergo fornece importante doação para infraestrutura de dApps"
+title: Fundação Ergo fornece importante doação para infraestrutura de dApps
 date: 2020-11-17T20:28:33.666Z
 author: Guy Brandon
 authorPhoto: /img/uploads/guy_brandon.jpg
 blogPhoto: /img/uploads/plant.jpg
-tags:
-  - Construindo Ergo
-  - Parcerias
 ---
 <!--StartFragment-->
 

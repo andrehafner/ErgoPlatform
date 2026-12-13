@@ -1,11 +1,11 @@
 ---
-title: "Ergo: Advancing on Bitcoin"
+title: 'Ergo: Advancing on Bitcoin'
 date: 2021-08-17T16:21:17.200Z
 author: Ergo Platform
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/photo_2021-08-17-17.33.30.jpeg
 tags:
-  - Building Ergo
+  - Explaining Ergo
 ---
 *"Ergo is the spiritual successor to Bitcoin."* - Charles Hoskinson
 
@@ -19,7 +19,7 @@ Bitcoin functions mainly with a single application: as a decentralized monetary 
 
 Ethereum is not exactly Turing-complete either (take a look [here](https://media.consensys.net/ethereum-isnt-turing-complete-and-it-doesn-t-matter-anyway-625061294d3c)), yet it emulates Turing-completeness via the Ethereum Virtual Machine. Ethereum uses “Gas Limit per block” as a solution to prevent the halting problem of Turing-complete machines by predefining a work time for transactions. The account model was chosen specifically to provide more expressive smart contracts with an easy-to-implement front-end. In opposition to Ethereum, Bitcoin’s UTXO model is more beneficial for privacy and has a simpler semantic model for efficiency improvements. 
 
-Ergo utilizes the UTXO model for enhanced privacy & scalability options while also employing expressive smart contracts for DeFi applications. In order to achieve this robust level of functionality, Ergo was built from scratch with its own native language, [ErgoScript](https://ergoplatform.org/en/blog/2021-06-09-building-ergo-ergoscript/). The UTXO model also allows for parallel transactions which we believe is an important feature for the DeFi platforms of the future. 
+Ergo utilizes the UTXO model for enhanced privacy & scalability options while also employing expressive smart contracts for DeFi applications. In order to achieve this robust level of functionality, Ergo was built from scratch with its own native language, [ErgoScript](https://ergoplatform.org/blog/2021-06-09-building-ergo-ergoscript/). The UTXO model also allows for parallel transactions which we believe is an important feature for the DeFi platforms of the future. 
 
 It is important to note that the ErgoScript language itself is not Turing-complete either. However, Ergo introduces read-only inputs (UTXOs that can be used without spending) and when this component is combined with block height, [self-replicated contracts](https://arxiv.org/pdf/1806.10116.pdf) can be built and Turing-complete systems on Ergo become possible.
 
@@ -39,4 +39,4 @@ If you are a developer or know anyone who codes, we are currently looking for ta
 
  
 
-Check our [GitHub](https://github.com/ergoplatform/ergo) and [Whitepapers](https://ergoplatform.org/en/documents/) to get to know us and join our community on [Discord](https://discord.gg/kj7s7nb) and [Telegram](https://t.me/ergoplatform) to get in touch with the Core Team!
+Check our [GitHub](https://github.com/ergoplatform/ergo) and [Whitepapers](https://ergoplatform.org/discover/#Documents/) to get to know us and join our community on [Discord](https://discord.gg/kj7s7nb) and [Telegram](https://t.me/ergoplatform) to get in touch with the Core Team!

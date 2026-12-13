@@ -1,12 +1,11 @@
 ---
-title: "Ergo & BPSAA: A Shared Vision of the Future"
+title: 'Ergo & BPSAA: A Shared Vision of the Future'
 date: 2021-07-28T15:09:33.223Z
 author: Ergo Foundation
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/ergo-bpsaa.jpg
 tags:
-  - Partnerships
-  - Roadmap
+  - Announcements
 ---
 <!--StartFragment-->
 
@@ -14,7 +13,7 @@ Ergo has been a proud member of the **Blockchain Privacy, Security & Adoption Al
 
 
 
-The BPSAA envisions a world where cryptocurrencies achieve mass adoption to build a decentralized world, where individuals are not victimized by institutions. The focus of the Alliance is to promote the diffusion of cryptocurrencies without sacrificing the fundamental [cypherpunk ideology](https://ergoplatform.org/en/blog/2021-04-26-the-ergo-manifesto/). The BPSAA’s vision is to facilitate continuous dynamic collaboration and integrate novel innovations into everyday life.
+The BPSAA envisions a world where cryptocurrencies achieve mass adoption to build a decentralized world, where individuals are not victimized by institutions. The focus of the Alliance is to promote the diffusion of cryptocurrencies without sacrificing the fundamental [cypherpunk ideology](https://ergoplatform.org/blog/2021-04-26-the-ergo-manifesto/). The BPSAA’s vision is to facilitate continuous dynamic collaboration and integrate novel innovations into everyday life.
 
 
 

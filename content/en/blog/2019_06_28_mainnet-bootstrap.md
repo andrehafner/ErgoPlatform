@@ -1,10 +1,11 @@
 ---
-title: "Joining the Ergo main network at the very beginning"
-date: 2019-06-28
-draft: false
-author: "Ilya Oskin"
-authorPhoto: "/img/authors/ilya_oskin.jpg"
-blogPhoto: "/img/blog/start.jpg"
+title: Joining the Ergo main network at the very beginning
+date: 2019-06-28T00:00:00.000Z
+author: Ilya Oskin
+authorPhoto: /img/authors/ilya_oskin.jpg
+blogPhoto: /img/blog/start.jpg
+tags:
+  - Mining
 ---
 # Joining the Ergo main network at the very beginning
 
@@ -16,7 +17,7 @@ In order to join the network at its very beginning and compete to mine the genes
 
 Check the [guide](https://github.com/ergoplatform/ergo/wiki/Mining) first.
 
-Build a [miner](https://github.com/ergoplatform/Autolykos-GPU-miner) according to its readme instruction (for Ubuntu) or using  [Windows manual](https://ergoplatform.org/en/blog/2019_05_07_mining).
+Build a [miner](https://github.com/ergoplatform/Autolykos-GPU-miner) according to its readme instruction (for Ubuntu) or using  [Windows manual](https://ergoplatform.org/blog/2019_05_07_mining).
 
 Try to run it like `./auto.out config.json` with test config:
 ```scala
@@ -116,7 +117,7 @@ scorex {
     nodeName = "<some name to identify your node>"
   }
   restApi {
-    # you may wish to configure an apiKeyHash to use your wallet. Check https://ergoplatform.org/en/blog/2019_06_04_wallet-documentation/ for wallet documentation.
+    # you may wish to configure an apiKeyHash to use your wallet. Check https://ergoplatform.org/blog/2019_06_04_wallet-documentation/ for wallet documentation.
     apiKeyHash = "1111"
   }
 }

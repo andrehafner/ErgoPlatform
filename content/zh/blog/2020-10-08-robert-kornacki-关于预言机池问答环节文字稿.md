@@ -4,8 +4,6 @@ date: 2020-08-28T15:49:27.705Z
 author: mx
 authorPhoto: /img/uploads/mx.png
 blogPhoto: /img/uploads/emily-morter-8xaa0f9yqne-unsplash.jpg
-tags:
-  - Building Ergo
 ---
 <!--StartFragment-->
 

@@ -1,15 +1,15 @@
 ---
-title: "Building Ergo: Lite full nodes"
-date: 2020-05-08
-author: "Guy Brandon"
-authorPhoto: "/img/authors/guy_brandon.jpg"
-blogPhoto: "/img/blog/fullnode.jpg"
-tags: ['Building Ergo']
+title: 'Building Ergo: Lite full nodes'
+date: 2020-05-08T00:00:00.000Z
+author: Guy Brandon
+authorPhoto: /img/authors/guy_brandon.jpg
+blogPhoto: /img/blog/fullnode.jpg
+tags:
+  - Core
 ---
-
 __Ergo allows any user to run a full node with low resources – meaning you can help maintain the network with a device as simple as a Raspberry Pi.__
 
-In a previous post, we looked at [Ergo’s SPV](https://ergoplatform.org/en/blog/2020_05_1_spv_security/) mode, which allows for secure, efficient mobile clients. This enables users to make transactions using almost any device. 
+In a previous post, we looked at [Ergo’s SPV](https://ergoplatform.org/blog/2020_05_1_spv_security/) mode, which allows for secure, efficient mobile clients. This enables users to make transactions using almost any device. 
 
 At the other end of the scale, you might want to run a full node. If you’re a miner, this will require that you download the full blockchain, because you’ll need the whole UTXO (unspent outputs) set to mine new blocks. But you can still run a full node without that UTXO set – vastly reducing the specification and expense of the hardware needed.
 

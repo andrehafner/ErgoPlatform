@@ -4,8 +4,6 @@ date: 2020-09-04T18:54:28.168Z
 author: Guy Brandon
 authorPhoto: /img/uploads/guy_brandon.jpg
 blogPhoto: /img/uploads/aziz-acharki-puvpzckrnog-unsplash.jpg
-tags:
-  - Construindo Ergo
 ---
 <!--StartFragment-->
 

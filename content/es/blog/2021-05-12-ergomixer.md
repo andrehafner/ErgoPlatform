@@ -4,8 +4,6 @@ date: 2021-05-12T15:43:07.795Z
 author: Curia Regis Crypto (translated by Daniu, original version will always prevail)
 authorPhoto: /img/uploads/1_70ukrjwixwgrxoxbgdl3fq.jpeg
 blogPhoto: /img/uploads/ergomixnew.jpg
-tags:
-  - Building Ergo
 ---
 <!--StartFragment-->
 ##Terminología

@@ -1,12 +1,10 @@
 ---
-title: "Construindo Ergo: Trocas Atômicas"
-date: 2020-04-24
-author: "Guy Brandon"
-authorPhoto: "/img/authors/guy_brandon.jpg"
-blogPhoto: "/img/blog/atomic_swap.jpg"
-tags: ['Construindo Ergo']
+title: 'Construindo Ergo: Trocas Atômicas'
+date: 2020-04-24T00:00:00.000Z
+author: Guy Brandon
+authorPhoto: /img/authors/guy_brandon.jpg
+blogPhoto: /img/blog/atomic_swap.jpg
 ---
-
 __Por ser uma sistema fechado, auto-contido por design, interações com outros protocolos blockchain são desafiadoras. Trocas Atômicas permitem câmbios de bens digitais entre blockchains, evitando a necessidade de corretoras centralizadas.__
 
 Blockchains são excelentes em transferências de valores descentralizados dentre seus próprios domínios. Isto é, você pode enviar BTC para qualquer endereço Bitcoin de forma segura e pode também enviar LTC para qualquer endereço Litecoin de forma segura.

@@ -4,8 +4,6 @@ date: 2021-10-07T13:53:49.094Z
 author: Plataforma Ergo
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/photo_2021-10-07_16-52-48.jpg
-tags:
-  - Construindo Ergo
 ---
 <!--StartFragment-->
 
@@ -13,7 +11,7 @@ Com o crescimento do ecossistema Ergo, nossa comunidade agora pode usufruir das 
 
 
 
-*Para uma comparação à fundo entre modelo UTXO e modelo de Contas, por favor leia nossa publicação anterior no blog:* [Ergo: Avançando sobre Bitcoin](https://ergoplatform.org/en/blog/2021-08-17-ergo-advancing-on-bitcoin/)
+*Para uma comparação à fundo entre modelo UTXO e modelo de Contas, por favor leia nossa publicação anterior no blog:* [Ergo: Avançando sobre Bitcoin](https://ergoplatform.org/blog/2021-08-17-ergo-advancing-on-bitcoin/)
 
 
 

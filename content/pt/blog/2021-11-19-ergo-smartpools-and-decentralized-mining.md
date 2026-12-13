@@ -4,8 +4,6 @@ date: 2021-11-19T17:38:43.147Z
 author: Plataforma Ergo
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/smartpools.png
-tags:
-  - Construindo Ergo
 ---
 <!--StartFragment-->
 

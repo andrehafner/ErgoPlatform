@@ -5,12 +5,11 @@ author: Ergo Foundation
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/results1.jpg
 tags:
-  - Building Ergo
-  - Ergo Team
+  - Events
 ---
 <!--StartFragment-->
 
-ERGOHACK II was a huge success and it gives us great pleasure to announce the winners of the event! ErgoHack projects were evaluated on their idea, code, progress, and possible social impact. Based on these criteria, the [judges](https://ergoplatform.org/en/blog/2021-10-20-ergohack-ii-meet-your-judges/) have awarded the following:
+ERGOHACK II was a huge success and it gives us great pleasure to announce the winners of the event! ErgoHack projects were evaluated on their idea, code, progress, and possible social impact. Based on these criteria, the [judges](https://ergoplatform.org/blog/2021-10-20-ergohack-ii-meet-your-judges/) have awarded the following:
 
 ## First Place: 
 

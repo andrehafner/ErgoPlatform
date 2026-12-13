@@ -1,11 +1,9 @@
 ---
-title: "Aplicações NIPoPoW: Clientes Leves e Cadeias Laterais"
+title: 'Aplicações NIPoPoW: Clientes Leves e Cadeias Laterais'
 date: 2021-08-26T19:29:21.989Z
 author: root7Z
 authorPhoto: /img/uploads/rootz-the-storyteller-4root7z.png
 blogPhoto: /img/uploads/nipopows.jpg
-tags:
-  - Construindo Ergo
 ---
 <!--StartFragment-->
 

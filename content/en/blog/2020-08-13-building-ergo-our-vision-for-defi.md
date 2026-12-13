@@ -1,17 +1,17 @@
 ---
-title: "Building Ergo: Our Vision for DeFi"
+title: 'Building Ergo: Our Vision for DeFi'
 date: 2020-08-13T19:27:46.799Z
 author: Guy Brandon
 authorPhoto: /img/uploads/guy_brandon.jpg
 blogPhoto: /img/uploads/joshua-earle-dwheufds6kq-unsplash.jpg
 tags:
-  - Building Ergo
+  - Explaining Ergo
 ---
 <!--StartFragment-->
 
 *Everyone is talking about DeFi. Few people are asking what DeFi should look like. Ergo has a vision for what the sector can become.*
 
-2020 is shaping up to be the year in which [Decentralised Finance](https://ergoplatform.org/en/blog/2020-07-02-ergo-and-the-explosion-of-defi/) rose to mainstream attention, in the same way that Bitcoin and blockchain did in 2016 and 2017. In July alone, Total Value Locked – the amount of funds committed to DeFi dApps’ smart contracts – doubled from $2 billion to $4 billion, largely driven by Compound’s distribution of its COMP governance tokens.
+2020 is shaping up to be the year in which [Decentralised Finance](https://ergoplatform.org/blog/2020-07-02-ergo-and-the-explosion-of-defi/) rose to mainstream attention, in the same way that Bitcoin and blockchain did in 2016 and 2017. In July alone, Total Value Locked – the amount of funds committed to DeFi dApps’ smart contracts – doubled from $2 billion to $4 billion, largely driven by Compound’s distribution of its COMP governance tokens.
 
 DeFi is all the rage, with several well-known projects pioneering the space before our eyes. But while the crypto world is gripped with the short-term opportunities of DeFi, fewer are talking about what it actually is – and fewer still about what it should be. In building a DeFi platform like Ergo, though, that’s exactly the kind of question we have to ask.
 
@@ -27,7 +27,7 @@ As Eric Hughes wrote in [A Cypherpunk’s Manifesto](https://www.activism.net/cy
 
 But, as Hughes continues, ‘Privacy is the power to selectively reveal oneself to the world.’ There is always a balance to be struck between privacy and compliance, between transparency and anonymity. Large scale adoption of DeFi requires auditability, and the regulatory approval that enables.
 
-Thanks to the latest advances in zero-knowledge proofs, Ergo can offer both privacy and transparency, where required. The platform’s [Sigma Protocols](https://ergoplatform.org/en/blog/2020_03_16_ergo_sigma/) offer robust, customisable cryptography – and, at the same time, the ability to selectively reveal information where necessary.
+Thanks to the latest advances in zero-knowledge proofs, Ergo can offer both privacy and transparency, where required. The platform’s [Sigma Protocols](https://ergoplatform.org/blog/2020_03_16_ergo_sigma/) offer robust, customisable cryptography – and, at the same time, the ability to selectively reveal information where necessary.
 
 **2. Scalability**
 
@@ -41,13 +41,13 @@ While this may be less than ideal from a security perspective, it’s a simple r
 
 One of DeFi’s key strengths is composability: the ability to build new applications from existing components, leveraging the network effect of established dApps and tokens. This is one of the main factors that has enabled TVL to explode over the past month.
 
-But composability currently has its limits. Cross-platform composability currently isn’t possible. Even atomic swaps – the first stage of interoperability – are in their infancy, though [Ergo is working on an atomic swap-powered DEX](https://ergoplatform.org/en/blog/2020_04_24_atomic_swaps/).
+But composability currently has its limits. Cross-platform composability currently isn’t possible. Even atomic swaps – the first stage of interoperability – are in their infancy, though [Ergo is working on an atomic swap-powered DEX](https://ergoplatform.org/blog/2020_04_24_atomic_swaps/).
 
 Full interoperability means the ability for a user to execute a smart contract on one platform and have it seamlessly interact with another blockchain. This would allow truly frictionless cross-protocol interaction, and is what is needed to enable the flow of liquidity fully throughout the DeFi world. At that point, applications become blockchain agnostic, and the platforms are really more like the programming languages for accessing dApps’ functionality.
 
 **4. Decentralisation**
 
-Lastly, and specifically in the context of scalability and interoperability, we cannot forget the importance of decentralisation – [something Ergo has always taken seriously](https://ergoplatform.org/en/blog/2019_12_12_new_quest/).
+Lastly, and specifically in the context of scalability and interoperability, we cannot forget the importance of decentralisation – [something Ergo has always taken seriously](https://ergoplatform.org/blog/2019_12_12_new_quest/).
 
 Of course DeFi is decentralised – but there are different types of decentralisation. Ethereum, the home of almost every major DeFi dApp, is just one platform.
 

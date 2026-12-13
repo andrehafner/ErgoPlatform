@@ -5,7 +5,8 @@ author: Ergo Foundation
 authorPhoto: /img/uploads/logo.png
 blogPhoto: /img/uploads/ef-cover.png
 tags:
-  - Building Ergo
+  - Community
+  - DAOs
 ---
 We got a ton of great submissions for the new Ergo Foundation logo to celebrate its incorporation as a legal entity.
 
@@ -15,7 +16,7 @@ Thanks to everyone who submitted. There were several high-quality contenders, bu
 
 Ergo Platform is an open ecosystem launched with no initial coin offering (ICO), no private funding, and no pre-mined coins for the founders. A group of developers and users have grown around the network in a grassroots effort to build a system that offers financial tooling and use cases for the ordinary person. 
 
-The Ergo Foundation was created to handle points of business that are required to drive market adoption - a simple DAO with a multisig voting mechanism to manage the small treasury allocation ([4.43% of the total supply taken over the first two and a half years](https://ergoplatform.org/en/blog/2019_05_20-curve/)).
+The Ergo Foundation was created to handle points of business that are required to drive market adoption - a simple DAO with a multisig voting mechanism to manage the small treasury allocation ([4.43% of the total supply taken over the first two and a half years](https://ergoplatform.org/blog/2019_05_20-curve/)).
 
 With the recent appreciation of the treasury, the incorporation of the Ergo Foundation will help us when applying for exchanges and marks the beginning of our formal expansion and restructuring strategy as we expand bounties, grants and other community incentives while building up the internal teams and protocols. 
 
@@ -47,9 +48,4 @@ For more fundamental changes Ergo follows a ‘soft-forkability’ approach --- 
 
 Ergo mining will always be stable, unlike Bitcoin and other PoW currencies, in which mining may become unstable after the emission period. Second, state size growth becomes controllable and predictable, reducing hardware requirements for Ergo miners. Third, by collecting storage fees from outdated boxes, miners return lost coins to circulation over time, preventing a steady decrease of circulating supply due to lost keys. To achieve survivability, Ergo provides economic improvements in addition to the technical ones, most central of which is a storage fee component that plays an important role in Ergo‘s stability.
 
-All cryptocurrencies rely on contributions from the scientific research community. [Ergo brings this in its core!](https://ergoplatform.org/en/documents/) 
-
-
-
-
-
+All cryptocurrencies rely on contributions from the scientific research community. [Ergo brings this in its core!](https://ergoplatform.org/discover/#Documents/)

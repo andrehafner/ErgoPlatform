@@ -1,11 +1,9 @@
 ---
-title: "Ergo Platform 2021: Resumen de este año"
+title: 'Ergo Platform 2021: Resumen de este año'
 date: 2021-12-30T17:29:38.524Z
 author: Ergo Platform (translated by Daniu, original version will always prevail)
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/01_ergo_cover_12_28_2021-1-.png
-tags:
-  - Building Ergo
 ---
 <!--StartFragment-->
 
@@ -57,11 +55,11 @@ Estas son solo algunas de las dApps exclusivas disponibles en Ergo. Para obtener
 
 ## Ergo Hackathons
 
-En junio de 2021, Ergo organizó su primer hackathon— [ERGOHACK] https://ergoplatform.org/en/blog/2021-06-04-ergo-community-launches-its-first-hackathon-ergohack/). El evento contó con la presentación de soluciones potencialmente nuevas para el ecosistema, incluidos esquemas de tokenización, herramientas visuales para construir firmas múltiples y herramientas NFT. Hubo seis grupos de presentación en total y el gran premio fue de $ 5000 para el primer lugar.
+En junio de 2021, Ergo organizó su primer hackathon— [ERGOHACK] https://ergoplatform.org/blog/2021-06-04-ergo-community-launches-its-first-hackathon-ergohack/). El evento contó con la presentación de soluciones potencialmente nuevas para el ecosistema, incluidos esquemas de tokenización, herramientas visuales para construir firmas múltiples y herramientas NFT. Hubo seis grupos de presentación en total y el gran premio fue de $ 5000 para el primer lugar.
 
-El segundo hackathon— [ERGOHACK II](https://ergoplatform.org/en/blog/2021-10-15-ergohack-ii-wrap-up/) se llevó a cabo en octubre. El enfoque fue la transformación social con el objetivo de implementar este tema en herramientas y dApps utilizando ErgoScript y contratos inteligentes basados ​​en UTXO de Ergo.
+El segundo hackathon— [ERGOHACK II](https://ergoplatform.org/blog/2021-10-15-ergohack-ii-wrap-up/) se llevó a cabo en octubre. El enfoque fue la transformación social con el objetivo de implementar este tema en herramientas y dApps utilizando ErgoScript y contratos inteligentes basados ​​en UTXO de Ergo.
 
-Un tercer hackathon— [ERGOHACK III] (https://ergoplatform.org/en/blog/2021-12-21-ergohack-iii-privacy-security/) está programado para febrero de 2022. ERGOHACK III se centrará en la privacidad y la seguridad y las solicitudes estarán abiertas del 4 al 31 de enero. Al igual que las versiones anteriores de ErgoHack, el objetivo es promover la innovación y la creación de herramientas y dApps para el ecosistema Ergo.
+Un tercer hackathon— [ERGOHACK III] (https://ergoplatform.org/blog/2021-12-21-ergohack-iii-privacy-security/) está programado para febrero de 2022. ERGOHACK III se centrará en la privacidad y la seguridad y las solicitudes estarán abiertas del 4 al 31 de enero. Al igual que las versiones anteriores de ErgoHack, el objetivo es promover la innovación y la creación de herramientas y dApps para el ecosistema Ergo.
 
 ## Asociaciones de ergo y listados en Exchanges
 A lo largo del año, Ergo mostró su compromiso de expandir la comunidad e incorporar la adopción a través de varias asociaciones. Algunas de estas asociaciones incluyeron:

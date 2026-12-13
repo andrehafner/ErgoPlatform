@@ -4,8 +4,6 @@ date: 2022-01-27T17:23:36.033Z
 author: Ergo Platform (translated by Daniu, original version will always prevail)
 authorPhoto: /img/uploads/symbol_bold__1080px__black.png
 blogPhoto: /img/uploads/09_ergoblog_cover_01262022-1-.png
-tags:
-  - Building Ergo
 ---
 <!--StartFragment-->
 

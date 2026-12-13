@@ -1,11 +1,11 @@
 ---
-title: Algumas considerações sobre DeFi, "Plantação de Rendimentos" e como sistemas abertos ‘devem’ ser usados
+title: >-
+  Algumas considerações sobre DeFi, "Plantação de Rendimentos" e como sistemas abertos ‘devem’ ser
+  usados
 date: 2020-09-03T08:34:03.401Z
 author: Alex Chepurnoy
 authorPhoto: /img/uploads/alex_chepurnoy.svg
 blogPhoto: /img/uploads/jeremy-bishop-rbx6r5out7s-unsplash.jpg
-tags:
-  - Construindo Ergo
 ---
 Correndo o risco de afirmar o óbvio, descentralização é o carro-chefe de DeFi. É a descentralização que traz os benefícios da transparência, acessibilidade, segurança, imutabilidade, composibilidade, eficiência e mais, além dessas novas iniciativas financeiras.
 

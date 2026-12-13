@@ -4,9 +4,6 @@ date: 2022-02-09T15:10:56.295Z
 author: Ergo Platform (Translated by Darkkknight, original version will always prevail)
 authorPhoto: /img/uploads/spanish_logo.jpg
 blogPhoto: /img/uploads/04_ergoblog_cover_09022022-2-1-1-.png
-tags:
-  - Building Ergo
-  - Roadmap
 ---
 <!--StartFragment-->
 

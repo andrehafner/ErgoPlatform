@@ -1,17 +1,18 @@
 ---
-title: "Introducing the ‘Ergonaut’: the Ergo Foundation NFT sale!"
+title: 'Introducing the ‘Ergonaut’: the Ergo Foundation NFT sale!'
 date: 2020-11-17T13:16:01.613Z
 author: Guy Brandon
 authorPhoto: /img/uploads/guy_brandon.jpg
 blogPhoto: /img/uploads/gift.jpg
 tags:
-  - Building Ergo
+  - Announcements
+  - NFTs
 ---
 <!--StartFragment-->
 
 *This major auction will help fund the dev work carried out by our anons, and offers the opportunity for anyone to get their hands on a piece of Ergo history, thanks to the updated Auction House working with any Ergo wallet!*
 
-The [launch of Ergo’s Auction House](http://ergoplatform.org/en/blog/2020-10-16-announcing-the-auction-house-nft-marketplace-on-ergo/) was a great milestone for Ergo Platform. Ergo NFTs offer additional features to those on other blockchains, and our auction back in October sold the [first ever PoW-backed NFT](https://ergoplatform.org/en/blog/2020-10-19-the-first-ergo-nft-auction-is-under-way/) to raise funds for developers. The NFT [sold for 1,027 ERG](http://ergoauctions.org/#/auction/history).
+The [launch of Ergo’s Auction House](http://ergoplatform.org/en/blog/2020-10-16-announcing-the-auction-house-nft-marketplace-on-ergo/) was a great milestone for Ergo Platform. Ergo NFTs offer additional features to those on other blockchains, and our auction back in October sold the [first ever PoW-backed NFT](https://ergoplatform.org/blog/2020-10-19-the-first-ergo-nft-auction-is-under-way/) to raise funds for developers. The NFT [sold for 1,027 ERG](http://ergoauctions.org/#/auction/history).
 
 At that point, it was only possible to bid on the auction if you ran your own node, making it difficult for most of the community to participate. 
 

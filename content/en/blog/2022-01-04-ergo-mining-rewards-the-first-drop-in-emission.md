@@ -1,11 +1,11 @@
 ---
-title: "Ergo Mining Rewards: The First Drop in Emission"
+title: 'Ergo Mining Rewards: The First Drop in Emission'
 date: 2022-01-04T15:04:51.765Z
 author: Ergo Platform
 authorPhoto: /img/uploads/symbol_bold__1080px__black.png
 blogPhoto: /img/uploads/news-blog-6.png
 tags:
-  - Roadmap
+  - Mining
 ---
 <!--StartFragment-->
 

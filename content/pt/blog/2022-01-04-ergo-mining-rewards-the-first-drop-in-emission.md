@@ -1,11 +1,9 @@
 ---
-title: "Recompensas por Mineração de Ergo: A Primeira Queda em Emissão"
+title: 'Recompensas por Mineração de Ergo: A Primeira Queda em Emissão'
 date: 2022-01-04T15:04:51.765Z
 author: Plataforma Ergo
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/01b_logo_ergoblog_cover_01032021-1-.png
-tags:
-  - Roadmap
 ---
 <!--StartFragment-->
 

@@ -1,12 +1,12 @@
 ---
-title: "Welcome to Smart Money"
-date: 2020-02-12
-author: "Ergo Team"
-authorPhoto: "/img/logotype_black_circle.svg"
-blogPhoto: "/img/blog/welcometo.jpg"
-tags: ["Ergo Team"]
+title: Welcome to Smart Money
+date: 2020-02-12T00:00:00.000Z
+author: Ergo Team
+authorPhoto: /img/logotype_black_circle.svg
+blogPhoto: /img/blog/welcometo.jpg
+tags:
+  - Explaining Ergo
 ---
-
 It’s the smartest crypto you’ve never heard of. Ergo takes the best of Bitcoin and integrates Sigma protocols so powerful they make Ethereum look like it would lose a game of chess against your cat. If you’re tired of spin and hype over solid tech, Ergo will remind you that in crypto, it’s always been fashionable to be intelligent. Bright is the new black, people, and Ergo is set to dazzle you.
 
 DeFi is set to be the major blockchain trend for 2020. Many new smart contract platforms are positioning to become one of the handful of big players in the space. With a strong head start, competent development team and impressive network, Ethereum’s place in this billion-dollar (and growing) movement is assured. The others must offer something different – dramatically different – to differentiate themselves against this background. Ergo is a smart contracts and DeFi platform that may have what it takes to carve out a niche in this fast-moving and competitive new sector.

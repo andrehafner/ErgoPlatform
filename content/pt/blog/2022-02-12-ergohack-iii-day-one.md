@@ -1,12 +1,9 @@
 ---
-title: "ErgoHack III: Dia Um"
+title: 'ErgoHack III: Dia Um'
 date: 2022-02-12T17:40:08.037Z
 author: Fundação Ergo
 authorPhoto: /img/uploads/logo.png
 blogPhoto: /img/uploads/eh_d1-1-.png
-tags:
-  - Construindo Ergo
-  - Equipe Ergo
 ---
 <!--StartFragment-->
 

@@ -5,7 +5,7 @@ author: Guy Brandon
 authorPhoto: /img/uploads/guy_brandon.jpg
 blogPhoto: /img/uploads/nik-shuliahin-jozv_pakcmk-unsplash.jpg
 tags:
-  - Building Ergo
+  - Ecosystem
 ---
 <!--StartFragment-->
 

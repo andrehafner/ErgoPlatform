@@ -9,13 +9,13 @@ tags:
 ---
 ### Ergo Platform is boiling with updates! Recent updates are:
 
-[Ledger integration](https://ergoplatform.org/en/blog/2021-05-07-ledger-network-integrates-ergo-network/) is announced in collaboration with [tesseract.one](tesseract.one)
+[Ledger integration](https://ergoplatform.org/blog/2021-05-07-ledger-network-integrates-ergo-network/) is announced in collaboration with [tesseract.one](tesseract.one)
 
-[Wrap Assets](https://ergoplatform.org/en/blog/2021-04-21-wrapassets-announces-integration-with-ergodex/) announced integration with ErgoDEX Plutus Port for Cardano.
+[Wrap Assets](https://ergoplatform.org/blog/2021-04-21-wrapassets-announces-integration-with-ergodex/) announced integration with ErgoDEX Plutus Port for Cardano.
 
 Our partner [BPSAA announced partnership](https://bpsaa.vision/the-opolo-hardware-wallet-is-the-new-bpsaa-partner) with the new Opolo Hardware Wallet.
 
-Native stable coin [SigmaUSD](https://ergoplatform.org/en/blog/2021_02_26-sigmausd-released/) is purchasable/redeemable on Ergo Blockchain.
+Native stable coin [SigmaUSD](https://ergoplatform.org/blog/2021_02_26-sigmausd-released/) is purchasable/redeemable on Ergo Blockchain.
 
 Merchants and buyers can use [ERG](https://cryptocurrencycheckout.com/coin/ergo) and [SigUSD](https://cryptocurrencycheckout.com/coin/sigmausd) for shopping on online platforms.
 
@@ -37,6 +37,6 @@ Merchants and buyers can use [ERG](https://cryptocurrencycheckout.com/coin/ergo)
 
 ### Stay tuned! 
 
-Also check [The Ergo Manifesto](https://ergoplatform.org/en/blog/2021-04-26-the-ergo-manifesto/) and Ergo dApp marketplace [SigmaVerse](https://sigmaverse.io/) if you haven't check already. 
+Also check [The Ergo Manifesto](https://ergoplatform.org/blog/2021-04-26-the-ergo-manifesto/) and Ergo dApp marketplace [SigmaVerse](https://sigmaverse.io/) if you haven't check already. 
 
 See you soon Ergonauts!

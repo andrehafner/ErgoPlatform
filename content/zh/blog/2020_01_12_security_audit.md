@@ -1,12 +1,10 @@
 ---
-title: "(Jean Philippe Aumasson 所进行的)安全审查"
-date: 2020-01-12
-draft: false
-author: "尔格团队"
-authorPhoto: "/img/logotype_black_circle.svg"
-blogPhoto: "/img/blog/security.jpg"
+title: (Jean Philippe Aumasson 所进行的)安全审查
+date: 2020-01-12T00:00:00.000Z
+author: 尔格团队
+authorPhoto: /img/logotype_black_circle.svg
+blogPhoto: /img/blog/security.jpg
 ---
-
 我们想宣布尔格已经成功通过某些(最关键的)部分的安全审查。此次审查由 Jean- Philipee Aumasson 负责完成(也叫 veorq, [https://aumasson.jp/](https://aumasson.jp/) )。
 
 具体报告如下。没有发现任何重大问题。对所发现问题的评论如下:

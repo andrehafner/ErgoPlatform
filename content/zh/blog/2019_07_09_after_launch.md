@@ -1,12 +1,10 @@
 ---
-title: "启动后的思路与尔格发展路线图"
-date: 2019-07-09
-draft: false
-author: "Alex Chepurnoy"
-authorPhoto: "/img/authors/alex_chepurnoy.svg"
-blogPhoto: "/img/blog/thanks.jpg"
+title: 启动后的思路与尔格发展路线图
+date: 2019-07-09T00:00:00.000Z
+author: Alex Chepurnoy
+authorPhoto: /img/authors/alex_chepurnoy.svg
+blogPhoto: /img/blog/thanks.jpg
 ---
-
 首先，我们感谢各位热心人士、开发者、矿工、社会各界以及我们的家人在尔格开发与启动过程中所给予我们的大力支持与无私帮助。尔格的启动为团队在过去几年的初始研发画上了句号，同时也开启了一个新的时代，核心技术大体定调，继续完善协议落实与基建项目将成为工作重点。
 
 当前核心-尔格核心团队将全心致力于项目开发（至少，同时Foundation Treasury正在推进这方面的工作）。基于此，请允许我介绍一下当前项目的进展情况以及未来规划。

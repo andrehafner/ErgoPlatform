@@ -1,11 +1,12 @@
 ---
-title: "Ergo Explainer: Storage Rent"
+title: 'Ergo Explainer: Storage Rent'
 date: 2022-02-18T14:51:13.772Z
 author: Ergo Platform
 authorPhoto: /img/uploads/symbol_bold__1080px__black.png
 blogPhoto: /img/uploads/ergoexplainerstoragerent-1-.png
 tags:
-  - Building Ergo
+  - Explaining Ergo
+  - Mining
 ---
 <!--StartFragment-->
 

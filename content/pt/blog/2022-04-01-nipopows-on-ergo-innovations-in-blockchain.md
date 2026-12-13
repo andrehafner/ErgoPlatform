@@ -1,11 +1,9 @@
 ---
-title: "NIPoPoWs em Ergo: Inovações em Blockchain"
+title: 'NIPoPoWs em Ergo: Inovações em Blockchain'
 date: 2022-04-01T15:42:00.322Z
 author: Plataforma Ergo
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/news-blog-52-1-.png
-tags:
-  - Construindo Ergo
 ---
 A blockchain Ergo está rapidamente se tornando conhecida dentro do espaço cripto como uma líder em desenvolvimento e inovação em blockchains. Mesmo que essa reputação seja merecida e algo que orgulha a equipe de desenvolvimento, as razões para esse elogio frequentemente não são apreciadas pelo entusiasta médio de cripto. Por que Charles Hoskinson (fundador do projeto Cardano) chamaria Ergo de uma “maravilha técnica”? A verdade é que há muitas razões para elogiar Ergo; a blockchain foi construída do zero. Ela melhora muitos aspectos das inovações mais bem-sucedidas de cripto e implementa diversas ferramentas criptográficas que são inéditas no espaço cripto. 
 

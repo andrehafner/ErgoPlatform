@@ -5,7 +5,7 @@ author: Ergo Platform
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/2022-03-15-16.48.12.jpg
 tags:
-  - Ergo Team
+  - Events
 ---
 Dan began last week’s AMA with an update on the work he has been doing for the Ergo Foundation. He noted that it had been a very productive week and that the team had held a very exciting meeting with their education partner (a prominent accredited university). There has been a lot of progress made on this project and Dan is looking forward to revealing more as soon as there is a formal agreement in place. That being said, he was able to divulge some of the details of the education program. There will be two different education programs: one that is directed towards a beginner level and the other designated for those who are ready for a more advanced curriculum. Dan firmly believes that this kind of endeavor will help bring more people to the Ergo ecosystem. He understands the community is anxious to know as many details as possible, but he prefers to have paperwork signed before making public statements on the specifics. 
 

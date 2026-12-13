@@ -5,15 +5,16 @@ author: Guy Brandon
 authorPhoto: /img/uploads/guy_brandon.jpg
 blogPhoto: /img/uploads/terry-p60cjqtbptw-unsplash.jpg
 tags:
-  - Building Ergo
+  - Ecosystem
+  - Explaining Ergo
 ---
 <!--StartFragment-->
 
 *The new scheme developed through the Emurgo-Ergo partnership will see oracle pools – core blockchain infrastructure – run as a public service, accessible by any dApp and developer, free at the point of use.*
 
-Oracles are a crucial element of DeFi infrastructure. They are the bridge between the siloed world of the blockchain and data from the real world, and so are vital for [DeFi to reach its full potential](https://ergoplatform.org/en/blog/2020-08-13-building-ergo-our-vision-for-defi/). The integrity of major use cases, including [stablecoins](https://ergoplatform.org/en/blog/2020_05_05_stablecoins/) and lending platforms, rely on oracles that are fit for purpose.
+Oracles are a crucial element of DeFi infrastructure. They are the bridge between the siloed world of the blockchain and data from the real world, and so are vital for [DeFi to reach its full potential](https://ergoplatform.org/blog/2020-08-13-building-ergo-our-vision-for-defi/). The integrity of major use cases, including [stablecoins](https://ergoplatform.org/blog/2020_05_05_stablecoins/) and lending platforms, rely on oracles that are fit for purpose.
 
-Current oracle implementations fall short of the ideal. One of the first projects undertaken as part of the [Emurgo-Ergo partnership](https://ergoplatform.org/en/blog/2020_06_09_press_release/) is research into Oracle Pools: a new way of bringing data from the outside world into the blockchain, and making it readily available for any dApp.
+Current oracle implementations fall short of the ideal. One of the first projects undertaken as part of the [Emurgo-Ergo partnership](https://ergoplatform.org/blog/2020_06_09_press_release/) is research into Oracle Pools: a new way of bringing data from the outside world into the blockchain, and making it readily available for any dApp.
 
 **The shortcomings of current implementations**
 
@@ -31,7 +32,7 @@ Ergo and Emurgo’s view is that oracles are too important to be restricted in t
 
 **Oracle pool design**
 
-[Ergo’s UTXO model](https://ergoplatform.org/en/blog/2020_03_03_building_utxo/) offers benefits for oracle systems that were not previously available. Pools of oracles act to decentralise the provision of data, ensuring that both the process and the data itself are more reliable.
+[Ergo’s UTXO model](https://ergoplatform.org/blog/2020_03_03_building_utxo/) offers benefits for oracle systems that were not previously available. Pools of oracles act to decentralise the provision of data, ensuring that both the process and the data itself are more reliable.
 
 At their simplest, oracle pools break up time into fixed epochs (e.g. 6 hours), which are subdivided into blocks (e.g. 180 two-minute blocks). The group of oracles within the pool agree on the data sources and each post their data points to the blockchain in their own UTXO.
 

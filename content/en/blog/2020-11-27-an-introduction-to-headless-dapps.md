@@ -5,7 +5,7 @@ author: Robert Kornacki
 authorPhoto: /img/uploads/robert_kornacki.jpg
 blogPhoto: /img/uploads/headless.jpg
 tags:
-  - Ergo Team
+  - Tooling
 ---
 *This new approach offers a streamlined interface for interacting with on-chain contracts, enabling anyone to build dApps using simple building blocks.*
 

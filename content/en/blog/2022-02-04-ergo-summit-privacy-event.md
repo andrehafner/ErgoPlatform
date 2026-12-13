@@ -1,12 +1,12 @@
 ---
-title: "Ergo Summit: Privacy Event"
+title: 'Ergo Summit: Privacy Event'
 date: 2022-02-04T15:15:08.257Z
 author: Ergo Foundation
 authorPhoto: /img/uploads/logo.png
 blogPhoto: /img/uploads/03_ergoblog_cover_04022022-1-.png
 tags:
-  - Ergo Team
-  - Partnerships
+  - Events
+  - Privacy
 ---
 <!--StartFragment-->
 

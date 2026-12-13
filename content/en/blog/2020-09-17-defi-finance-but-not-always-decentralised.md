@@ -1,15 +1,15 @@
 ---
-title: "DeFi: Finance, but not always Decentralised?"
+title: 'DeFi: Finance, but not always Decentralised?'
 date: 2020-09-17T19:04:49.277Z
 author: Guy Brandon
 authorPhoto: /img/uploads/guy_brandon.jpg
 blogPhoto: /img/uploads/patryk-gradys-4ppzkfd6beg-unsplash.jpg
 tags:
-  - Building Ergo
+  - Basics
 ---
 <!--StartFragment-->
 
-As a recent blog post explored, [DeFi – decentralised finance – can and will be used in whatever ways developers and the market see fit](https://ergoplatform.org/en/blog/2020-09-03-some-thoughts-about-defi-yield-farming-and-how-open-systems-should-be-used/). This is the nature of open, decentralised systems. You can’t stop it, and there’s a very strong argument for saying we shouldn’t try. To restrict any element of DeFi, at least at the protocol level, is to introduce centralisation and single points of failure, thereby killing the core innovation by misguidedly trying to protect it.
+As a recent blog post explored, [DeFi – decentralised finance – can and will be used in whatever ways developers and the market see fit](https://ergoplatform.org/blog/2020-09-03-some-thoughts-about-defi-yield-farming-and-how-open-systems-should-be-used/). This is the nature of open, decentralised systems. You can’t stop it, and there’s a very strong argument for saying we shouldn’t try. To restrict any element of DeFi, at least at the protocol level, is to introduce centralisation and single points of failure, thereby killing the core innovation by misguidedly trying to protect it.
 
 But “decentralisation” is widely misunderstood. It is, first of all, not a binary matter: a project is not either “decentralised” or “centralised”. Decentralisation lies on a spectrum. One node in a blockchain “network” is centralised; Bitcoin, with [many thousands of nodes in its network](https://bitnodes.io/), is typically considered decentralised. At what point does the threshold between centralised and decentralised lie? 10, 100, 1,000 nodes?
 
@@ -31,7 +31,7 @@ No protocol can be considered decentralised if it includes back doors, whether b
 
 Adequate decentralisation from the outset may be impossible, but what matters is that unnecessary centralisation – in all its forms – is eliminated as soon as possible.
 
-This is what Ergo is seeking to do: Building decentralised applications on decentralised blockchain infrastructure, with a strong and independent community of developers, smart contracts that are safe to run and easy to audit, and [using custom joint signatures to protect community-owned funds](https://ergoplatform.org/en/blog/2020-09-04-announcing-the-zk-treasury-on-ergo/).
+This is what Ergo is seeking to do: Building decentralised applications on decentralised blockchain infrastructure, with a strong and independent community of developers, smart contracts that are safe to run and easy to audit, and [using custom joint signatures to protect community-owned funds](https://ergoplatform.org/blog/2020-09-04-announcing-the-zk-treasury-on-ergo/).
 
 **To find out more, join the [Ergo Discord](https://discord.gg/kj7s7nb) or [Telegram group](https://t.me/ergoplatform).**
 

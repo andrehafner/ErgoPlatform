@@ -1,11 +1,11 @@
 ---
-title: "Here’s how Ergo seeks to boost interoperability for Cardano’s eUTxO model "
+title: Here’s how Ergo seeks to boost interoperability for Cardano’s eUTxO model
 date: 2021-04-08T06:42:02.715Z
 author: Shiraz Jagati
 authorPhoto: /img/uploads/shiraz_jagati.jpeg
 blogPhoto: /img/uploads/frame-2.png
 tags:
-  - Building Ergo
+  - Explaining Ergo
 ---
 Blockchain interoperability refers to the ability of different blockchain protocols to become compatible with one another. Achieving true blockchain interoperability among heterogeneous protocols is a prerequisite step for mainstream adoption of blockchain technology. This is true because many businesses are reluctant to build within a locked platform environment.
 

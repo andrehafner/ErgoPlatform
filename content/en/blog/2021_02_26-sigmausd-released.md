@@ -1,13 +1,12 @@
 ---
 title: SigmaUSD - Ergo’s Community Deployed Stablecoin Is Live!
-date: 2021-02-26
-author: "Robert Kornacki"
-authorPhoto: "/img/authors/robert_kornacki.jpg"
-blogPhoto: "/img/blog/sigmausd_website1.png"
+date: 2021-02-26T00:00:00.000Z
+author: Robert Kornacki
+authorPhoto: /img/authors/robert_kornacki.jpg
+blogPhoto: /img/blog/sigmausd_website1.png
 tags:
-  - Building Ergo
+  - Ecosystem
 ---
-
 *The SigmaUSD stablecoin has been deployed by the community and is live and ready for all Ergonauts to use at [https://sigmausd.io/](https://sigmausd.io/)*
 
 After several months of hearing whispers about a stablecoin being built and teasers being thrown around, the Ergo community enjoyed an information-packed [Ergo Summit 2021](https://www.youtube.com/watch?v=zG-rxMCDIa0&ab_channel=ErgoPlatform) which explained everything they needed to know about the [AgeUSD Protocol](https://github.com/Emurgo/age-usd); a novel crypto-backed algorithmic stablecoin protocol that has been created in joint partnership by the Ergo Foundation, EMURGO, and IOG on top of the Ergo Blockchain.

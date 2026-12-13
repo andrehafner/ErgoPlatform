@@ -1,11 +1,9 @@
 ---
-title: "Ergo & Blockchain: Escalabilidad y adopción"
+title: 'Ergo & Blockchain: Escalabilidad y adopción'
 date: 2022-01-18T17:48:31.980Z
 author: Ergo Platform (translated by Daniu, original version will always prevail)
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/06_ergoblog_cover_01182022-1-.png
-tags:
-  - Building Ergo
 ---
 <!--StartFragment-->
 
@@ -54,7 +52,7 @@ Las soluciones de escalado de capa 2 son contratos inteligentes que facilitan la
 
 **Artículos previos**
 
-[Ergo & Blockchain: Cryptocurrency Sphere](https://ergoplatform.org/en/blog/2021-10-26-ergo-blockchain-cryptocurrency-sphere/) este está en inglés.
+[Ergo & Blockchain: Cryptocurrency Sphere](https://ergoplatform.org/blog/2021-10-26-ergo-blockchain-cryptocurrency-sphere/) este está en inglés.
 
 [Ergo & Blockchain: Tokenomics and Finance](https://ergoplatform.org/es/blog/2021-11-05-ergo-blockchain-tokenomics-and-finance/)
 

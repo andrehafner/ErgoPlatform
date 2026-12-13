@@ -1,11 +1,11 @@
 ---
-title: "Ergo’s AgeUSD Protocol: SigRSV and SigUSD"
+title: 'Ergo’s AgeUSD Protocol: SigRSV and SigUSD'
 date: 2021-07-30T16:11:27.752Z
 author: root7Z
 authorPhoto: /img/uploads/rootz-the-storyteller-4root7z.png
 blogPhoto: /img/uploads/ageusdsigusd.jpg
 tags:
-  - Building Ergo
+  - Ecosystem
 ---
 <!--StartFragment-->
 
@@ -17,7 +17,7 @@ SigUSD is backed by reserves and not by collateral debt positions. A reserve-bac
 
 
 
-AgeUSD has also endured an attack during the initial launch of SigUSD. A whale ([bearwhale saga](https://ergoplatform.org/en/blog/2021-05-13-bearwhale-saga/)) did not use the SigUSD interface but instead interacted directly with the contract. Most of the community was led to believe that the ERG price went up so they correspondingly minted large amounts of SigRSV. The reserve ratio then went over 2300% when the ERG price was facing volatility. By directly using contracts with script, BearWhale profited from sudden price changes at the expense of the initial SigRSV holders. This was because when users jumped in at the initial launch, the reserve ratio skyrocketed and created exit liquidity for the bearwhale. Since this attack, the contract has been redefined to work on a 400-800% reserve ratio.
+AgeUSD has also endured an attack during the initial launch of SigUSD. A whale ([bearwhale saga](https://ergoplatform.org/blog/2021-05-13-bearwhale-saga/)) did not use the SigUSD interface but instead interacted directly with the contract. Most of the community was led to believe that the ERG price went up so they correspondingly minted large amounts of SigRSV. The reserve ratio then went over 2300% when the ERG price was facing volatility. By directly using contracts with script, BearWhale profited from sudden price changes at the expense of the initial SigRSV holders. This was because when users jumped in at the initial launch, the reserve ratio skyrocketed and created exit liquidity for the bearwhale. Since this attack, the contract has been redefined to work on a 400-800% reserve ratio.
 
 
 

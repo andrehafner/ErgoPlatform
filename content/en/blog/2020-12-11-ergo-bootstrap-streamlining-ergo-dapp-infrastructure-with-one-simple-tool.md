@@ -5,7 +5,7 @@ author: Robert Kornacki
 authorPhoto: /img/uploads/robert_kornacki.jpg
 blogPhoto: /img/uploads/danielle-macinnes-iulgi9pwetu-unsplash.jpg
 tags:
-  - Building Ergo
+  - Tooling
 ---
 *The Ergo ecosystem is quickly growing with new design patterns, tools, dApps, and more every single month. This is an exciting point in time for developers to jump in and get started.*
 

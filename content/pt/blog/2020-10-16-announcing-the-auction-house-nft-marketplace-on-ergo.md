@@ -4,8 +4,6 @@ date: 2020-10-16T09:00:59.178Z
 author: Guy Brandon
 authorPhoto: /img/uploads/guy_brandon.jpg
 blogPhoto: /img/uploads/auctions.jpg
-tags:
-  - Construindo Ergo
 ---
 <!--StartFragment-->
 

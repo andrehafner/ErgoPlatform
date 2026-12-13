@@ -1,12 +1,11 @@
 ---
-title: ErgoDEX New UI Launch
+title: ErgoDEX lancia una nuova interfaccia utente
 date: 2021-11-09T22:35:43.121Z
 author: Ergo Foundation
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/ergodex-ui.png
 tags:
-  - Building Ergo
-  - Roadmap
+  - news
 ---
 <!--StartFragment-->
 

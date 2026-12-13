@@ -5,8 +5,7 @@ author: Ergo Foundation
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/ergohack2.jpg
 tags:
-  - Ergo Team
-  - Building Ergo
+  - Events
 ---
 <!--StartFragment-->
 

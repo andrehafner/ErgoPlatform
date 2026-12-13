@@ -5,8 +5,7 @@ author: Ergo Platform
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/news-blog-21.png
 tags:
-  - Building Ergo
-  - Partnerships
+  - Events
 ---
 > “When looking at the things Alex has done, and the team has done, and the community has done, they are logically consistent with what Bitcoin would have been, if it had been developed at a later date.”
 

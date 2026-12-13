@@ -1,11 +1,11 @@
 ---
-title: "SigUSD and SigRSV: A How-To Guide"
+title: 'SigUSD and SigRSV: A How-To Guide'
 date: 2021-09-22T13:08:31.455Z
 author: Ergo Platform
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/photo_2021-09-22_16-09-24.jpg
 tags:
-  - Building Ergo
+  - Guides
 ---
 <!--StartFragment-->
 
@@ -13,11 +13,11 @@ tags:
 
 As our Ergonaut community continues to grow, we are receiving so many great questions about the Ergo ecosystem. For those who are diving into crypto for the first time, it can be a daunting experience learning how wallets work and how they can interact with dApps (decentralized applications). We want to remove any uncertainty and offer simple guides so that users can be confident when navigating our dApps for the first time. As Ergo builds the future tools for a secure and efficient DeFi future, we aim to ensure these dApps are accessible to everyone.
 
-In a previous blog post, we covered [how to use Ergo Utils to mint NFT's and new tokens](https://ergoplatform.org/en/blog/2021-07-16-ergoutils-a-how-to-guide/). For this article, we will explore how users can interact with the first algorithmic crypto-backed stablecoin, SigUSD. The SigUSD token is based on the AgeUSD protocol and users can mint either SigUSD (pegged to the USD) or SigRSV (the reserve coin) - where both coins are backed by the ERG token.
+In a previous blog post, we covered [how to use Ergo Utils to mint NFT's and new tokens](https://ergoplatform.org/blog/2021-07-16-ergoutils-a-how-to-guide/). For this article, we will explore how users can interact with the first algorithmic crypto-backed stablecoin, SigUSD. The SigUSD token is based on the AgeUSD protocol and users can mint either SigUSD (pegged to the USD) or SigRSV (the reserve coin) - where both coins are backed by the ERG token.
 
-With SigUSD, you can send payments anywhere with a currency that is always pegged to the value of the United States Dollar. There is a 2.25% fee for minting protocol tokens, which goes to reserve (SigRSV) token holders. When the reserve ratios are below or above certain levels, the protocol will lock itself to protect and maintain the value of the peg and the reserve token holders. For a comprehensive overview of how the reserve ratios are set, please see our article: [Ergo’s AgeUSD Protocol: SigRSV and SigUSD](https://ergoplatform.org/en/blog/2021-07-30-ergos-ageusd-protocol-sigrsv-and-sigusd/). 
+With SigUSD, you can send payments anywhere with a currency that is always pegged to the value of the United States Dollar. There is a 2.25% fee for minting protocol tokens, which goes to reserve (SigRSV) token holders. When the reserve ratios are below or above certain levels, the protocol will lock itself to protect and maintain the value of the peg and the reserve token holders. For a comprehensive overview of how the reserve ratios are set, please see our article: [Ergo’s AgeUSD Protocol: SigRSV and SigUSD](https://ergoplatform.org/blog/2021-07-30-ergos-ageusd-protocol-sigrsv-and-sigusd/). 
 
-Because SigUSD and SigRSV are native tokens on the Ergo blockchain, they are easily stored in a user's Ergo wallet. There are several [wallets available for Ergo](https://ergoplatform.org/en/wallets/) but for the purposes of this demonstration we will be referencing the [Ergo Yoroi wallet](https://yoroi-wallet.com/#/). 
+Because SigUSD and SigRSV are native tokens on the Ergo blockchain, they are easily stored in a user's Ergo wallet. There are several [wallets available for Ergo](https://ergoplatform.org/get-erg/#Wallets/) but for the purposes of this demonstration we will be referencing the [Ergo Yoroi wallet](https://yoroi-wallet.com/#/). 
 
 Our first step is to access the SigUSD dApp via <https://sigmausd.io/#/>. Once there, you will be presented with the **Dashboard** as well as links to **Stablecoin**, **ReserveCoin** and **Set Wallet**.
 
@@ -84,7 +84,7 @@ We hope this guide has been helpful and we welcome any questions you may have! P
 **The most important aspect of risk is understanding the assumptions involved.**
 
 \
-**We do have a community tool for charting/understanding the history of SigUSD/SigRSV: [www.ergo.watch](http://www.ergo.watch/)**
+**We do have a community tool for charting/understanding the history of SigUSD/SigRSV: [http://www.ergo.watch/](http://www.ergo.watch/)**
 
 ### Basic Assumptions regarding SigRSV (current SigUSD use cases are not yet mainstream)
 

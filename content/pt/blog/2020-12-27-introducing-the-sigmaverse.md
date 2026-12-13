@@ -4,9 +4,6 @@ date: 2020-12-27T20:20:01.390Z
 author: Equipe Ergo
 authorPhoto: /img/uploads/logotype_black_circle.svg
 blogPhoto: /img/uploads/frame-1.png
-tags:
-  - Construindo Ergo
-  - Equipe Ergo
 ---
 *Seu portal para o universo de dApps em Ergo está se abrindo.*
 

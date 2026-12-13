@@ -1,12 +1,10 @@
 ---
-title: "Ergo & Blockchain: Escalabilidade e Adoção"
+title: 'Ergo & Blockchain: Escalabilidade e Adoção'
 date: 2022-01-18T17:48:31.980Z
 author: Plataforma Ergo
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/06_ergoblog_cover_01182022-1-.png
-tags:
-  - Construindo Ergo
----s
+---
 <!--StartFragment-->
 
 Neste episódio da série Ergo & Blockchain, veremos os vários aspectos de [escalabilidade](https://pt.wikipedia.org/wiki/Escalabilidade) e o por quê deles serem cruciais para adoção dascriptomoedas. Desde a introdução de contratos inteligentes em blockchains, a indústria tem testemunhado problemas relacionados ao crescimento exponencial do armazenamento, dos requisitos mínimos para um nó e do aumento de taxas de transação. Esses problemas tem criado barreiras de entrada para novas pessoas, frequentemente devido a altas taxas de transação. Há poucas opções para reduzir a congestão e aumentar taxa de transferência, seja através de atualizações de hardware e usando mais energia ou seja por tornar a infraestrutura fundamental mais eficiente.

@@ -1,12 +1,10 @@
 ---
-title: "尔格提取"
-date: 2019-07-03
-draft: false
-author: "Alex Chepurnoy"
-authorPhoto: "/img/authors/alex_chepurnoy.svg"
-blogPhoto: "/img/blog/withdrawal.jpg"
+title: 尔格提取
+date: 2019-07-03T00:00:00.000Z
+author: Alex Chepurnoy
+authorPhoto: /img/authors/alex_chepurnoy.svg
+blogPhoto: /img/blog/withdrawal.jpg
 ---
-
 ## 花掉挖矿报酬
 
 本文帮助矿工提取所挖到的资金。

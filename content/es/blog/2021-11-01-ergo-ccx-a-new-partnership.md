@@ -1,11 +1,9 @@
 ---
-title: "Ergo & CCX: Una nueva asociación"
+title: 'Ergo & CCX: Una nueva asociación'
 date: 2021-11-01T13:38:15.422Z
 author: Ergo Foundation (translated by Daniu, original version will always prevail)
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/ccx.png
-tags:
-  - Partnerships
 ---
 <!--StartFragment-->
 

@@ -4,9 +4,6 @@ date: 2022-02-09T15:10:56.295Z
 author: Plataforma Ergo
 authorPhoto: /img/uploads/symbol_bold__1080px__black.png
 blogPhoto: /img/uploads/04_ergoblog_cover_09022022-2-1-1-.png
-tags:
-  - Construindo Ergo
-  - Roadmap
 ---
 <!--StartFragment-->
 

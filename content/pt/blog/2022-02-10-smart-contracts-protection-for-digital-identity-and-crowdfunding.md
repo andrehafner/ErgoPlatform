@@ -1,11 +1,9 @@
 ---
-title: "Contratos Inteligentes: Proteção para Identidade Digital e Financiamento Colaborativo"
+title: 'Contratos Inteligentes: Proteção para Identidade Digital e Financiamento Colaborativo'
 date: 2022-02-10T18:22:15.745Z
 author: Plataforma Ergo
 authorPhoto: /img/uploads/symbol_bold__1080px__black.png
 blogPhoto: /img/uploads/05_ergoblog_cover_10022022-1-.png
-tags:
-  - Construindo Ergo
 ---
 <!--StartFragment-->
 

@@ -5,7 +5,7 @@ author: Curia Regis Crypto
 authorPhoto: /img/uploads/1_70ukrjwixwgrxoxbgdl3fq.jpeg
 blogPhoto: /img/uploads/ergomixnew.jpg
 tags:
-  - Building Ergo
+  - Privacy
 ---
 <!--StartFragment-->
 

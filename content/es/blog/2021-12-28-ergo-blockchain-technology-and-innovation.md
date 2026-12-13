@@ -1,11 +1,9 @@
 ---
-title: "Ergo y Blockchain: Tecnología e Innovación"
+title: 'Ergo y Blockchain: Tecnología e Innovación'
 date: 2021-12-28T20:47:56.308Z
 author: Ergo Platform (translated by Daniu, original version will always prevail)
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/tech-1-2-1-1-.png
-tags:
-  - Building Ergo
 ---
 <!--StartFragment-->
 
@@ -59,7 +57,7 @@ Bitcoin carece de un lenguaje completo de Turing y no emplea contratos inteligen
 
 Hoy, un desarrollador de Ethereum necesita poseer un nodo completo que contenga todos los datos de la red. [Estado actual de Ethereum](https://etherscan.io/chartsync/chaindefault) supera los 340 GB y aumenta a un ritmo enorme. Los desarrolladores encuentran soluciones alquilando computadoras virtuales de firmas como AWS o Google Cloud. A cambio, vemos que solo unos pocos nodos albergan todas las llamadas aplicaciones descentralizadas. La lógica de las cuentas de Ethereum es más limitada en la distribución del almacenamiento de back-end porque todos los nodos deben conocer toda la cadena de bloques. Por lo tanto, el problema del almacenamiento conduce continuamente a una cadena de bloques más cara para las personas.
 
-En Ergo, el diseño eUTXO presenta una forma única de superar los problemas de seguridad y escalabilidad en la capa de aplicación. Los usuarios de aplicaciones podrán poseer nodos ligeros para participar directamente en el gobierno de una aplicación. Al introducir nodos ligeros y clientes ligeros y crear clientes verdaderamente sin estado, los desarrolladores, mineros y usuarios pueden distribuir la red con [light-bootstrapping](https://medium.com/@ergoplatformes/nipopows-592093035ac6) y aumentar la colaboración en la plataforma. Para obtener más información sobre la lógica fuera de la cadena y el diseño de eUTXO, consulte este [artículo](https://ergoplatform.org/en/blog/2021-10-04-off-chain-logic-and-eutxo/).
+En Ergo, el diseño eUTXO presenta una forma única de superar los problemas de seguridad y escalabilidad en la capa de aplicación. Los usuarios de aplicaciones podrán poseer nodos ligeros para participar directamente en el gobierno de una aplicación. Al introducir nodos ligeros y clientes ligeros y crear clientes verdaderamente sin estado, los desarrolladores, mineros y usuarios pueden distribuir la red con [light-bootstrapping](https://medium.com/@ergoplatformes/nipopows-592093035ac6) y aumentar la colaboración en la plataforma. Para obtener más información sobre la lógica fuera de la cadena y el diseño de eUTXO, consulte este [artículo](https://ergoplatform.org/blog/2021-10-04-off-chain-logic-and-eutxo/).
 
 ### Privacidad opcional
 
@@ -76,7 +74,7 @@ Con privacidad opcional, el grado de privacidad en la cadena de bloques se puede
 Además de las capas de red y aplicación, también está la Capa 2, que incluye componentes tanto fuera de la cadena como dentro de la cadena, como cadenas laterales, canales estatales, canales de pago o canales privados, fragmentación, etc. El siguiente artículo Ergo & Blockchain: Escalabilidad y adopción, profundizará en las redes de capa 2.
 **Artículos previos**
 
-[Ergo & Blockchain: Cryptocurrency Sphere ,INGLÉS](https://ergoplatform.org/en/blog/2021-10-26-ergo-blockchain-cryptocurrency-sphere/)
+[Ergo & Blockchain: Cryptocurrency Sphere ,INGLÉS](https://ergoplatform.org/blog/2021-10-26-ergo-blockchain-cryptocurrency-sphere/)
 
 [Ergo & Blockchain: Tokenomics y Finanzas](https://ergoplatform.org/es/blog/2021-11-05-ergo-blockchain-tokenomics-and-finance/)
 

@@ -1,15 +1,12 @@
 ---
-title: "Press release: Ergo Foundation partners with Emurgo to research and
-  develop new DeFi solutions"
-date: 2020-06-09
+title: 'Press release: Ergo Foundation partners with Emurgo to research and develop new DeFi solutions'
+date: 2020-06-09T00:00:00.000Z
 author: Guy Brandon
 authorPhoto: /img/authors/guy_brandon.jpg
 blogPhoto: /img/blog/ergo_with_emurgo.png
 tags:
-  - Ergo Team
-  - Partnerships
+  - Announcements
 ---
-
 _The collaboration will encompass a range of objectives – including exploration of a decentralised stablecoin solution._
 
 [Ergo](https://ergoplatform.org/en/), the smart contracts platform designed by former IOHK engineers, and [Emurgo](https://emurgo.io/en), a global blockchain solutions firm and one of the founding entities of Cardano, have entered into a partnership with the aim of furthering the DeFi space with ambitious new research and technology.

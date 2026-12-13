@@ -1,11 +1,13 @@
 ---
-title: "How-to: Minting a Non-Fungible Token (NFT) on the Ergo Blockchain"
+title: 'How-to: Minting a Non-Fungible Token (NFT) on the Ergo Blockchain'
 date: 2022-03-08T20:11:17.629Z
-author: "Ergo Platform "
+author: Ergo Platform
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/01_ergoblog_cover_08032022.png
 tags:
-  - Building Ergo
+  - Basics
+  - NFTs
+  - Tutorials
 ---
 ## What is an NFT?
 

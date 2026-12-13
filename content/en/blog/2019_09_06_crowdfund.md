@@ -1,12 +1,12 @@
 ---
-title: "Ergo and crowdfunding"
-date: 2019-09-06
-draft: false
-author: "Robert Wolf"
-authorPhoto: "/img/authors/robert_wolf.jpg"
-blogPhoto: "/img/blog/crowdfund.jpg"
+title: Ergo and crowdfunding
+date: 2019-09-06T00:00:00.000Z
+author: Robert Wolf
+authorPhoto: /img/authors/robert_wolf.jpg
+blogPhoto: /img/blog/crowdfund.jpg
+tags:
+  - Explaining Ergo
 ---
-
 ## What is Crowdfunding?
 
 Crowdfunding is a way of raising capital through the collective efforts of individuals. The campaigns are mostly started via the world wide web and allow projects and businesses to be funded by raising small amounts of money from a large number of people.
@@ -15,7 +15,7 @@ Crowdfunding has a lot of benefits: a wide reach, efficiency, and marketing aspe
 
 ## Introducing Crowdfunding on Ergo
 
-A few days ago, on August 28th, core developer [Kushti](https://www.ergoforum.org/u/kushti) stated on the (Ergo forum)[www.ergoforum.org] that he managed to successfully write and implement code that allows users to start a crowdfunding campaign on top of the Ergo blockchain (as mentioned in the [whitepaper page 6](https://ergoplatform.org/docs/ErgoScript.pdf). This code even works with the current wallet API. [Here](https://ergoplatform.org/en/blog/2019_06_04_wallet-documentation/) is a quick guide on how to set up the wallet.
+A few days ago, on August 28th, core developer [Kushti](https://www.ergoforum.org/u/kushti) stated on the (Ergo forum)[www.ergoforum.org] that he managed to successfully write and implement code that allows users to start a crowdfunding campaign on top of the Ergo blockchain (as mentioned in the [whitepaper page 6](https://ergoplatform.org/docs/ErgoScript.pdf). This code even works with the current wallet API. [Here](https://ergoplatform.org/blog/2019_06_04_wallet-documentation/) is a quick guide on how to set up the wallet.
 In this article, you will learn how to do exactly that: crowdfunding on top of Ergo! It also takes you through the proposal of the first campaign ever, which is to fund the [post-EIP1](https://github.com/ergoplatform/eips/blob/master/eip-0001.md) crowdfunding script development.
 If you want to go into all the details, please read the following section, “The Script”. Otherwise, you can simply skip to reading the “How To Donate”, "How To Collect Donations", and “Crowdfunding Project Proposal” sections below that.
 

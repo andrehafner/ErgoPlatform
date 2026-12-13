@@ -1,12 +1,9 @@
 ---
-title: "Projetos Comunitários em Ergo: Datas Importantes"
+title: 'Projetos Comunitários em Ergo: Datas Importantes'
 date: 2022-01-11T20:32:55.489Z
 author: Plataforma Ergo
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/04b_ergoblog_cover_01112021-1-.png
-tags:
-  - Construindo Ergo
-  - Equipe Ergo
 ---
 <!--StartFragment-->
 

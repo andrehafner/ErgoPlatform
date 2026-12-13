@@ -1,11 +1,9 @@
 ---
-title: "Minería en Ergo: Herramientas de descentralización"
+title: 'Minería en Ergo: Herramientas de descentralización'
 date: 2021-12-23T17:20:48.055Z
 author: Ergo Platform (translated by Daniu, original version will always prevail)
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/mining_ergo_tools_of_decentralization.png
-tags:
-  - Building Ergo
 ---
 <!--StartFragment-->
 
@@ -47,7 +45,7 @@ Esta fue una idea de ErgoHack I que se convirtió en un proyecto durante ErgoHac
 
 4. **AMM Bots**
 
-El modelo fuera de cadena de ErgoDEX dio lugar a algunos debates sobre la descentralización de la aplicación. Como Armeanio [explico aquí](https://ergoplatform.org/en/blog/2021-10-04-off-chain-logic-and-eutxo/), los bots distribuidos fuera de la cadena resolverán el problema de los nodos centralizados para ErgoDEX. Cuando las personas tienen incentivos (como tarifas de ejecución de DEX) para ejecutar los bots de AMM, se espera un mayor número de usuarios que ejecutan el back-end de ErgoDEX. Se puede aplicar un diseño similar a otras aplicaciones DeFi en Ergo.
+El modelo fuera de cadena de ErgoDEX dio lugar a algunos debates sobre la descentralización de la aplicación. Como Armeanio [explico aquí](https://ergoplatform.org/blog/2021-10-04-off-chain-logic-and-eutxo/), los bots distribuidos fuera de la cadena resolverán el problema de los nodos centralizados para ErgoDEX. Cuando las personas tienen incentivos (como tarifas de ejecución de DEX) para ejecutar los bots de AMM, se espera un mayor número de usuarios que ejecutan el back-end de ErgoDEX. Se puede aplicar un diseño similar a otras aplicaciones DeFi en Ergo.
 
 
 
@@ -59,7 +57,7 @@ ErgoMixer es el PRIMER mezclador no interactivo y sin custodia en la cadena de b
 
 6. **Tarifas de almacenamiento**
 
-Este componente se explica en [Cryptocurrency Fees: A Solution to Unreasonable State Growth](https://ergoplatform.org/en/blog/2021-07-09-cryptocurrency-fees-a-solution-to-unreasonable-state-growth/). En resumen, es útil para eliminar el problema de las monedas perdidas y los contratos inteligentes no utilizados que consumen espacio en la cadena de bloques. El componente de alquiler de almacenamiento se incluye en el bloque de génesis para mantener el protocolo de minería en el futuro cuando las recompensas del bloque comiencen a disminuir. Al emplear este componente, las direcciones no utilizadas pagarán una tarifa de almacenamiento de alrededor de 0,13 ERG por caja UTXO cada cuatro años. Esta característica permite la reintegración de ERG en circulación mientras reduce la saturación de la red por bytes de datos no utilizados. A través de este proceso, los mineros podrán extraer tanto las tarifas de transacción como las tarifas de almacenamiento cuando las recompensas de bloque de la emisión caigan a cero.
+Este componente se explica en [Cryptocurrency Fees: A Solution to Unreasonable State Growth](https://ergoplatform.org/blog/2021-07-09-cryptocurrency-fees-a-solution-to-unreasonable-state-growth/). En resumen, es útil para eliminar el problema de las monedas perdidas y los contratos inteligentes no utilizados que consumen espacio en la cadena de bloques. El componente de alquiler de almacenamiento se incluye en el bloque de génesis para mantener el protocolo de minería en el futuro cuando las recompensas del bloque comiencen a disminuir. Al emplear este componente, las direcciones no utilizadas pagarán una tarifa de almacenamiento de alrededor de 0,13 ERG por caja UTXO cada cuatro años. Esta característica permite la reintegración de ERG en circulación mientras reduce la saturación de la red por bytes de datos no utilizados. A través de este proceso, los mineros podrán extraer tanto las tarifas de transacción como las tarifas de almacenamiento cuando las recompensas de bloque de la emisión caigan a cero.
 
 
 

@@ -5,7 +5,8 @@ author: Ergo Platform
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/taproot.png
 tags:
-  - Building Ergo
+  - Explaining Ergo
+  - Privacy
 ---
 <!--StartFragment-->
 
@@ -13,7 +14,7 @@ The recent Bitcoin [Taproot Upgrade](https://www.research.arcane.no/blog/what-is
 
 
 
-Ergo has also based its design on [Sigma Protocols](https://ergoplatform.org/en/blog/2020_03_16_ergo_sigma/), otherwise known as Generalized Schnorr Proofs. Ergo launched with scalability and privacy designs like NIPoPoWs that were similarly envisioned for Bitcoin. Additionally, Ergo leverages the power of the extended UTXO model and the longstanding security of Proof of Work.
+Ergo has also based its design on [Sigma Protocols](https://ergoplatform.org/blog/2020_03_16_ergo_sigma/), otherwise known as Generalized Schnorr Proofs. Ergo launched with scalability and privacy designs like NIPoPoWs that were similarly envisioned for Bitcoin. Additionally, Ergo leverages the power of the extended UTXO model and the longstanding security of Proof of Work.
 
 
 

@@ -1,11 +1,11 @@
 ---
-title: "Storing Crypto on Ergo: Nautilus Wallet"
+title: 'Storing Crypto on Ergo: Nautilus Wallet'
 date: 2022-03-10T21:58:50.384Z
 author: Ergo Platform
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/news-blog-45-1-.png
 tags:
-  - Building Ergo
+  - Tooling
 ---
 In the last month, there has been a significant increase in the infrastructure of Ergo’s ecosystem. Until recently, users were limited in their choice of wallets, but now Ergonauts have several options for storing their ERG, native tokens, and NFTs. Over the next couple of weeks, we will offer how-to guides for each of these new wallets so that all users, new and existing, can feel comfortable and confident navigating the various Ergo wallets.
 

@@ -1,12 +1,13 @@
 ---
-title: "Building Ergo: Sigma protocols"
-date: 2020-03-16
-author: "Ergo Team"
-authorPhoto: "/img/logotype_black_circle.svg"
-blogPhoto: "/img/blog/ergo_sigma.jpg"
-tags: ['Building Ergo', 'Ergo Team']
+title: 'Building Ergo: Sigma protocols'
+date: 2020-03-16T00:00:00.000Z
+author: Ergo Team
+authorPhoto: /img/logotype_black_circle.svg
+blogPhoto: /img/blog/ergo_sigma.jpg
+tags:
+  - Explaining Ergo
+  - Privacy
 ---
-
 _Ergo’s smart contracts and DeFi functionality are built on Sigma protocols – a powerful, flexible class of zero-knowledge proofs. Find out more about why they’re so important, and how they put Ergo head and shoulders above the competition._
 
 Cryptography is a fascinating area, and one of the most exciting and intriguing concepts it offers are zero-knowledge proofs. In simple terms, a zero-knowledge proof allows someone to prove they know the solution to a problem without actually revealing the solution itself.

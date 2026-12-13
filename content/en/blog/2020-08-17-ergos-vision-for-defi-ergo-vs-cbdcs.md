@@ -1,11 +1,12 @@
 ---
-title: "Ergo’s Vision for DeFi: Ergo vs CBDCs"
+title: 'Ergo’s Vision for DeFi: Ergo vs CBDCs'
 date: 2020-08-17T18:44:26.992Z
 author: Guy Brandon
 authorPhoto: /img/uploads/guy_brandon.jpg
 blogPhoto: /img/uploads/hussain-badshah-iggwojk97ky-unsplash.jpg
 tags:
-  - Building Ergo
+  - Basics
+  - Explaining Ergo
 ---
 <!--StartFragment-->
 

@@ -1,11 +1,9 @@
 ---
-title: "Summit de Ergo : Evento para la privacidad"
+title: 'Summit de Ergo : Evento para la privacidad'
 date: 2022-02-05T21:18:22.237Z
 author: Ergo Foundation (translated by Daniu, original version will always prevail)
 authorPhoto: /img/uploads/spanish_logo.jpg
 blogPhoto: /img/uploads/03_ergoblog_cover_04022022-1-.png
-tags:
-  - Building Ergo
 ---
 <!--StartFragment-->
 

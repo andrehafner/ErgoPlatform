@@ -1,11 +1,9 @@
 ---
-title: "LETS: vamos começar a discussão"
+title: 'LETS: vamos começar a discussão'
 date: 2021-07-01T08:17:31.518Z
 author: Glasgow
 authorPhoto: /img/uploads/screenshot-2021-07-01-at-09.18.39.png
 blogPhoto: /img/uploads/lets_cover.png
-tags:
-  - Construindo Ergo
 ---
 Um Sistema de Negociação de Câmbio Local --- ‘LETS’ na sigla em Inglês --- facilita a negociação entre membros ao prover uma moeda local e um diretório de ofertas e necessidades. LETS permite que pessoas criem valor dentro das suas comunidades e fazer escambo coletivamente - trocando suas habilidades e serviços por habilidades e serviços que eles teriam que pagar pra obter. 
 

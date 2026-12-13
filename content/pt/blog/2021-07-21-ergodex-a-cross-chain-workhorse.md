@@ -1,11 +1,9 @@
 ---
-title: "ErgoDEX: Um cavalo de carga entre blockchains"
+title: 'ErgoDEX: Um cavalo de carga entre blockchains'
 date: 2021-07-21T15:46:55.851Z
 author: Plataforma Ergo
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/ergodex.jpg
-tags:
-  - Construindo Ergo
 ---
 <!--StartFragment-->
 

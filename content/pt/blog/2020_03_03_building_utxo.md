@@ -1,12 +1,10 @@
 ---
-title: "Construindo Ergo: UTXO vs. Modelo de Contas"
-date: 2020-03-03
-author: "Equipe Ergo"
-authorPhoto: "/img/logotype_black_circle.svg"
-blogPhoto: "/img/blog/building_ergo.jpg"
-tags: ['Construindo Ergo', 'Equipe Ergo']
+title: 'Construindo Ergo: UTXO vs. Modelo de Contas'
+date: 2020-03-03T00:00:00.000Z
+author: Equipe Ergo
+authorPhoto: /img/logotype_black_circle.svg
+blogPhoto: /img/blog/building_ergo.jpg
 ---
-
 Ergo seleciona as funcionalidades mais seguras e bem-estabelecidas de Bitcoin e implementa novas funcionalidades criptográficas avançadas sobre esta sólida fundação. Esta série de artigos explora as escolhas que temos feito ao criar Ergo, com o primeiro artigo detalhando as vantagens do modelo UTXO.
 
 Quando estamos lidando com valores financeiros, não podemos nos dar ao luxo de correr riscos. Toda decisão de arquitetura de software em uma plataforma de criptomoedas tem consequências. Enquanto existem diferentes formas de resolver um mesmo problema, algumas soluções são melhor testadas e mais confiáveis que outras.

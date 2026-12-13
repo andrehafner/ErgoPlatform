@@ -5,8 +5,7 @@ author: Ergo Foundation
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/good-whale-cover-1-.png
 tags:
-  - Ergo Team
-  - Building Ergo
+  - Community
 ---
 <!--StartFragment-->
 
@@ -18,7 +17,7 @@ Good whale’s fund is mostly interested in the following topics:
 
 * developing a standard for NiPoPoW-based certificates for NFTs 
 * developing contracts and UI for Ergo Name System (alternative for Namecoin, Handshake, Ethereum Name Service)
-* developing applications on top of ErgoDEX, such as DexyUSD [Dexy USD - Simplest Stablecoin Design](https://www.ergoforum.org/t/dexy-usd-simplest-stablecoin-design/1430), token sales with buyback guarantees [New Ergo Smart DEX Orders with buyback guarantees | Ergo](https://ergoplatform.org/en/blog/2020-12-02-new-ergo-smart-dex-orders-with-buyback-guarantees/) etc
+* developing applications on top of ErgoDEX, such as DexyUSD [Dexy USD - Simplest Stablecoin Design](https://www.ergoforum.org/t/dexy-usd-simplest-stablecoin-design/1430), token sales with buyback guarantees [New Ergo Smart DEX Orders with buyback guarantees | Ergo](https://ergoplatform.org/blog/2020-12-02-new-ergo-smart-dex-orders-with-buyback-guarantees/) etc
 * developing standard DeFi stack: lending applications, financial instruments (futures, options), etc
 * [Mixicles](https://research.chain.link/mixicles.pdf) and other private DeFi applications
 * Mutual credit systems, targeted microloans, savings cooperatives and other community-powering DeFi

@@ -1,11 +1,10 @@
 ---
-title: "Introdução a moedas estáveis (stablecoins)"
-date: 2020-05-05
-author: "Guy Brandon"
-authorPhoto: "/img/authors/guy_brandon.jpg"
-blogPhoto: "/img/blog/stablecoin.jpg"
+title: Introdução a moedas estáveis (stablecoins)
+date: 2020-05-05T00:00:00.000Z
+author: Guy Brandon
+authorPhoto: /img/authors/guy_brandon.jpg
+blogPhoto: /img/blog/stablecoin.jpg
 ---
-
 *Stablecoins são um grande caso de uso para DeFi, mas elas existem vários formatos diferentes. O espaço de stablecoins ainda é relativamente jovem e carente – mas isto está mudando rapidamente.*
 
 Moedas estáveis, comumente chamadas de *stablecoins* (seu nome em inglês), são um dos mais importantes e populares produtos DeFi, permitindo que usuários façam [operações de hedge](https://pt.wikipedia.org/wiki/Cobertura_(finan%C3%A7as)) e armazenem valor em uma blockchain sem ter que usar corretoras ou outros provedores centralizados.
@@ -36,4 +35,4 @@ Enquanto isso, a Dai, como a principal stablecoin algorítmica, tem historicamen
 
 E assim, as stablecoins existentes abordam o problema de uma ou mais formas para manter o token com câmbio fixo com relação ao dólar. A forma mais simples, mas também a mais centralizada, é colateralizar o token com dólares reais. Pode-se também garantir o token com cripto, contanto que haja garantia suficiente para cobrir os tokens emitidos na eventualidade de alta volatilidade de mercado. Stablecoins algorítmicas usam sequências de preços e política monetária descentralizada para tornar mais ou menos atrativo a compra ou venda dos tokens, ajudando a garantir que o preço orbite em torno de U$1.
 
-Toda abordagem tem suas vantagens e desvantagens. Ergo anunciará suas próprias implementações nas próximas semanas e explicará o porquê de seus desenvolvedores estarem abordando esse problema do jeito que estão. 
+Toda abordagem tem suas vantagens e desvantagens. Ergo anunciará suas próprias implementações nas próximas semanas e explicará o porquê de seus desenvolvedores estarem abordando esse problema do jeito que estão.

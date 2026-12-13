@@ -1,12 +1,10 @@
 ---
-title: "尔格地址"
-date: 2019-07-24
-draft: false
-author: "Robert Wolf"
-authorPhoto: "/img/authors/robert_wolf.jpg"
-blogPhoto: "/img/blog/address.jpg"
+title: 尔格地址
+date: 2019-07-24T00:00:00.000Z
+author: Robert Wolf
+authorPhoto: /img/authors/robert_wolf.jpg
+blogPhoto: /img/blog/address.jpg
 ---
-
 在今天的文章中，我们的将对尔格地址的格式化一窥究竟。除此之外，我们将说明他们具体的具体工作原理，以及什么使其优于其他类型的区块链地址。
 
 让我们从头说起。

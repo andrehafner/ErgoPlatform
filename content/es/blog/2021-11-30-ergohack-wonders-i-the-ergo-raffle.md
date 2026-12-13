@@ -1,11 +1,9 @@
 ---
-title: "Maravillas de la ErgoHack: El Ergo Raffle"
+title: 'Maravillas de la ErgoHack: El Ergo Raffle'
 date: 2021-11-30T19:27:36.146Z
 author: Ergo Foundation (translated by Daniu, original version will always prevail)
 authorPhoto: /img/uploads/logo.png
 blogPhoto: /img/uploads/ergohack_wonders_the_ergo_raffle113021.png
-tags:
-  - Building Ergo
 ---
 <!--StartFragment-->
 Uno de los mejores aspectos de Ergo es la comunidad, conocida en las redes sociales por su espíritu acogedor, amabilidad y muy alta concentración de miembros conocedores de la tecnología. El evento que une a esta comunidad como pocas otras cosas es el hackathon de Ergo: ErgoHack.

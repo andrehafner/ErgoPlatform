@@ -5,7 +5,8 @@ author: Glasgow
 authorPhoto: /img/uploads/screenshot-2021-07-01-at-09.18.39.png
 blogPhoto: /img/uploads/lets_cover.png
 tags:
-  - Building Ergo
+  - Ecosystem
+  - Announcements
 ---
 A local exchange trading system --- or ‘LETS’ for short --- facilitates exchange between members by providing a local currency and a directory of offers and needs. LETS allows people to create value within their community, and barter collectively - exchanging their skills and services in return for skills and services they would have otherwise paid for. 
 
@@ -23,4 +24,4 @@ The need to reform the global financial system has been evident since the last c
 
 Cryptocurrency should provide tools to enrich ordinary people. Their small businesses providing no much above making ends meet, not depersonalized big financial capital. This is what inspired me. This is my dream.
 
-* [The Ergo Manifesto](https://ergoplatform.org/en/blog/2021-04-26-the-ergo-manifesto/)
+* [The Ergo Manifesto](https://ergoplatform.org/blog/2021-04-26-the-ergo-manifesto/)

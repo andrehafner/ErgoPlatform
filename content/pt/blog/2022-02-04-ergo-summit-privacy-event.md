@@ -1,12 +1,9 @@
 ---
-title: "Reunião de Cúpula Ergo: Evento de Privacidade"
+title: 'Reunião de Cúpula Ergo: Evento de Privacidade'
 date: 2022-02-04T15:15:08.257Z
 author: Fundação Ergo
 authorPhoto: /img/uploads/logo.png
 blogPhoto: /img/uploads/03_ergoblog_cover_04022022-1-.png
-tags:
-  - Equipe Ergo
-  - Parcerias
 ---
 <!--StartFragment-->
 

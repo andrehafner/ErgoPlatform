@@ -1,11 +1,11 @@
 ---
-title: "Ergo & Blockchain: Scalability and Adoption"
+title: 'Ergo & Blockchain: Scalability and Adoption'
 date: 2022-01-18T17:48:31.980Z
 author: Ergo Platform
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/scalability.png
 tags:
-  - Building Ergo
+  - Explaining Ergo
 ---
 <!--StartFragment-->
 
@@ -49,12 +49,12 @@ Layer 2 scaling solutions are smart contracts that facilitate blockchain transfe
 
   **Previous Articles:**
 
-[Ergo & Blockchain: Cryptocurrency Sphere](https://ergoplatform.org/en/blog/2021-10-26-ergo-blockchain-cryptocurrency-sphere/)
+[Ergo & Blockchain: Cryptocurrency Sphere](https://ergoplatform.org/blog/2021-10-26-ergo-blockchain-cryptocurrency-sphere/)
 
-[Ergo & Blockchain: Tokenomics and Finance](https://ergoplatform.org/en/blog/2021-11-05-ergo-blockchain-tokenomics-and-finance/)
+[Ergo & Blockchain: Tokenomics and Finance](https://ergoplatform.org/blog/2021-11-05-ergo-blockchain-tokenomics-and-finance/)
 
-[Ergo & Blockchain: Privacy and Security](https://ergoplatform.org/en/blog/2021-12-02-ergo-blockchain-privacy-and-security/)
+[Ergo & Blockchain: Privacy and Security](https://ergoplatform.org/blog/2021-12-02-ergo-blockchain-privacy-and-security/)
 
-[Ergo & Blockchain: Technology and Innovation](https://ergoplatform.org/en/blog/2021-12-28-ergo-blockchain-technology-and-innovation/) 
+[Ergo & Blockchain: Technology and Innovation](https://ergoplatform.org/blog/2021-12-28-ergo-blockchain-technology-and-innovation/) 
 
 <!--EndFragment-->

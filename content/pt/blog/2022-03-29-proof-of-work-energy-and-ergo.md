@@ -1,11 +1,9 @@
 ---
 title: Prova de Trabalho, Energia e Ergo
 date: 2022-03-29T15:53:03.342Z
-author: "Plataforma Ergo"
+author: Plataforma Ergo
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/news-blog-50.png
-tags:
-  - Construindo Ergo
 ---
 ## Introdução
 

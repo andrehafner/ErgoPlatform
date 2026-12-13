@@ -1,12 +1,11 @@
 ---
-title: " 2021: The Next Battlegrounds for DeFi"
+title: '2021: The Next Battlegrounds for DeFi'
 date: 2020-12-18T10:20:58.222Z
 author: Ergo Team
 authorPhoto: /img/uploads/logotype_black_circle.svg
 blogPhoto: /img/uploads/webp.net-compress-image-1-.jpg
 tags:
-  - Ergo Team
-  - Roadmap
+  - Basics
 ---
 *The challenge for Ergo and all DeFi platforms over the next year is to work towards the complete set of features that will enable DeFi to take on the conventional financial sector: decentralised atomic composability at scale with opt-in auditable privacy.*
 
@@ -31,7 +30,7 @@ Decentralisation is not a binary matter (i.e. a project is either centralised or
 * Are there smart contract risks or potential single points of failure?
 * For individual dApps, do developers hold any critical private keys?
 
-Problems relating to all of these have been seen in the crypto world. Security for DeFi is only possible when all of these issues, and other other sources of centralisation, are eliminated. The challenge for DeFi is to ensure it is moving in the right direction. Ergo is actively working to [address issues of centralisation in all of these areas](https://ergoplatform.org/en/blog/2020-09-17-defi-finance-but-not-always-decentralised/).
+Problems relating to all of these have been seen in the crypto world. Security for DeFi is only possible when all of these issues, and other other sources of centralisation, are eliminated. The challenge for DeFi is to ensure it is moving in the right direction. Ergo is actively working to [address issues of centralisation in all of these areas](https://ergoplatform.org/blog/2020-09-17-defi-finance-but-not-always-decentralised/).
 
 ## Atomic composability, at scale
 
@@ -39,7 +38,7 @@ A second significant hurdle to overcome is scaling. Conventional blockchain plat
 
 There is another issue to factor in: composability. DeFi is so powerful because open-source dApps can be reused, modified and plugged into existing dApps to access existing functionality and network effect – adding value to the ecosystem as a whole. Certain applications, including those that use flash loans or involve instant arbitrage, require atomic composability: the property whereby all relevant transactions are executed successfully, or else none are. Certain scaling solutions – including some forms of sharding and L2 platforms – can introduce friction and complexity, meaning that atomic composability does not work reliably or at all.
 
-The challenge for blockchain is not just to scale, but to maintain atomic composability at scale. Ergo is not currently seeking to scale by implementing untested technologies for now. Instead, it aims to use the ‘headroom’ that is still available for conventional blockchain platforms by using resources more intelligently. Solutions include [NiPoPoWs](https://ergoplatform.org/en/blog/2020_05_1_spv_security/) and [storage rent](https://ergoplatform.org/en/blog/2020_04_21_ergo_positioning/), as well as featuring an open governance process that avoids the need for contentious hardforks to upgrade the network.
+The challenge for blockchain is not just to scale, but to maintain atomic composability at scale. Ergo is not currently seeking to scale by implementing untested technologies for now. Instead, it aims to use the ‘headroom’ that is still available for conventional blockchain platforms by using resources more intelligently. Solutions include [NiPoPoWs](https://ergoplatform.org/blog/2020_05_1_spv_security/) and [storage rent](https://ergoplatform.org/blog/2020_04_21_ergo_positioning/), as well as featuring an open governance process that avoids the need for contentious hardforks to upgrade the network.
 
 ## Auditable, compliant privacy
 

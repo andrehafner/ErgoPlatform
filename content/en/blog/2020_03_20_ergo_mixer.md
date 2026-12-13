@@ -1,12 +1,13 @@
 ---
-title: "Introducing Σ3 – ErgoMixer"
-date: 2020-03-16
-author: "Ergo Team"
-authorPhoto: "/img/logotype_black_circle.svg"
-blogPhoto: "/img/blog/ergo_mixer.jpg"
-tags: ["Ergo Team"]
+title: Introducing Σ3 – ErgoMixer
+date: 2020-03-16T00:00:00.000Z
+author: Ergo Team
+authorPhoto: /img/logotype_black_circle.svg
+blogPhoto: /img/blog/ergo_mixer.jpg
+tags:
+  - Announcements
+  - Privacy
 ---
-
 _The project uses Ergo’s Sigma protocols to enable efficient, trustless mixing of funds, enabling a high degree of privacy while ensuring security is not compromised._
 
 _ErgoMixer command-line demo tool along with detailed technical description can be found at https://github.com/anon92048/ergo-mixer-demo ._

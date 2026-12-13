@@ -1,12 +1,9 @@
 ---
-title: "Ecosistema de ergo: soluciones escalables"
+title: 'Ecosistema de ergo: soluciones escalables'
 date: 2021-10-29T13:47:53.833Z
 author: Ergo Foundation (translated by Daniu)
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/ergoscale.jpg
-tags:
-  - Building Ergo
-  - Roadmap
 ---
 <!--StartFragment-->
 
@@ -14,7 +11,7 @@ El factor de la escalabilidad en el diseño de Ergo ha sido una alta prioridad d
 
 
 
-Inicialmente, la Capa 0 es la capa de referencia donde se conectan los nodos. Esta es la capa de infraestructura de igual a igual. Ergo Node Client ha mejorado mucho desde la v4.0.8 y todavía tiene 20 veces más espacio para desarrollarse. [Bootstrapping ligeros](https://ergoplatform.org/en/blog/2021-07-19-mining-in-logarithmic-space-nipopow-power-and-ergo/) utilizando NIPoPoWs también está previsto integrarse a través de un Velvet soft-fork.
+Inicialmente, la Capa 0 es la capa de referencia donde se conectan los nodos. Esta es la capa de infraestructura de igual a igual. Ergo Node Client ha mejorado mucho desde la v4.0.8 y todavía tiene 20 veces más espacio para desarrollarse. [Bootstrapping ligeros](https://ergoplatform.org/blog/2021-07-19-mining-in-logarithmic-space-nipopow-power-and-ergo/) utilizando NIPoPoWs también está previsto integrarse a través de un Velvet soft-fork.
 
 
 
@@ -29,7 +26,7 @@ Al final, existen soluciones de escalado de capa 2 que se refieren a soluciones 
 Los clientes sin estado permiten que tanto las billeteras ligeras como los mineros ligeros se ejecuten con seguridad de nodo completa. La implementación de NIPoPoW a través de las bifurcaciones suaves Velvet permitirá cadenas laterales infinitas en la parte superior de Ergo.
 
 
-Ergo utiliza "[Storage rent](https://ergoplatform.org/en/blog/2021-07-09-cryptocurrency-fees-a-solution-to-unreasonable-state-growth/)" para evitar el spam y la recirculación bytes de datos no utilizados, conocidos como polvo. La tarifa de premio por almacenamiento ayuda a limpiar la contaminación de la red y anima a los usuarios a ser más activos.
+Ergo utiliza "[Storage rent](https://ergoplatform.org/blog/2021-07-09-cryptocurrency-fees-a-solution-to-unreasonable-state-growth/)" para evitar el spam y la recirculación bytes de datos no utilizados, conocidos como polvo. La tarifa de premio por almacenamiento ayuda a limpiar la contaminación de la red y anima a los usuarios a ser más activos.
 
 
 

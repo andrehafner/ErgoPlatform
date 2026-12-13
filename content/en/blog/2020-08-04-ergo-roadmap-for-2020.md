@@ -5,19 +5,19 @@ author: Guy Brandon
 authorPhoto: /img/uploads/guy_brandon.jpg
 blogPhoto: /img/uploads/delfi-de-la-rua-vfzfavuzmfc-unsplash.jpg
 tags:
-  - Roadmap
+  - Events
 ---
 <!--StartFragment-->
 
 *Future dates at time of publication are subject to change*
 
-**March 2020:** Command-line version of decentralised trustless mixer, [ErgoMixer](https://ergoplatform.org/en/blog/2020_03_20_ergo_mixer/), launched
+**March 2020:** Command-line version of decentralised trustless mixer, [ErgoMixer](https://ergoplatform.org/blog/2020_03_20_ergo_mixer/), launched
 
 **April 2020:** Command-line version of [decentralised exchange](https://github.com/ergoplatform/ergo-dex/)
 
 **April 2020:** ErgoMixer with Web interface (simple PoC)
 
-**June 2020:** Ergo and Emurgo announce [joint research partnership](https://ergoplatform.org/en/blog/2020_06_09_press_release/), including integration of Ergo into Emurgo’s flagship Yoroi wallet
+**June 2020:** Ergo and Emurgo announce [joint research partnership](https://ergoplatform.org/blog/2020_06_09_press_release/), including integration of Ergo into Emurgo’s flagship Yoroi wallet
 
 **June 2020:** ErgoMixer with GUI
 

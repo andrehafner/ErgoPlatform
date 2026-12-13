@@ -1,12 +1,10 @@
 ---
-title: "Construindo Ergo: Protocolos Sigma"
-date: 2020-03-16
-author: "Equipe Ergo"
-authorPhoto: "/img/logotype_black_circle.svg"
-blogPhoto: "/img/blog/ergo_sigma.jpg"
-tags: ['Construindo Ergo', 'Equipe Ergo']
+title: 'Construindo Ergo: Protocolos Sigma'
+date: 2020-03-16T00:00:00.000Z
+author: Equipe Ergo
+authorPhoto: /img/logotype_black_circle.svg
+blogPhoto: /img/blog/ergo_sigma.jpg
 ---
-
 _Contratos inteligentes em Ergo e funcionalidades DeFi são construídas com Protocolos Sigma – uma classe poderosa e flexível de provas de conhecimento-zero. Descubra mais sobre o por quê de sua importância, e como eles colocam Ergo na frente dos competidores._
 
 Criptografia é uma área fascinante, e um de seus conceitos mais intrigantes e excitantes é conhecido como provas de conhecimento-zero. Em termos simples, uma prova de conhecimento-zero permite que alguém prove que sabe a solução de um problema sem que se revele a solução em si.

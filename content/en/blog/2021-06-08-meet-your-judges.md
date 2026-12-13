@@ -5,7 +5,7 @@ author: Ergo Foundation
 authorPhoto: /img/uploads/logotype_black_circle.svg
 blogPhoto: /img/uploads/2021-06-04-17.01.28.jpg
 tags:
-  - Building Ergo
+  - Events
 ---
 <!--StartFragment-->
 

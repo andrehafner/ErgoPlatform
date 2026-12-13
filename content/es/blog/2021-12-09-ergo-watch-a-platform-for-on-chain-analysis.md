@@ -1,11 +1,9 @@
 ---
-title: "Ergo Watch: Una plataforma para el análisis On-Chain"
+title: 'Ergo Watch: Una plataforma para el análisis On-Chain'
 date: 2021-12-09T16:02:39.774Z
 author: Ergo Foundation (translated by Daniu, original version will always prevail)
 authorPhoto: /img/uploads/logo.png
 blogPhoto: /img/uploads/ergowatch.png
-tags:
-  - Building Ergo
 ---
 <!--StartFragment-->
 

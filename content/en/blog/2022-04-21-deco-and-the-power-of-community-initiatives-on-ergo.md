@@ -5,7 +5,7 @@ author: Ergo Platform
 authorPhoto: /img/uploads/1762.png
 blogPhoto: /img/uploads/news-blog-10-1-.png
 tags:
-  - Building Ergo
+  - Community
 ---
 ErgoRaffle, an incentivized crowdfunding platform, had the Ergo community buzzing long before it ever even launched. Winning first place at the inaugural ErgoHack (June 2021), it was apparent that this elegant protocol was set to bring “[novel solutions not seen before in the Ergo ecosystem](https://curiaregiscrypto.medium.com/ergohack-results-f7d72711a9db)” while adding “[a lot of value for future developers to learn from as well](https://curiaregiscrypto.medium.com/ergohack-results-f7d72711a9db).”
 

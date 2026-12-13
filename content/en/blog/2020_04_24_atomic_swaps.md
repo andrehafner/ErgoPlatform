@@ -1,12 +1,12 @@
 ---
-title: "Building Ergo: Atomic Swaps"
-date: 2020-04-24
-author: "Guy Brandon"
-authorPhoto: "/img/authors/guy_brandon.jpg"
-blogPhoto: "/img/blog/atomic_swap.jpg"
-tags: ['Building Ergo']
+title: 'Building Ergo: Atomic Swaps'
+date: 2020-04-24T00:00:00.000Z
+author: Guy Brandon
+authorPhoto: /img/authors/guy_brandon.jpg
+blogPhoto: /img/blog/atomic_swap.jpg
+tags:
+  - Core
 ---
-
 __Because a blockchain is a siloed, self-contained system by design, interacting with other blockchain protocols is challenging. Atomic Swaps enable cross-chain exchange of digital assets, avoiding the need for centralised exchanges.__
 
 Blockchains are excellent at decentralised value transfer within their own domains. That is, you can send BTC to any Bitcoin address securely and easily, and you can send LTC to any Litecoin address securely and easily too.

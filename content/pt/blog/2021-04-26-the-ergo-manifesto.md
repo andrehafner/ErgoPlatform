@@ -4,8 +4,6 @@ date: 2021-04-26T18:19:48.338Z
 author: Fundação Ergo
 authorPhoto: /img/uploads/logo.png
 blogPhoto: /img/uploads/ergomanifesto.png
-tags:
-  - Equipe Ergo
 ---
 <!--StartFragment-->
 

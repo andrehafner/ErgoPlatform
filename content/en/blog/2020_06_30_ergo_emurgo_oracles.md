@@ -1,21 +1,19 @@
 ---
 title: Ergo-Emurgo partnership yields new model for oracles
-date: 2020-06-30
+date: 2020-06-30T00:00:00.000Z
 author: Guy Brandon
 authorPhoto: /img/authors/guy_brandon.jpg
 blogPhoto: /img/blog/ergo_emurgo_oracles.png
 tags:
-  - Ergo Team
-  - Partnerships
+  - Announcements
 ---
-
 *The joint research on oracle pools will be implemented in the Ergo stablecoin project.*
 
-[Oracles](https://ergoplatform.org/en/blog/2020_04_04_building_ergo_oracles/) are one of the critical elements of DeFi, providing a link between the siloed and self-contained world of the blockchain, and real-world data. It is imperative that dApps have access to reliable price data, among other information, in order to execute effectively and securely.
+[Oracles](https://ergoplatform.org/blog/2020_04_04_building_ergo_oracles/) are one of the critical elements of DeFi, providing a link between the siloed and self-contained world of the blockchain, and real-world data. It is imperative that dApps have access to reliable price data, among other information, in order to execute effectively and securely.
 
-New research from the [Ergo-Emurgo partnership](https://ergoplatform.org/en/blog/2020_06_09_press_release/) offers a new way to approach the problem of achieving consensus and posting data to the blockchain: [Oracle Pools](https://github.com/Emurgo/Emurgo-Research/blob/master/oracles/Oracle-Pools.md).
+New research from the [Ergo-Emurgo partnership](https://ergoplatform.org/blog/2020_06_09_press_release/) offers a new way to approach the problem of achieving consensus and posting data to the blockchain: [Oracle Pools](https://github.com/Emurgo/Emurgo-Research/blob/master/oracles/Oracle-Pools.md).
 
-Despite the importance of oracles in providing data feeds to dApps, the research notes that ‘oracles schemes today lack transparency, accountability, and operational robustness’. This makes them a potential single point of failure, threatening the security of any software that relies on them. In the case of a [stablecoin](https://ergoplatform.org/en/blog/2020_05_05_stablecoins/), it can mean the risk of losing its peg, and opening it to attack and exploits.
+Despite the importance of oracles in providing data feeds to dApps, the research notes that ‘oracles schemes today lack transparency, accountability, and operational robustness’. This makes them a potential single point of failure, threatening the security of any software that relies on them. In the case of a [stablecoin](https://ergoplatform.org/blog/2020_05_05_stablecoins/), it can mean the risk of losing its peg, and opening it to attack and exploits.
 
 ## Oracle pools
 

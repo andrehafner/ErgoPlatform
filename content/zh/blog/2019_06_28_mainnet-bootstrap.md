@@ -1,12 +1,10 @@
 ---
-title: "自启动伊始加入尔格主网"
-date: 2019-06-28
-draft: false
-author: "Ilya Oskin"
-authorPhoto: "/img/authors/ilya_oskin.jpg"
-blogPhoto: "/img/blog/start.jpg"
+title: 自启动伊始加入尔格主网
+date: 2019-06-28T00:00:00.000Z
+author: Ilya Oskin
+authorPhoto: /img/authors/ilya_oskin.jpg
+blogPhoto: /img/blog/start.jpg
 ---
-
 ## 自启动伊始加入尔格主网
 
 为了在启动伊始加入尔格主网并且竞相开采创世区块，你需要按照以下步骤进行操作。如果你不打算参与尔格挖矿，而只是想建一个全节点，那么你只需进行步骤3和步骤5的操作。
@@ -16,7 +14,7 @@ blogPhoto: "/img/blog/start.jpg"
 ### 1. 安装采矿软件
 
 请先查阅[https://github.com/ergoplatform/ergo/wiki/Mining](https://github.com/ergoplatform/ergo/wiki/Mining)的说明.
-根据其（有关Ubuntu的）阅读说明或使用Windows手册[https://ergoplatform.org/en/blog/2019_05_07_mining](https://ergoplatform.org/en/blog/2019_05_07_mining)，搭建一个[https://github.com/ergoplatform/Autolykos-GPU-miner](https://github.com/ergoplatform/Autolykos-GPU-miner)矿机。
+根据其（有关Ubuntu的）阅读说明或使用Windows手册[https://ergoplatform.org/blog/2019_05_07_mining](https://ergoplatform.org/blog/2019_05_07_mining)，搭建一个[https://github.com/ergoplatform/Autolykos-GPU-miner](https://github.com/ergoplatform/Autolykos-GPU-miner)矿机。
 尝试运行诸如含有测试格式化的`./auto.out config.json`:
 
 ```scala
@@ -120,7 +118,7 @@ scorex {
     nodeName = "<some name to identify your node>"
   }
   restApi {
-    # you may wish to configure an apiKeyHash to use your wallet. Check https://ergoplatform.org/en/blog/2019_06_04_wallet-documentation/ for wallet documentation.
+    # you may wish to configure an apiKeyHash to use your wallet. Check https://ergoplatform.org/blog/2019_06_04_wallet-documentation/ for wallet documentation.
     apiKeyHash = "1111"
   }
 }
