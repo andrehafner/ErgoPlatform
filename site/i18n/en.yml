@@ -4,7 +4,7 @@ h_exchanges: EXCHANGES
 h_roadmap: ROADMAP
 h_blog: BLOG
 h_documentation: DOCUMENTATION
-h_sigmaverse: SIGMAVERSE
+h_ergoland: ERGOLAND
 h_ergoblockchain: ERGOBLOCKCHAIN
 h_community: COMMUNITY
 h_get_erg: GET ERG
@@ -44,8 +44,8 @@ open_menu: Open menu
 theme: Switch light / dark
 c_posts_title: Posts
 c_posts_text: Read and publish community articles stored on the Ergo blockchain.
-e_dapps_text: Explore the applications built on Ergo — DeFi, NFTs, tools, games and more — in Sigmaverse, the community-run directory of the ecosystem.
-e_dapps_cta: EXPLORE SIGMAVERSE
+e_dapps_text: Explore the applications built on Ergo — DeFi, NFTs, tools, games and more — in ErgoLand, the community-run directory of the ecosystem.
+e_dapps_cta: EXPLORE ERGOLAND
 g_exchanges_text: ERG is available across centralized exchanges, swap services and DEXs. These are third-party services listed as a courtesy — check each one yourself before you trade.
 g_exchanges_cta: SEE ALL MARKETS ON COINGECKO
 g_exchanges_all: All
