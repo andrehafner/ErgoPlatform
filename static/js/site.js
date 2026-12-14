@@ -33,8 +33,8 @@
   // search: the build writes /<lang>/search.json; nothing is sent anywhere
   (function () {
     var panel = doc.querySelector('[data-search]'); if (!panel) return;
-    var input = panel.querySelector('input'), list = panel.querySelector('ul'), data = null, lang = doc.body.getAttribute('data-lang') || 'en';
-    function open() { panel.hidden = false; input.value = ''; list.textContent = ''; input.focus(); if (!data) fetch('/' + lang + '/search.json').then(function (r) { return r.json(); }).then(function (d) { data = d; run(); }).catch(function () { data = []; }); }
+    var input = panel.querySelector('input'), list = panel.querySelector('ul[data-none]'), data = null, lang = doc.body.getAttribute('data-lang') || 'en';
+    function open() { panel.hidden = false; input.value = ''; list.textContent = ''; if (chain) chain.hidden = true; input.focus(); if (!data) fetch('/' + lang + '/search.json').then(function (r) { return r.json(); }).then(function (d) { data = d; run(); }).catch(function () { data = []; }); }
     function close() { panel.hidden = true; }
     function run() {
       var q = input.value.trim().toLowerCase().split(/\s+/).filter(Boolean); list.textContent = '';
@@ -53,9 +53,33 @@
         a.href = h[1].u; b.textContent = h[1].t || h[1].u; s.textContent = (h[1].x || '').slice(0, 140); a.appendChild(b); a.appendChild(s); li.appendChild(a); list.appendChild(li);
       });
     }
+    // community posts live on the blockchain: read them once someone actually types, and show them when they arrive
+    var chain = panel.querySelector('[data-search-chain]'), posts = null, asked = false;
+    function row(href, title, text) {
+      var li = doc.createElement('li'), a = doc.createElement('a'), b = doc.createElement('b'), s = doc.createElement('span');
+      a.href = href; b.textContent = title; s.textContent = text; a.appendChild(b); a.appendChild(s); li.appendChild(a); return li;
+    }
+    function askChain() {
+      if (asked || !chain) return; asked = true;
+      var go = function () { window.EPC.posts(function () {}).then(function (p) { posts = p; runChain(); }).catch(function () { posts = []; runChain(); }); };
+      if (window.EPC && window.EPC.posts) return go();
+      var sc = doc.createElement('script'); sc.src = chain.getAttribute('data-src'); sc.onload = go; sc.onerror = function () { posts = []; runChain(); }; doc.head.appendChild(sc);
+    }
+    function runChain() {
+      if (!chain) return;
+      var q = input.value.trim().toLowerCase().split(/\s+/).filter(Boolean), ul = chain.querySelector('ul'), wait = chain.querySelector('[data-wait]');
+      ul.textContent = '';
+      if (q.join('').length < 2) { chain.hidden = true; return; }
+      askChain();
+      if (!posts) { chain.hidden = false; wait.hidden = false; return; }
+      wait.hidden = true;
+      var hits = posts.filter(function (h) { var hay = (h.title + ' ' + h.summary + ' ' + h.authorName).toLowerCase(); return q.every(function (w) { return hay.indexOf(w) >= 0; }); });
+      chain.hidden = !hits.length;
+      hits.slice(0, 6).forEach(function (h) { ul.appendChild(row(chain.getAttribute('data-read') + h.id, h.title, (h.authorName ? h.authorName + ' · ' : '') + (h.summary || '').slice(0, 120))); });
+    }
     on('[data-search-open]', 'click', open); on('[data-search-close]', 'click', close);
     panel.addEventListener('click', function (e) { if (e.target === panel) close(); });
-    input.addEventListener('input', run);
+    input.addEventListener('input', function () { run(); runChain(); });
     doc.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); if (e.key === '/' && panel.hidden && !/input|textarea/i.test((e.target.tagName || ''))) { e.preventDefault(); open(); } });
   })();
 
