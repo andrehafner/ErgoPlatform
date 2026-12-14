@@ -19,6 +19,7 @@ explorers:
   - { name: Ergo Explorer, url: "https://explorer.ergoplatform.com/" }
   - { name: SigmaSpace, note: alternative backend, url: "https://sigmaspace.io/en" }
   - { name: ErgExplorer, note: alternative frontend, url: "https://ergexplorer.com" }
+  - { name: ErgoScan, note: explorer and public API, url: "https://ergoscan.me/" }
 documents:
   - { name: Ergo Whitepaper, note: PDF, url: /docs/whitepaper.pdf }
   - { name: Ergo in brief (teaser), note: PDF, url: /docs/teaser.pdf }
