@@ -458,4 +458,4 @@ ho_v_note: "Nepoctivý prevádzkovateľ by mohol zmeniť aj toto tlačidlo, pret
 j_edit_this: "Ste autor? Upraviť príspevok"
 j_edit_connect: "Pripojte peňaženku, v ktorej je tento príspevok, aby ste ho mohli upraviť."
 j_edit_not_yours: "Táto peňaženka tento príspevok neobsahuje, preto ho nemôže upraviť."
-j_stale: "Posledná transakcia vašej peňaženky ešte nie je potvrdená, takže jej mince sú stále obsadené. Počkajte asi dve minúty a stlačte tlačidlo znova. Nič sa neodoslalo a váš text tu zostal."
+j_stale: "Peňaženka ponúkla mincu, ktorá už bola minutá, preto sieť transakciu odmietla. Nautilus ešte nespracoval vašu poslednú transakciu. Počkajte minútu či dve, obnovte stránku a skúste to znova. Nič sa neodoslalo."

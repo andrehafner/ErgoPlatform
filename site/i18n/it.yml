@@ -458,4 +458,4 @@ ho_v_note: "Un host disonesto potrebbe modificare anche questo pulsante: conside
 j_edit_this: "Sei l'autore? Modifica questo post"
 j_edit_connect: "Collega il wallet che contiene questo post per modificarlo."
 j_edit_not_yours: "Questo wallet non contiene quel post, quindi non può modificarlo."
-j_stale: "L'ultima transazione del tuo wallet non è ancora confermata, quindi le sue monete sono ancora impegnate. Attendi circa due minuti e premi di nuovo il pulsante. Non è stato inviato nulla e il tuo testo è ancora qui."
+j_stale: "Il tuo wallet ha proposto una moneta già spesa, quindi la rete ha rifiutato la transazione. Nautilus non si è ancora aggiornato dopo la tua ultima transazione. Attendi un minuto o due, ricarica la pagina e riprova. Non è stato inviato nulla."

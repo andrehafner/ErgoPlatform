@@ -458,4 +458,4 @@ ho_v_note: "Dürüst olmayan bir barındırıcı bu düğmeyi de değiştirebili
 j_edit_this: "Yazar mısınız? Bu gönderiyi düzenleyin"
 j_edit_connect: "Düzenlemek için bu gönderiyi tutan cüzdanı bağlayın."
 j_edit_not_yours: "Bu cüzdan o gönderiyi tutmuyor, bu yüzden düzenleyemez."
-j_stale: "Cüzdanınızın son işlemi henüz onaylanmadı, bu yüzden coinleri hâlâ meşgul. Yaklaşık iki dakika bekleyip düğmeye yeniden basın. Hiçbir şey gönderilmedi ve metniniz hâlâ burada."
+j_stale: "Cüzdanınız zaten harcanmış bir coin sundu, bu yüzden ağ işlemi reddetti. Nautilus son işleminizi henüz yakalamadı. Bir iki dakika bekleyin, sayfayı yenileyin ve tekrar deneyin. Hiçbir şey gönderilmedi."

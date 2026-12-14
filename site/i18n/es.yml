@@ -458,4 +458,4 @@ ho_v_note: "Un host deshonesto también podría cambiar este botón, así que to
 j_edit_this: "¿Eres el autor? Edita esta publicación"
 j_edit_connect: "Conecta la wallet que contiene esta publicación para editarla."
 j_edit_not_yours: "Esta wallet no contiene esa publicación, así que no puede editarla."
-j_stale: "La última transacción de tu wallet aún no se ha confirmado, por lo que sus monedas siguen ocupadas. Espera unos dos minutos y pulsa el botón de nuevo. No se envió nada y tu texto sigue aquí."
+j_stale: "Tu wallet ofreció una moneda que ya se había gastado, así que la red rechazó la transacción. Nautilus aún no se ha puesto al día con tu última transacción. Espera uno o dos minutos, recarga la página e inténtalo de nuevo. No se envió nada."
