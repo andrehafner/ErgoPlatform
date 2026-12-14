@@ -15,7 +15,7 @@
 // raw HTML switched off and then sanitised.
 (function () {
   'use strict';
-  var API = document.body.getAttribute('data-explorer-api') || 'https://api.ergoplatform.com';
+  var API = document.body.getAttribute('data-explorer-api') || 'https://api-p2p.ergoplatform.com';
   var UI = document.body.getAttribute('data-explorer-ui') || 'https://explorer.ergoplatform.com';
   var LANG = document.body.getAttribute('data-lang') || 'en';
   var PREFIX = 'EPC: ';
@@ -137,6 +137,32 @@
     return headers.sort(function (a, b) { return b.time - a.time; });
   }
 
+  // Published posts (burned ones left out), remembered in this browser for ten minutes so
+  // moving between pages does not ask the explorer again.
+  var CACHE_KEY = 'epc-posts-v1', CACHE_MS = 10 * 60 * 1000;
+  function forgetPosts() { try { localStorage.removeItem(CACHE_KEY); } catch (e) {} }
+  async function publishedPosts(onProgress) {
+    var L = await lists(), ids = Object.keys(L.passes).sort().join(',');
+    var allowed = function (h) { return L.passes[h.passId] && !L.blocked[h.id]; };       // a revoked member or blocked post disappears at once
+    try {
+      var c = JSON.parse(localStorage.getItem(CACHE_KEY) || 'null');
+      if (c && c.ids === ids && Date.now() - c.at < CACHE_MS && Array.isArray(c.posts)) return c.posts.filter(allowed);
+    } catch (e) {}
+    var all = await loadFeed(onProgress), posts = [];
+    for (var i = 0; i < all.length; i++) {
+      if (!(await stillExists(all[i].id).catch(function () { return true; }))) continue;   // burned = unpublished
+      var h = Object.assign({}, all[i]); delete h.tx; posts.push(h);
+    }
+    try { localStorage.setItem(CACHE_KEY, JSON.stringify({ at: Date.now(), ids: ids, posts: posts })); } catch (e) {}
+    return posts;
+  }
+  // run a task only when its box is about to scroll into view
+  function whenNear(node, task) {
+    if (!('IntersectionObserver' in window)) return task();
+    var io = new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) { io.disconnect(); task(); } }, { rootMargin: '0px' });
+    io.observe(node);
+  }
+
   // ---------- safe rendering ----------
   function safeImage(u) { return typeof u === 'string' && /^https:\/\/[^\s"'<>]{4,300}$/.test(u) ? u : ''; }
   function renderMarkdown(md) {
@@ -161,11 +187,10 @@
       var L = await lists();
       if (!Object.keys(L.passes).length) { status.textContent = 'No community members have been added yet.'; return; }
       status.textContent = 'Reading posts from the Ergo blockchain…';
-      var posts = await loadFeed(function (a, b) { status.textContent = 'Reading posts from the Ergo blockchain… (' + a + '/' + b + ' members)'; });
+      var posts = await publishedPosts(function (a, b) { status.textContent = 'Reading posts from the Ergo blockchain… (' + a + '/' + b + ' members)'; });
       var shown = 0;
       for (var i = 0; i < posts.length; i++) {
         var h = posts[i];
-        if (!(await stillExists(h.id).catch(function () { return true; }))) continue;      // burned = unpublished
         var href = '/' + LANG + '/articles/read/?id=' + h.id;
         grid.appendChild(el('article', { class: 'x-card' }, [
           h.image ? el('a', { class: 'x-card-img', href: href }, [el('img', { src: h.image, alt: '', loading: 'lazy', referrerpolicy: 'no-referrer' })]) : null,
@@ -182,10 +207,9 @@
     var status = $('epc-status'), grid = $('epc-latest'), note = status.textContent;
     try {
       var L = await lists(); if (!Object.keys(L.passes).length) return;
-      var posts = await loadFeed(function () {}), shown = 0;
+      var posts = await publishedPosts(function () {}), shown = 0;
       for (var i = 0; i < posts.length && shown < 3; i++) {
         var h = posts[i];
-        if (!(await stillExists(h.id).catch(function () { return true; }))) continue;
         var who = h.authorName || shortAddr(h.author);
         grid.appendChild(el('a', { href: '/' + LANG + '/articles/read/?id=' + h.id }, [el('small', { text: who }), el('b', { text: h.title }), el('span', { text: h.summary })]));
         shown++;
@@ -297,7 +321,7 @@
           var btn = el('button', { type: 'button', class: 'x-btn x-btn-ghost', text: 'Unpublish' });
           btn.addEventListener('click', async function () {
             if (!confirm('Unpublish “' + h.title + '”? This burns the token and cannot be undone.')) return;
-            try { var tx = buildBurnTx(window.Fleet, { boxes: await wallet.get_utxos(), address: await wallet.get_change_address(), height: await wallet.get_current_height(), tokenId: h.id }); var id = await wallet.submit_tx(await wallet.sign_tx(tx)); btn.disabled = true; btn.textContent = 'Unpublishing…'; status.textContent = 'Unpublish sent: ' + id; } catch (e) { status.textContent = e.info || e.message || String(e); }
+            try { var tx = buildBurnTx(window.Fleet, { boxes: await wallet.get_utxos(), address: await wallet.get_change_address(), height: await wallet.get_current_height(), tokenId: h.id }); var id = await wallet.submit_tx(await wallet.sign_tx(tx)); forgetPosts(); btn.disabled = true; btn.textContent = 'Unpublishing…'; status.textContent = 'Unpublish sent: ' + id; } catch (e) { status.textContent = e.info || e.message || String(e); }
           });
           mine.appendChild(el('li', {}, [el('a', { href: '/' + LANG + '/articles/read/?id=' + h.id, text: h.title }), ' ', btn]));
         })(h);
@@ -312,7 +336,7 @@
         var tx = buildMintTx(window.Fleet, { boxes: await wallet.get_utxos(), address: await wallet.get_change_address(), height: await wallet.get_current_height(), passId: passId, pack: r.pack });
         var tokenId = tx.inputs[0].boxId;
         status.textContent = 'Please check and sign the transaction in your wallet…';
-        var txId = await wallet.submit_tx(await wallet.sign_tx(tx));
+        var txId = await wallet.submit_tx(await wallet.sign_tx(tx)); forgetPosts();
         status.textContent = '';
         $('epc-done').hidden = false;
         $('epc-done').appendChild(el('p', {}, ['Published. It appears on the site once the transaction is confirmed (about two minutes). ', el('a', { href: '/' + LANG + '/articles/read/?id=' + tokenId, text: 'Your post' }), ' · ', el('a', { href: UI + '/en/transactions/' + txId, target: '_blank', rel: 'noopener noreferrer', text: 'Transaction' })]));
@@ -324,5 +348,5 @@
 
   window.EPC = { buildMintTx: buildMintTx, buildBurnTx: buildBurnTx, packPost: packPost, headerFromTx: headerFromTx, textOf: textOf, renderMarkdown: renderMarkdown, regBytes: regBytes };
   var app = document.querySelector('[data-epc]');
-  if (app) ({ feed: feedPage, read: readPage, submit: submitPage, latest: latestBox })[app.getAttribute('data-epc')](app);
+  if (app) ({ feed: feedPage, read: readPage, submit: submitPage, latest: function (root) { whenNear(root, function () { latestBox(root); }); } })[app.getAttribute('data-epc')](app);
 })();

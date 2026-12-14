@@ -6,7 +6,7 @@ defaultLanguage: en
 repo: https://github.com/andrehafner/ErgoPlatform
 branch: main
 # Ergo explorer API used by the community posts pages (read-only, public).
-explorerApi: https://api.ergoplatform.com
+explorerApi: https://api-p2p.ergoplatform.com
 explorerUi: https://explorer.ergoplatform.com
 languages:
   en: English
