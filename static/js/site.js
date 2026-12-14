@@ -146,6 +146,35 @@
       location.href = 'mailto:admin@qxthedeveloper.com?subject=' + encodeURIComponent('Website contact: ' + (v[0] || '')) + '&body=' + encodeURIComponent(v.join('\n\n'));
     });
   });
+  // a shared post link (/p/<id>/) that has no static page yet: send the visitor to the post itself
+  (function () { var m = /^\/p\/([0-9a-f]{64})\/?$/.exec(location.pathname); if (m && !doc.querySelector('meta[http-equiv="refresh"]')) location.replace('/' + (doc.body.getAttribute('data-lang') || 'en') + '/articles/read/?id=' + m[1]); })();
+
+  // network page: numbers and the latest blocks from the public explorer, refreshed every minute while the tab is visible
+  (function () {
+    var root = doc.querySelector('[data-network]'); if (!root) return;
+    var api = doc.body.getAttribute('data-explorer-api'), ui = doc.body.getAttribute('data-explorer-ui'), lang = doc.body.getAttribute('data-lang') || 'en';
+    var set = function (k, v) { var e = root.querySelector('[data-nw="' + k + '"]'); if (e) e.textContent = v; };
+    var n = function (v, d) { return v.toLocaleString('en-US', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0 }); };
+    var cell = function (text, href) { var td = doc.createElement('td'); if (href) { var a = doc.createElement('a'); a.href = href; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.textContent = text; td.appendChild(a); } else td.textContent = text; return td; };
+    function load() {
+      if (doc.hidden) return;
+      fetch(api + '/info').then(function (r) { return r.json(); }).then(function (i) { set('hash', n(i.hashRate / 1e12, 2) + ' TH/s'); set('tx', n(i.transactionAverage)); set('supply', n(Math.round(i.supply / 1e9)) + ' ERG'); }).catch(function () {});
+      fetch(api + '/api/v1/blocks?limit=20').then(function (r) { return r.json(); }).then(function (b) {
+        var items = b.items || []; if (!items.length) return;
+        set('height', n(items[0].height)); set('diff', n(items[0].difficulty / 1e12, 2) + ' T'); set('reward', n(items[0].minerReward / 1e9, 2) + ' ERG');
+        if (items.length > 1) set('blocktime', n((items[0].timestamp - items[items.length - 1].timestamp) / (items.length - 1) / 1000) + ' s');
+        var body = root.querySelector('[data-nw="blocks"]'); body.textContent = '';
+        items.slice(0, 12).forEach(function (x) {
+          var tr = doc.createElement('tr');
+          tr.appendChild(cell(n(x.height), ui + '/en/blocks/' + x.id)); tr.appendChild(cell(new Date(x.timestamp).toLocaleTimeString(lang === 'zh' ? 'zh-CN' : lang)));
+          tr.appendChild(cell(n(x.transactionsCount))); tr.appendChild(cell(n(x.size / 1000, 1) + ' kB')); tr.appendChild(cell(x.miner && x.miner.name || '', x.miner && ui + '/en/addresses/' + x.miner.address));
+          body.appendChild(tr);
+        });
+      }).catch(function () {});
+    }
+    load(); setInterval(load, 60000); doc.addEventListener('visibilitychange', load);
+  })();
+
   // live network numbers (home page) and the mining calculator (get-erg page), from the public explorer API
   var info = doc.getElementById('HomeInfo'), calc = doc.getElementById('MiningCalculator'), net2 = doc.querySelectorAll('[data-net]');
   if (info || calc || net2.length) {

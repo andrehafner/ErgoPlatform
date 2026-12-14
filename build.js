@@ -114,9 +114,14 @@ function walletsBlock(lang) {
 ${(d.groups || []).map(g => `<tbody><tr class="x-wal-group"><th colspan="${feats.length + 1}" scope="colgroup">${(g.title || []).map(k => t(lang, k)).join(' ')}</th></tr>${(g.wallets || []).map(row).join('')}</tbody>`).join('')}</table>
 <p class="x-legend">${['yes', 'partial', 'no'].map(st => `<span><i class="x-mark x-mark-${st}"></i>${t(lang, MARK[st])}</span>`).join('')}</p></div>`;
 }
-function linksBlock(name) {
-  const list = (yaml.load(read('site/data/links.yml')) || {})[name] || [];
+function linksBlock(name, file = 'links') {
+  const list = (yaml.load(read(`site/data/${file}.yml`)) || {})[name] || [];
   return `<div class="x-chips">${list.map(l => `<a class="x-chip" href="${esc(l.url)}" target="_blank" rel="noopener noreferrer"><b>${esc(l.name)}</b>${l.note ? `<span>${esc(l.note)}</span>` : ''}${svg('arrow')}</a>`).join('')}</div>`;
+}
+// one card per contributor token; the browser adds each member's posts from the chain
+function contributorsBlock(lang) {
+  const list = (JSON.parse(read('community/tokens.json')).tokens || []).filter(m => /^[0-9a-f]{64}$/.test(m.id || ''));
+  return `<div class="x-cards x-members">${list.map(m => `<div class="x-card" data-member="${m.id}"><b>${esc(m.name || '')}</b><span data-count>&nbsp;</span><ul></ul><a href="${esc(site.explorerUi)}/en/token/${m.id}" target="_blank" rel="noopener noreferrer">${t(lang, 'co_token')}${svg('arrow')}</a></div>`).join('')}</div>`;
 }
 function fill(html, ctx) {
   // {{svg name}}  {{t key}}  {{lang}}  and named blocks
@@ -128,6 +133,8 @@ function fillRaw(html, ctx) {
     if (name === 'exchanges') return exchangesBlock(ctx.lang);
     if (name === 'wallets') return walletsBlock(ctx.lang);
     if (name === 'links') return linksBlock(arg);
+    if (name === 'links-file') return linksBlock(arg, arg);
+    if (name === 'contributors') return contributorsBlock(ctx.lang);
     if (name === 'partial') return exists(`site/partials/${arg}.html`) ? fillRaw(partial(arg), ctx) : m;
     if (name === 't') return t(ctx.lang, arg);
     if (name === 'lang') return ctx.lang;
@@ -190,7 +197,7 @@ ${image ? `<meta property="og:image" content="${esc(image.startsWith('/') ? site
 <link rel="stylesheet" href="${asset('/css/extra.css')}">
 <link rel="stylesheet" href="${asset('/css/theme2.css')}">
 </head>
-<body data-lang="${lang}" data-explorer-api="${esc(site.explorerApi)}" data-explorer-ui="${esc(site.explorerUi)}">
+<body data-lang="${lang}" data-explorer-api="${esc(site.explorerApi)}" data-explorer-ui="${esc(site.explorerUi)}" data-fleet="${esc(asset('/js/vendor/fleet.js'))}">
 <div id="__next"><div class="${esc(wrap || '')}">
 ${fill(partial('header'), ctx)}
 ${blocks['mobile-menu']}
@@ -282,6 +289,27 @@ for (const lang of LANGS) {
 
   // search index for this language
   write(`${lang}/search.json`, JSON.stringify(built.filter(b => b.lang === lang && !b.noindex).map(b => ({ u: b.url, t: b.title, x: b.text.slice(0, 600) }))));
+}
+
+// Community posts snapshot (written by tools/snapshot-posts.js; optional). Gives crawlers what they
+// cannot get from JavaScript: an RSS feed, a share page per post with preview tags, and the X queue.
+{
+  const snap = exists('.cache/posts.json') ? JSON.parse(read('.cache/posts.json')) : [];
+  const x = s => esc(String(s == null ? '' : s));
+  const readUrl = p => `${site.baseUrl}/${LANGS.includes(p.lang) ? p.lang : DEF}/articles/read/?id=${p.id}`;
+  write('feed.xml', `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>${x(site.title)}: community posts</title><link>${site.baseUrl}/${DEF}/articles/</link><description>Articles and announcements published by Ergo community members on the Ergo blockchain.</description>
+${snap.slice(0, 50).map(p => `<item><title>${x(p.title)}</title><link>${site.baseUrl}/p/${p.id}/</link><guid isPermaLink="false">${p.id}</guid><pubDate>${new Date(p.time).toUTCString()}</pubDate><author>${x(p.authorName || p.author)}</author><description>${x(p.summary)}</description></item>`).join('\n')}
+</channel></rss>
+`);
+  for (const p of snap) write(`p/${p.id}/index.html`, `<!DOCTYPE html><html lang="${x(LANGS.includes(p.lang) ? p.lang : DEF)}"><head><meta charset="utf-8"><title>${x(p.title)} | ${x(site.title)}</title>
+<meta name="description" content="${x(p.summary)}"><meta property="og:type" content="article"><meta property="og:title" content="${x(p.title)}"><meta property="og:description" content="${x(p.summary)}"><meta property="og:url" content="${site.baseUrl}/p/${p.id}/">
+${p.image ? `<meta property="og:image" content="${x(p.image)}"><meta name="twitter:card" content="summary_large_image">` : '<meta name="twitter:card" content="summary">'}
+<link rel="canonical" href="${x(readUrl(p))}"><meta http-equiv="refresh" content="0; url=${x(readUrl(p))}"></head><body><p><a href="${x(readUrl(p))}">${x(p.title)}</a></p></body></html>
+`);
+  // posts whose authors ticked "suggest for the Ergo X account"; a bot can read this later
+  write('community/x-queue.json', JSON.stringify(snap.filter(p => p.forX).map(p => ({ id: p.id, time: p.time, title: p.title, summary: p.summary, author: p.authorName || p.author, lang: p.lang, image: p.image, url: `${site.baseUrl}/p/${p.id}/` })), null, 1));
+  if (snap.length) console.log(`Community snapshot: ${snap.length} posts in feed.xml and /p/`);
 }
 
 // community token allowlist + blocklist are served as plain JSON for the browser

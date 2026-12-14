@@ -1,0 +1,29 @@
+<div class="x-page" data-network>
+  <header class="x-ph">
+    <p class="x-kicker">{{t nw_kicker}}</p>
+    <h1>{{t nw_title}}</h1>
+    <p class="x-lead">{{t nw_lead}}</p>
+  </header>
+  <section class="x-stats">
+    <div><b data-nw="height">&ndash;</b><span>{{t nw_height}}</span></div>
+    <div><b data-nw="hash">&ndash;</b><span>{{t hm_net_hash}}</span></div>
+    <div><b data-nw="diff">&ndash;</b><span>{{t nw_diff}}</span></div>
+    <div><b data-nw="blocktime">&ndash;</b><span>{{t nw_blocktime}}</span></div>
+    <div><b data-nw="tx">&ndash;</b><span>{{t hm_net_tx}}</span></div>
+    <div><b data-nw="supply">&ndash;</b><span>{{t hm_net_supply}}</span></div>
+    <div><b data-nw="reward">&ndash;</b><span>{{t p_mc_reward}}</span></div>
+  </section>
+  <section class="x-sec">
+    <h2>{{t nw_blocks}}</h2>
+    <div class="x-wallets"><table class="x-blocks"><thead><tr><th>{{t nw_col_height}}</th><th>{{t nw_col_time}}</th><th>{{t nw_col_tx}}</th><th>{{t nw_col_size}}</th><th>{{t nw_col_miner}}</th></tr></thead><tbody data-nw="blocks"></tbody></table></div>
+  </section>
+  <section class="x-sec">
+    <h2>{{t nw_join}}</h2>
+    <div class="x-cards x-cards-4">
+      <a class="x-card" href="https://docs.ergoplatform.com/node/install/" target="_blank" rel="noopener noreferrer"><b>{{t n_node}}</b>{{svg arrow}}</a>
+      <a class="x-card" href="/{{lang}}/get-erg/#Mining"><b>{{t f_mining}}</b>{{svg arrow}}</a>
+      <a class="x-card" href="/{{lang}}/discover/#Explore"><b>{{t n_explorers}}</b>{{svg arrow}}</a>
+      <a class="x-card x-card-accent" href="/{{lang}}/host/"><b>{{t n_host}}</b>{{svg arrow}}</a>
+    </div>
+  </section>
+</div>

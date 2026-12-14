@@ -76,3 +76,14 @@ The extra boxes may be spent later; the site reads the text from the minting tra
 ## Safety
 
 Text from the blockchain is untrusted. It is rendered as markdown with raw HTML switched off, then sanitised; links open in a new tab with `nofollow`; only `https://` pictures are shown; and the pages carry a content security policy that forbids inline scripts and third-party scripts.
+
+## Tips, share links, RSS and the X queue
+
+- **Tips.** Each post has a "Tip the author" box. It builds a normal payment from the reader's wallet to the address that holds the post. The site never holds funds.
+- **Suggest for X.** The publish form has a checkbox "Suggest this post for the Ergo X account". When ticked, the post's details (register R7) carry `"x": 1`. Nothing is posted automatically; it is only a flag for a future bot.
+- **Snapshot.** Every 30 minutes the build workflow runs `node tools/snapshot-posts.js`, which reads the published posts with the same code the website uses and lets the build write:
+  - `/feed.xml`: RSS feed of the 50 newest posts
+  - `/p/<post token id>/`: a small share page per post with preview tags, which forwards to the post
+  - `/community/x-queue.json`: the posts whose authors ticked the X checkbox (id, time, title, summary, author, lang, image, url)
+
+Visitors still read posts live from the blockchain. The snapshot only serves crawlers, feed readers and bots, which do not run JavaScript.
