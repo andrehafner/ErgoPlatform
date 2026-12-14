@@ -13,6 +13,15 @@ python3 -m http.server 8080</code></pre><p class="x-sub">http://localhost:8080/e
     <div class="x-step"><h2>4. {{t ho_4}}</h2><p class="x-text">{{t ho_4_t}}</p><pre><code>git clone https://github.com/andrehafner/ErgoPlatform.git
 cd ErgoPlatform && npm ci && node build.js</code></pre></div>
   </section>
+  <section class="x-sec" id="Verify">
+    <h2>{{t ho_v_title}}</h2>
+    <p class="x-text">{{t ho_v_text}}</p>
+    <p><button type="button" class="x-btn" data-verify="{{verify-url}}" data-run="{{t ho_v_run}}" data-ok="{{t ho_v_ok}}" data-bad="{{t ho_v_bad}}" data-err="{{t ho_v_err}}">{{t ho_v_btn}}</button></p>
+    <p class="x-epc-status" role="status" data-verify-out></p>
+    <ul class="x-verify-list" data-verify-list></ul>
+    <p class="x-sub">{{t ho_v_note}}</p>
+    <pre><code>git fetch origin live && git status --short && git diff --stat origin/live</code></pre>
+  </section>
   <section class="x-sec" id="Mirrors">
     <h2>{{t ho_mirrors}}</h2>
     <p class="x-text">{{t ho_mirrors_t}}</p>

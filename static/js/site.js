@@ -206,4 +206,26 @@
       }
     }).catch(function () {});
   }
+  // host page: compare this copy's scripts and styles with the official build (hash list on GitHub)
+  (function () {
+    var btn = doc.querySelector('[data-verify]'); if (!btn) return;
+    var out = doc.querySelector('[data-verify-out]'), list = doc.querySelector('[data-verify-list]');
+    var say = function (key, a, b) { return btn.getAttribute('data-' + key).replace('{0}', a).replace('{1}', b); };
+    var hex = function (buf) { return Array.prototype.map.call(new Uint8Array(buf), function (x) { return (x < 16 ? '0' : '') + x.toString(16); }).join(''); };
+    btn.addEventListener('click', function () {
+      btn.disabled = true; list.textContent = '';
+      fetch(btn.getAttribute('data-verify'), { cache: 'no-store' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (m) {
+        var names = Object.keys(m.files || {}).filter(function (n) { return /^\/(js|css|community)\/[\w.\/-]+$/.test(n) && n.indexOf('..') < 0; }), bad = [];
+        out.textContent = say('run', names.length);
+        return names.reduce(function (p, n) {
+          return p.then(function () { return fetch(n, { cache: 'no-store' }); }).then(function (r) { return r.ok ? r.arrayBuffer() : null; })
+            .then(function (b) { return b ? crypto.subtle.digest('SHA-256', b) : null; }).then(function (d) { if (!d || hex(d) !== m.files[n]) bad.push(n); }).catch(function () { bad.push(n); });
+        }, Promise.resolve()).then(function () {
+          out.textContent = bad.length ? say('bad', bad.length, names.length) : say('ok', names.length);
+          out.className = 'x-epc-status ' + (bad.length ? 'x-warn' : 'x-good');
+          bad.forEach(function (n) { var li = doc.createElement('li'); li.textContent = n; list.appendChild(li); });
+        });
+      }).catch(function () { out.textContent = say('err'); }).then(function () { btn.disabled = false; });
+    });
+  })();
 })();

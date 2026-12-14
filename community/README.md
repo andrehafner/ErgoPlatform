@@ -87,3 +87,21 @@ Text from the blockchain is untrusted. It is rendered as markdown with raw HTML 
   - `/community/x-queue.json`: the posts whose authors ticked the X checkbox (id, time, title, summary, author, lang, image, url)
 
 Visitors still read posts live from the blockchain. The snapshot only serves crawlers, feed readers and bots, which do not run JavaScript.
+
+## Profiles, edits, tip totals, the X queue and mirror checks
+
+- **Profile.** A post with `"kind": "profile"` describes its author: the title is the display name, the
+  summary (R5) a short bio, `image` a picture, and the optional `xh` / `tg` fields in R7 are X and Telegram
+  handles (letters, digits, underscore). The newest profile of each contributor token is used. Profiles
+  never appear in the list of posts, the RSS feed or the X queue.
+- **Edit.** A post whose R7 has `"replaces": "<post id>"` is a new version of that post. It only counts when
+  both were published with the same contributor token. The old version disappears from lists, its page
+  links to the new one, and the new one keeps the first version's date and is marked "edited".
+- **Tip totals.** The tip buttons put the post id (32 bytes) in R4 of the payment to the author. The post
+  page adds up all boxes at the author's address with that R4. Tips sent any other way are not counted.
+- **X queue.** `/en/x-queue/` lists the posts whose authors ticked "suggest for the Ergo X account"
+  (`"x": 1`). Each draft is the author's summary plus the share link; a person presses "Post on X".
+  Nothing is posted automatically and no API key is involved.
+- **Mirror check.** The build writes `/verify.json` (SHA-256 of every script, stylesheet and community
+  list). The button on the "Host this site" page compares a copy's files with the list on the `live`
+  branch. For a copy you host yourself, `git diff --stat origin/live` is the stronger check.

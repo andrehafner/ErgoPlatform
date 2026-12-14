@@ -119,6 +119,8 @@ function linksBlock(name, file = 'links') {
   return `<div class="x-chips">${list.map(l => `<a class="x-chip" href="${esc(l.url)}" target="_blank" rel="noopener noreferrer"><b>${esc(l.name)}</b>${l.note ? `<span>${esc(l.note)}</span>` : ''}${svg('arrow')}</a>`).join('')}</div>`;
 }
 // one card per contributor token; the browser adds each member's posts from the chain
+// where a mirror finds the list of file hashes of the official build (see "verify.json" below)
+const VERIFY_URL = site.repo.replace('https://github.com/', 'https://raw.githubusercontent.com/') + '/live/verify.json';
 function contributorsBlock(lang) {
   const list = (JSON.parse(read('community/tokens.json')).tokens || []).filter(m => /^[0-9a-f]{64}$/.test(m.id || ''));
   return `<div class="x-cards x-members">${list.map(m => `<div class="x-card" data-member="${m.id}"><b>${esc(m.name || '')}</b><span data-count>&nbsp;</span><ul></ul><a href="${esc(site.explorerUi)}/en/token/${m.id}" target="_blank" rel="noopener noreferrer">${t(lang, 'co_token')}${svg('arrow')}</a></div>`).join('')}</div>`;
@@ -135,6 +137,7 @@ function fillRaw(html, ctx) {
     if (name === 'links') return linksBlock(arg);
     if (name === 'links-file') return linksBlock(arg, arg);
     if (name === 'contributors') return contributorsBlock(ctx.lang);
+    if (name === 'verify-url') return VERIFY_URL;
     if (name === 'partial') return exists(`site/partials/${arg}.html`) ? fillRaw(partial(arg), ctx) : m;
     if (name === 't') return t(ctx.lang, arg);
     if (name === 'lang') return ctx.lang;
@@ -181,7 +184,7 @@ function page({ lang, urlPath, title, description, content, backdrop, wrap, sour
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(fullTitle)}</title>
 <meta name="description" content="${esc(desc)}">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https: data:; media-src 'self' https:; style-src 'self' 'unsafe-inline'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self' ${site.explorerApi} https://api.coingecko.com; frame-src https://www.youtube.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https: data:; media-src 'self' https:; style-src 'self' 'unsafe-inline'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self' ${site.explorerApi} https://api.coingecko.com https://raw.githubusercontent.com; frame-src https://www.youtube.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 ${noindex ? '<meta name="robots" content="noindex">\n' : ''}<link rel="canonical" href="${esc(canonical)}">
 ${Object.entries(alt).map(([l, u]) => `<link rel="alternate" hreflang="${l}" href="${esc(site.baseUrl + u)}">`).join('\n')}
@@ -315,6 +318,15 @@ ${p.image ? `<meta property="og:image" content="${x(p.image)}"><meta name="twitt
 // community token allowlist + blocklist are served as plain JSON for the browser
 fs.mkdirSync(path.join(OUT, 'community'), { recursive: true });
 for (const f of ['tokens.json', 'blocklist.json']) { JSON.parse(read(`community/${f}`)); fs.copyFileSync(path.join(ROOT, 'community', f), path.join(OUT, 'community', f)); }
+
+// verify.json: SHA-256 of every script, stylesheet and community list in this build. The "verify this
+// copy" button on the host page compares a mirror's files with the list from the official live branch.
+{
+  const files = {};
+  const walk = d => { for (const e of fs.readdirSync(path.join(OUT, d), { withFileTypes: true })) { const p = `${d}/${e.name}`; if (e.isDirectory()) walk(p); else if (/\.(js|css|json)$/.test(e.name) && e.name !== 'x-queue.json') files['/' + p] = require('crypto').createHash('sha256').update(fs.readFileSync(path.join(OUT, p))).digest('hex'); } };
+  ['js', 'css', 'community'].forEach(walk);
+  write('verify.json', JSON.stringify({ files: Object.fromEntries(Object.entries(files).sort()) }, null, 1));
+}
 
 // root redirect, 404, sitemap, robots
 write('index.html', `<!DOCTYPE html><html lang="${DEF}"><head><meta charset="utf-8"><title>${esc(site.title)}</title><meta http-equiv="refresh" content="0; url=/${DEF}/"><link rel="canonical" href="${site.baseUrl}/${DEF}/"></head><body><a href="/${DEF}/">${esc(site.title)}</a></body></html>\n`);
