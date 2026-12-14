@@ -73,8 +73,8 @@ n_search: Search
 n_search_ph: Search wallets, guides, posts
 n_search_none: Nothing found.
 hm_kicker: PEER TO PEER. NO ONE IN THE MIDDLE.
-hm_title: What do you want to do with Ergo?
-hm_text: A smart contract network with no company, no pre-mine and no gatekeeper. Every part of it can be run by you.
+hm_title: "Programmable money on proof of work."
+hm_text: "Hold your own money, lend, trade and build on a network secured by proof of work and run by its users since 2019."
 hm_use: Use it
 hm_use_text: "Swap, lend, bridge and pay with no one in the middle."
 hm_build: Build on it
