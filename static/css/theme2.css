@@ -61,7 +61,8 @@ h1, h2, h3, .font-vinila-extended, .font-vinila-extended-bold, .font-vinila-exte
 .x-kicker { margin: 0; font: 600 12px var(--body); letter-spacing: .12em; color: var(--ember); }
 .x-hero { display: flex; flex-wrap: wrap; align-items: center; gap: 32px 48px; padding-top: 56px; }
 .x-hero-copy { flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 22px; }
-.x-home .x-hero h1 { font: 700 clamp(40px, 5.6vw, 76px)/1.04 var(--head) !important; letter-spacing: -.02em; }
+.x-home .x-hero h1 { font: 700 clamp(40px, 5.6vw, 76px)/1.04 var(--head) !important; letter-spacing: -.02em; overflow-wrap: anywhere; }
+@media (max-width: 480px) { .x-home .x-hero h1 { font-size: clamp(30px, 9.4vw, 40px) !important; } }
 .x-hero-search { display: flex; align-items: center; gap: 12px; min-height: 60px; padding: 0 22px; max-width: 560px; border: 1px solid var(--line); border-radius: 999px; background: var(--soft); color: var(--mute); font: 400 16px var(--body); cursor: text; text-align: left; }
 .x-hero-search:hover { border-color: var(--ink); }
 .x-hero-text { margin: 0; max-width: 540px; font: 400 19px/1.5 var(--body); color: var(--mute); }
