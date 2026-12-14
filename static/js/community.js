@@ -410,6 +410,9 @@
     var wallet = null, passId = null, timer = null, editing = '', proBox = $('epc-profile'), editNote = $('epc-editing'), xCount = $('epc-xcount');
     // arriving from "Edit this post" on a post page: the wallet proves who you are, so connect first
     var wantEdit = new URLSearchParams(location.search).get('edit') || ''; if (!isId(wantEdit)) wantEdit = '';
+    // while the post to edit is being fetched the form stays hidden behind a spinner, so nobody types into empty boxes
+    var wait = el('p', { class: 'x-epc-wait', hidden: '' }, [el('span', { class: 'x-spin' }), T('j_reading_one')]); form.parentNode.insertBefore(wait, form);
+    if (wantEdit) { form.hidden = true; walletInfo.textContent = T('j_edit_connect'); }
     var clean = function (v) { return String(v || '').trim().replace(/^@/, ''); };
     function fields() { var d = new FormData(form), k = d.get('kind'); return { xh: clean(d.get('xh')), tg: clean(d.get('tg')), replaces: editing, kind: k === 'announcement' || k === 'profile' ? k : 'article', title: String(d.get('title') || '').trim(), summary: String(d.get('summary') || '').trim(), lang: String(d.get('lang') || LANG), image: String(d.get('image') || '').trim(), body: String(d.get('body') || ''), forX: d.get('forx') === 'on' }; }
     function problems(f, pack) {
@@ -443,24 +446,31 @@
         passId = null; var held = [];
         boxes.forEach(function (b) { (b.assets || []).forEach(function (a) { if (L.passes[a.tokenId]) passId = passId || a.tokenId; held.push(a.tokenId); }); });
         walletInfo.textContent = T('j_connected', shortAddr(address)) + (passId ? ' · ' + T('j_member') + (L.passes[passId].name ? ' “' + L.passes[passId].name + '”' : '') : '');
-        connectBtn.hidden = true; await refresh(); showMine(held, L);
-      } catch (e) { status.textContent = e.info || e.message || String(e); }
+        connectBtn.hidden = true; if (wantEdit) wait.hidden = false; await refresh(); showMine(held, L);
+      } catch (e) { (form.hidden ? walletInfo : status).textContent = e.info || e.message || String(e); }
     });
     // posts held by this wallet, with an unpublish (burn) button
     async function showMine(held, L) {
       mine.textContent = ''; var found = false;
-      for (var i = 0; i < held.length && i < 300; i++) {
-        var box = await api('/api/v1/boxes/' + held[i]).catch(function () { return null; }); if (!box || !box.spentTransactionId) continue;
-        var tx = await api('/api/v1/transactions/' + box.spentTransactionId).catch(function () { return null; });
-        var h = headerFromTx(tx, L); if (!h || h.id !== held[i]) continue;
-        (function (h) {
+      var lookup = async function (id) {
+        var box = await api('/api/v1/boxes/' + id).catch(function () { return null; }); if (!box || !box.spentTransactionId) return null;
+        var h = headerFromTx(await api('/api/v1/transactions/' + box.spentTransactionId).catch(function () { return null; }), L);
+        return h && h.id === id ? h : null;
+      };
+      // the post being edited is looked up first; the rest of the wallet's tokens follow, six at a time
+      held = held.slice(0, 300); if (wantEdit && held.indexOf(wantEdit) >= 0) held = [wantEdit].concat(held.filter(function (x) { return x !== wantEdit; }));
+      var busy = el('p', { class: 'x-epc-wait' }, [el('span', { class: 'x-spin' }), T('j_reading')]); mine.parentNode.parentNode.insertBefore(busy, mine.parentNode); busy.hidden = form.hidden;
+      for (var i = 0; i < held.length; i += (i ? 6 : 1)) {
+       var got = await Promise.all(held.slice(i, i + (i ? 6 : 1)).map(lookup));
+       for (var g = 0; g < got.length; g++) { var h = got[g]; if (!h) continue;
+        await (async function (h) {
           var btn = el('button', { type: 'button', class: 'x-btn x-btn-ghost', text: T('j_unpublish') });
           btn.addEventListener('click', async function () {
             if (!confirm(T('j_confirm_unpublish', h.title))) return;
             try { var tx = buildBurnTx(window.Fleet, { boxes: await wallet.get_utxos(), address: await wallet.get_change_address(), height: await wallet.get_current_height(), tokenId: h.id }); var id = await wallet.submit_tx(await wallet.sign_tx(tx)); forgetPosts(); btn.disabled = true; btn.textContent = T('j_unpublishing'); status.textContent = T('j_unpublish_sent', id); } catch (e) { status.textContent = e.info || e.message || String(e); }
           });
           var edit = el('button', { type: 'button', class: 'x-btn x-btn-ghost', text: T('j_edit') });
-          edit.addEventListener('click', async function () {
+          var startEdit = async function () {
             try {
               var body = await textOf(h), set = function (n, v) { form.elements[n].value = v; };
               set('kind', h.kind); set('title', h.title); set('summary', h.summary); set('image', h.image); set('body', body); set('xh', h.xh); set('tg', h.tg);
@@ -469,13 +479,18 @@
               editing = h.kind === 'profile' ? '' : h.id;                      // a newer profile simply takes over
               editNote.textContent = ''; editNote.hidden = !editing;
               if (editing) { var stop = el('button', { type: 'button', class: 'x-btn x-btn-ghost', text: T('j_edit_cancel') }); stop.addEventListener('click', function () { editing = ''; editNote.hidden = true; refresh(); }); editNote.appendChild(el('span', { text: T('j_editing', h.title) + ' ' })); editNote.appendChild(stop); }
+              form.hidden = false; wait.hidden = true; busy.hidden = false;
               await refresh(); form.scrollIntoView({ behavior: 'smooth' });
-            } catch (e) { status.textContent = e.message || String(e); }
-          });
-          if (h.id === wantEdit) { wantEdit = ''; found = true; edit.click(); }
+            } catch (e) { form.hidden = false; wait.hidden = true; status.textContent = e.message || String(e); }
+          };
+          edit.addEventListener('click', startEdit);
           mine.appendChild(el('li', {}, [h.kind === 'profile' ? el('span', { text: T('j_profile') + ': ' }) : null, h.kind === 'profile' ? el('span', { text: h.title }) : el('a', { href: '/' + LANG + '/articles/read/?id=' + h.id, text: h.title }), ' ', edit, ' ', btn]));
+          $('epc-mine-wrap').hidden = false;
+          if (h.id === wantEdit) { wantEdit = ''; found = true; await startEdit(); }
         })(h);
+       }
       }
+      busy.remove(); form.hidden = false; wait.hidden = true;
       $('epc-mine-wrap').hidden = !mine.children.length;
       if (wantEdit && !found) { wantEdit = ''; status.textContent = T('j_edit_not_yours'); }
     }

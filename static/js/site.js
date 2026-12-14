@@ -213,12 +213,12 @@
     var say = function (key, a, b) { return btn.getAttribute('data-' + key).replace('{0}', a).replace('{1}', b); };
     var hex = function (buf) { return Array.prototype.map.call(new Uint8Array(buf), function (x) { return (x < 16 ? '0' : '') + x.toString(16); }).join(''); };
     btn.addEventListener('click', function () {
-      btn.disabled = true; list.textContent = '';
+      btn.disabled = true; list.textContent = ''; var stamp = Date.now();
       fetch(btn.getAttribute('data-verify'), { cache: 'no-store' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (m) {
         var names = Object.keys(m.files || {}).filter(function (n) { return /^\/(js|css|community)\/[\w.\/-]+$/.test(n) && n.indexOf('..') < 0; }), bad = [];
         out.textContent = say('run', names.length);
         return names.reduce(function (p, n) {
-          return p.then(function () { return fetch(n, { cache: 'no-store' }); }).then(function (r) { return r.ok ? r.arrayBuffer() : null; })
+          return p.then(function () { return fetch(n + '?verify=' + stamp, { cache: 'no-store' }); })   // the query makes a CDN fetch the file from the host instead of answering from its own cache.then(function (r) { return r.ok ? r.arrayBuffer() : null; })
             .then(function (b) { return b ? crypto.subtle.digest('SHA-256', b) : null; }).then(function (d) { if (!d || hex(d) !== m.files[n]) bad.push(n); }).catch(function () { bad.push(n); });
         }, Promise.resolve()).then(function () {
           out.textContent = bad.length ? say('bad', bad.length, names.length) : say('ok', names.length);
