@@ -76,13 +76,20 @@ function languageMenu(lang, alternates) {
   const items = LANGS.map(l => `<li><a href="${alternates[l] || `/${l}/`}" lang="${l}"${l === lang ? ' aria-current="true"' : ''}>${esc(site.languages[l])}</a></li>`).join('');
   return `<div class="x-lang" data-dropdown><button type="button" class="x-lang-btn" aria-haspopup="true" aria-expanded="false" aria-label="Language: ${esc(site.languages[lang])}"><span>${lang.toUpperCase()}</span><svg width="12" height="7" viewBox="0 0 17 10" aria-hidden="true"><path fill="currentColor" d="M0 1.415 8.485 9.9l8.485-8.485L15.556 0 8.485 7.072 1.414 0 0 1.415Z"/></svg></button><ul class="x-lang-list" hidden>${items}</ul></div>`;
 }
+const NAV = (yaml.load(read('site/nav.yml')) || {}).doors || [];
+const navHref = (h, lang) => String(h).replace('{lang}', lang);
+const navA = (l, lang) => { const h = navHref(l.href, lang), ext = /^https?:/.test(h); return `<a href="${esc(h)}"${ext ? ' target="_blank" rel="noopener noreferrer"' : ''}>${t(lang, l.label)}</a>`; };
+const CHEV = '<svg width="10" height="6" viewBox="0 0 17 10" aria-hidden="true"><path fill="currentColor" d="M0 1.415 8.485 9.9l8.485-8.485L15.556 0 8.485 7.072 1.414 0 0 1.415Z"/></svg>';
+const navHeader = lang => `<nav class="x-nav" aria-label="Main">${NAV.map(d => `<div class="x-nav-item" data-dropdown data-section="${esc(navHref(d.href, lang).split('/')[2] || '')}"><button type="button" aria-haspopup="true" aria-expanded="false">${t(lang, d.label)}${CHEV}</button><ul hidden>${d.links.map(l => `<li>${navA(l, lang)}</li>`).join('')}</ul></div>`).join('')}</nav>`;
+const navFooter = lang => `<div class="x-ft-nav">${NAV.map(d => `<div><p>${navA(d, lang)}</p><ul>${d.links.map(l => `<li>${navA(l, lang)}</li>`).join('')}</ul></div>`).join('')}</div>`;
+const SEARCH_ICON = '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>';
+const searchButton = lang => `<button type="button" class="x-hd-search" data-search-open aria-label="${t(lang, 'n_search')}">${SEARCH_ICON}</button>`;
+const searchPanel = lang => `<div class="x-search" data-search hidden><div class="x-search-box" role="dialog" aria-label="${t(lang, 'n_search')}"><label class="x-search-field">${SEARCH_ICON}<input type="search" placeholder="${t(lang, 'n_search_ph')}" aria-label="${t(lang, 'n_search')}" autocomplete="off"><button type="button" data-search-close aria-label="Close">✕</button></label><ul class="x-search-results" data-none="${t(lang, 'n_search_none')}"></ul></div></div>`;
 const themeToggle = lang => `<button type="button" class="x-theme" data-theme-toggle aria-label="${t(lang, 'theme')}"><span class="x-theme-knob"></span></button>`;
 const menuButton = lang => `<button type="button" class="x-menu-btn" data-menu-toggle aria-label="${t(lang, 'open_menu')}" aria-expanded="false"><svg width="50" height="25" xmlns="http://www.w3.org/2000/svg" class="fill-current text-black dark:text-white"><path d="M0 0h50v3H0zM0 11h50v3H0zM0 22h50v3H0z"></path></svg></button>`;
 function mobileMenu(lang, alternates) {
-  const L = (href, key) => `<a href="${href}">${t(lang, key)}</a>`;
   return `<nav class="x-menu" data-menu hidden><div class="x-menu-inner">
-  <div class="x-menu-main">${L(`/${lang}/community/`, 'h_community')}${L(`/${lang}/get-erg/`, 'h_get_erg')}${L(`/${lang}/discover/`, 'h_discover')}${L(`/${lang}/ecosystem/`, 'h_ecosystem')}${L(`/${lang}/blog/`, 'h_blog')}${L(`/${lang}/news/`, 'news')}${L(`/${lang}/articles/`, 'h_articles')}</div>
-  <div class="x-menu-sub">${L(`/${lang}/get-erg/#Wallets`, 'h_wallets')}${L(`/${lang}/get-erg/#Exchanges`, 'h_exchanges')}<a href="https://docs.ergoplatform.org/" target="_blank" rel="noreferrer">${t(lang, 'h_documentation')}</a><a href="https://ergoland.ergoplatform.com/" target="_blank" rel="noreferrer">${t(lang, 'h_ergoland')}</a></div>
+  <div class="x-menu-groups">${NAV.map(d => `<div><p>${navA(d, lang)}</p>${d.links.map(l => navA(l, lang)).join('')}</div>`).join('')}</div>
   <div class="x-menu-langs">${LANGS.map(l => `<a href="${alternates[l] || `/${l}/`}"${l === lang ? ' aria-current="true"' : ''}>${esc(site.languages[l])}</a>`).join('')}</div>
 </div></nav>`;
 }
@@ -130,9 +137,9 @@ const built = [];
 function page({ lang, urlPath, title, description, content, backdrop, wrap, source, alternates, scripts = [], image, noindex }) {
   const alt = alternates || {};
   const blocks = {
-    'language-menu': languageMenu(lang, alt), 'theme-toggle': themeToggle(lang), 'menu-button': menuButton(lang), 'mobile-menu': mobileMenu(lang, alt),
+    'language-menu': languageMenu(lang, alt), 'nav': navHeader(lang), 'nav-footer': navFooter(lang), 'search-button': searchButton(lang), 'theme-toggle': themeToggle(lang), 'menu-button': menuButton(lang), 'mobile-menu': mobileMenu(lang, alt),
     'footer-blog': footerList(lang, postsFor(lang)), 'footer-news': footerList(lang, newsFor(lang)),
-    'edit-link': source ? `<li class="mr-6"><a href="${site.repo}/edit/${site.branch}/${source.split('/').map(encodeURIComponent).join('/')}" rel="noopener" target="_blank"><span class="text-black dark:text-gray-300 cursor-pointer">${t(lang, 'edit_page')}</span></a></li>` : '',
+    'edit-link': source ? `<li><a href="${site.repo}/edit/${site.branch}/${source.split('/').map(encodeURIComponent).join('/')}" rel="noopener" target="_blank">${t(lang, 'edit_page')}</a></li>` : '',
     'latest-posts': `<div class="x-grid">${postsFor(lang).slice(0, 3).map(p => postCard(p, lang)).join('')}</div>`,
     'latest-news': `<div class="x-grid">${newsFor(lang).slice(0, 3).map(n => newsCard(n, lang)).join('')}</div>`,
   };
@@ -157,20 +164,19 @@ ${Object.entries(alt).map(([l, u]) => `<link rel="alternate" hreflang="${l}" hre
 <meta property="og:url" content="${esc(canonical)}">
 <meta property="og:type" content="website">
 ${image ? `<meta property="og:image" content="${esc(image.startsWith('/') ? site.baseUrl + image : image)}">\n<meta name="twitter:card" content="summary_large_image">\n` : ''}<link rel="icon" href="/favicon.ico">
-<link rel="preload" href="/fonts/Vinila-Bd-Ex.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/fonts/Vinila-Rg-Ex.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/fonts/roboto-v29-latin-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script src="${asset('/js/theme.js')}"></script>
 <link rel="stylesheet" href="${asset('/css/site.css')}">
 <link rel="stylesheet" href="${asset('/css/extra.css')}">
+<link rel="stylesheet" href="${asset('/css/theme2.css')}">
 </head>
 <body data-lang="${lang}" data-explorer-api="${esc(site.explorerApi)}" data-explorer-ui="${esc(site.explorerUi)}">
 <div id="__next"><div class="${esc(wrap || '')}">
-${fill(back, ctx)}
-<main class="overflow-hidden min-h-screen">
 ${fill(partial('header'), ctx)}
 ${blocks['mobile-menu']}
-<div class="h-[6em] md:h-[9em]"></div>
+${searchPanel(lang)}
+<main class="min-h-screen">
 <div class="flex-grow">
 ${fill(content, ctx)}
 </div>

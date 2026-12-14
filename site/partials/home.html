@@ -1,0 +1,37 @@
+<div class="x-home">
+  <section class="x-hero">
+    <div class="x-hero-copy">
+      <p class="x-kicker">{{t hm_kicker}}</p>
+      <h1>{{t hm_title}}</h1>
+      <button type="button" class="x-hero-search" data-search-open><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>{{t n_search_ph}}</span></button>
+      <p class="x-hero-text">{{t hm_text}}</p>
+    </div>
+    <div class="x-hero-media" id="HomeHero" aria-hidden="true">
+      <img alt="" class="home-hero-poster-light" src="/assets/home/hero-poster-light.webp" width="1920" height="1080">
+      <img alt="" class="home-hero-poster-dark" src="/assets/home/hero-poster-dark.webp" width="1920" height="1080">
+      <video class="home-hero-video" muted loop playsinline preload="none" tabindex="-1" data-hero-video data-dark="/assets/home/hero-dark-mobile.mp4" data-light="/assets/home/hero-light-mobile.mp4"></video>
+    </div>
+  </section>
+  <section class="x-doors">
+    <div class="x-door"><h2>{{t hm_use}}</h2><p>{{t hm_use_text}}</p><a href="/{{lang}}/get-erg/#Wallets"><span>{{t n_wallets}}</span><svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="/{{lang}}/get-erg/#Exchanges"><span>{{t n_exchanges}}</span><svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="https://ergoland.ergoplatform.com/" target=_blank rel=noopener><span>{{t n_dapps}}</span><svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+    <div class="x-door"><h2>{{t hm_build}}</h2><p>{{t hm_build_text}}</p><a href="https://docs.ergoplatform.com/" target=_blank rel=noopener><span>{{t n_docs}}</span><svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="/{{lang}}/discover/#GrantsAndBounties"><span>{{t f_grants_bounties}}</span><svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="/{{lang}}/discover/#Documents"><span>{{t f_documents}}</span><svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+    <div class="x-door"><h2>{{t hm_run}}</h2><p>{{t hm_run_text}}</p><a href="https://docs.ergoplatform.com/node/install/" target=_blank rel=noopener><span>{{t n_node}}</span><svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="/{{lang}}/get-erg/#Mining"><span>{{t f_mining}}</span><svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="/{{lang}}/discover/#Explore"><span>{{t n_explorers}}</span><svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+    <div class="x-door x-door-dark"><h2>{{t hm_join}}</h2><p>{{t hm_join_text}}</p><a href="/{{lang}}/articles/"><span>{{t n_posts}}</span><svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="/{{lang}}/articles/submit/"><span>{{t n_write}}</span><svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="/{{lang}}/community/#JoinUs"><span>{{t f_join_our_channels}}</span><svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+  </section>
+  <section class="x-latest" data-epc="latest">
+    <div class="x-sec-head"><h2>{{t hm_latest}}</h2><a href="/{{lang}}/articles/">{{t hm_latest_all}}</a></div>
+    <div id="epc-latest" class="x-latest-grid"></div>
+    <p id="epc-status" class="x-latest-note" role="status">{{t hm_latest_note}}</p>
+  </section>
+  <section class="x-owned">
+    <div><p class="x-kicker">{{t hc_kicker}}</p><h2>{{t hc_title}}</h2><p>{{t hc_text}}</p>
+      <p class="x-owned-links"><a href="/{{lang}}/manifesto/">{{t n_manifesto}} <svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="/{{lang}}/about/">{{t n_why}} <svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p></div>
+    <div class="x-facts"><div><b>{{t hm_fact1}}</b><span>{{t hm_fact1_text}}</span></div><div><b>{{t hm_fact2}}</b><span>{{t hm_fact2_text}}</span></div><div><b>{{t hm_fact3}}</b><span>{{t hm_fact3_text}}</span></div></div>
+  </section>
+  <section class="x-net">
+    <div class="x-net-head"><b>{{t hm_net}}</b><span>{{t hm_net_note}}</span></div>
+    <div><b data-net="hash">&ndash;</b><span>{{t hm_net_hash}}</span></div>
+    <div><b data-net="tx">&ndash;</b><span>{{t hm_net_tx}}</span></div>
+    <div><b data-net="supply">&ndash;</b><span>{{t hm_net_supply}}</span></div>
+  </section>
+</div>

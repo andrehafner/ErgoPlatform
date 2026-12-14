@@ -177,6 +177,23 @@
     } catch (e) { status.textContent = e.message || String(e); }
   }
 
+  // ---------- home page: the three newest posts ----------
+  async function latestBox(root) {
+    var status = $('epc-status'), grid = $('epc-latest'), note = status.textContent;
+    try {
+      var L = await lists(); if (!Object.keys(L.passes).length) return;
+      var posts = await loadFeed(function () {}), shown = 0;
+      for (var i = 0; i < posts.length && shown < 3; i++) {
+        var h = posts[i];
+        if (!(await stillExists(h.id).catch(function () { return true; }))) continue;
+        var who = h.authorName || shortAddr(h.author);
+        grid.appendChild(el('a', { href: '/' + LANG + '/articles/read/?id=' + h.id }, [el('small', { text: who }), el('b', { text: h.title }), el('span', { text: h.summary })]));
+        shown++;
+      }
+      status.textContent = shown ? note : 'No posts yet. Be the first to publish one.';
+    } catch (e) { status.textContent = note; }
+  }
+
   // ---------- page: read ----------
   async function readPage(root) {
     var status = $('epc-status'), box = $('epc-post');
@@ -307,5 +324,5 @@
 
   window.EPC = { buildMintTx: buildMintTx, buildBurnTx: buildBurnTx, packPost: packPost, headerFromTx: headerFromTx, textOf: textOf, renderMarkdown: renderMarkdown, regBytes: regBytes };
   var app = document.querySelector('[data-epc]');
-  if (app) ({ feed: feedPage, read: readPage, submit: submitPage })[app.getAttribute('data-epc')](app);
+  if (app) ({ feed: feedPage, read: readPage, submit: submitPage, latest: latestBox })[app.getAttribute('data-epc')](app);
 })();

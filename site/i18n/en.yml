@@ -35,10 +35,10 @@ f_legal: Legal
 h_articles: COMMUNITY POSTS
 edit_page: Edit this page on GitHub
 read_more: Read more
-back_to_blog: Back to all posts
+back_to_blog: Blog (Archived)
 no_posts: No posts yet.
-news: NEWS
-blog: BLOG
+news: News (Archived)
+blog: Blog (Archived)
 posts_by_tag: Posts tagged
 open_menu: Open menu
 theme: Switch light / dark
@@ -54,3 +54,51 @@ hc_kicker: COMMUNITY OWNED
 hc_title: Owned by no one. Run by everyone.
 hc_text: No company, no CEO, no central entity. Ergo is built, funded and steered in the open by the people who use it — and they write this site too.
 hc_cta: READ COMMUNITY POSTS
+n_use: Use
+n_build: Build
+n_run: Run
+n_about: About
+n_posts: Community posts
+n_write: Write a post
+n_wallet_app: Ergo Wallet App
+n_dapps: dApps on ErgoLand
+n_github: GitHub
+n_node: Run a node
+n_explorers: Explorers
+n_why: Why Ergo
+n_manifesto: Manifesto
+n_blog_archived: Blog (Archived)
+n_news_archived: News (Archived)
+n_search: Search
+n_search_ph: Search wallets, guides, posts
+n_search_none: Nothing found.
+hm_kicker: PEER TO PEER. NO ONE IN THE MIDDLE.
+hm_title: What do you want to do with Ergo?
+hm_text: A smart contract network with no company, no pre-mine and no gatekeeper. Every part of it can be run by you.
+hm_use: Use it
+hm_use_text: Keep your own keys and pay anyone directly.
+hm_build: Build on it
+hm_build_text: Contracts, tools and funding for good ideas.
+hm_run: Run it
+hm_run_text: The network is its volunteers. Join them.
+hm_join: Join in
+hm_join_text: Read, write and decide with everyone else.
+hm_latest: From the community
+hm_latest_all: All posts
+hm_latest_note: Posts are minted by community members and read live from the Ergo blockchain.
+hm_net: The network, right now
+hm_net_note: Read live from the public explorer
+hm_net_hash: Hash rate
+hm_net_tx: Transactions / day
+hm_net_supply: ERG in circulation
+hm_fact1: Fair launch, 2019
+hm_fact1_text: No ICO and no pre-mine. Coins enter only through mining.
+hm_fact2: Proof of work
+hm_fact2_text: Autolykos, built for ordinary graphics cards.
+hm_fact3: Written by its users
+hm_fact3_text: Posts on this site are minted by community members.
+n_community: Community
+n_wallets: Wallets
+n_exchanges: Exchanges
+n_docs: Documentation
+n_ecosystem: Ecosystem overview

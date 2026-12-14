@@ -10,9 +10,10 @@
     try { localStorage.setItem('theme', dark ? 'dark' : 'light'); } catch (e) {}
   });
 
-  // language dropdown
+  // dropdowns (language, main navigation)
   on('[data-dropdown] > button', 'click', function (e, btn) {
     var list = btn.parentNode.querySelector('ul'); var open = list.hidden;
+    doc.querySelectorAll('[data-dropdown] > ul').forEach(function (l) { l.hidden = true; l.parentNode.querySelector('button').setAttribute('aria-expanded', 'false'); });
     list.hidden = !open; btn.setAttribute('aria-expanded', String(open)); e.stopPropagation();
   });
   doc.addEventListener('click', function () { doc.querySelectorAll('[data-dropdown] > ul').forEach(function (l) { l.hidden = true; }); });
@@ -26,9 +27,37 @@
 
   // mark the current section in the main navigation
   var here = location.pathname.split('/')[2] || '';
-  doc.querySelectorAll('header a[target="_self"]').forEach(function (a) {
-    if (here && a.getAttribute('href').split('/')[2] === here) a.classList.add('underline');
-  });
+  var doorOf = { articles: 'community', 'ergo-wallet-app': 'get-erg', ecosystem: 'get-erg', manifesto: 'about', blog: 'about', news: 'about', tags: 'about' };
+  doc.querySelectorAll('.x-nav-item').forEach(function (it) { if (here && it.getAttribute('data-section') === (doorOf[here] || here)) { if (!doc.querySelector('.x-nav-item.is-here')) it.classList.add('is-here'); } });
+
+  // search: the build writes /<lang>/search.json; nothing is sent anywhere
+  (function () {
+    var panel = doc.querySelector('[data-search]'); if (!panel) return;
+    var input = panel.querySelector('input'), list = panel.querySelector('ul'), data = null, lang = doc.body.getAttribute('data-lang') || 'en';
+    function open() { panel.hidden = false; input.value = ''; list.textContent = ''; input.focus(); if (!data) fetch('/' + lang + '/search.json').then(function (r) { return r.json(); }).then(function (d) { data = d; run(); }).catch(function () { data = []; }); }
+    function close() { panel.hidden = true; }
+    function run() {
+      var q = input.value.trim().toLowerCase().split(/\s+/).filter(Boolean); list.textContent = '';
+      if (!q.length || !data) return;
+      var hits = [];
+      data.forEach(function (p) {
+        var t = (p.t || '').toLowerCase(), x = (p.x || '').toLowerCase(), score = 0;
+        for (var i = 0; i < q.length; i++) { if (t.indexOf(q[i]) >= 0) score += 5; else if (x.indexOf(q[i]) >= 0) score += 1; else return; }
+        if (!/\/(blog|news|tags)\//.test(p.u)) score += 3;
+        hits.push([score, p]);
+      });
+      hits.sort(function (a, b) { return b[0] - a[0]; });
+      if (!hits.length) { var n = doc.createElement('li'); n.className = 'x-none'; n.textContent = list.getAttribute('data-none'); list.appendChild(n); return; }
+      hits.slice(0, 12).forEach(function (h) {
+        var li = doc.createElement('li'), a = doc.createElement('a'), b = doc.createElement('b'), s = doc.createElement('span');
+        a.href = h[1].u; b.textContent = h[1].t || h[1].u; s.textContent = (h[1].x || '').slice(0, 140); a.appendChild(b); a.appendChild(s); li.appendChild(a); list.appendChild(li);
+      });
+    }
+    on('[data-search-open]', 'click', open); on('[data-search-close]', 'click', close);
+    panel.addEventListener('click', function (e) { if (e.target === panel) close(); });
+    input.addEventListener('input', run);
+    doc.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); if (e.key === '/' && panel.hidden && !/input|textarea/i.test((e.target.tagName || ''))) { e.preventDefault(); open(); } });
+  })();
 
   // carousels (markup comes from the original design: .swiper > .swiper-wrapper > .swiper-slide)
   doc.querySelectorAll('.swiper').forEach(function (sw) {
@@ -94,12 +123,13 @@
     });
   });
   // live network numbers (home page) and the mining calculator (get-erg page), from the public explorer API
-  var info = doc.getElementById('HomeInfo'), calc = doc.getElementById('MiningCalculator');
-  if (info || calc) {
+  var info = doc.getElementById('HomeInfo'), calc = doc.getElementById('MiningCalculator'), net2 = doc.querySelectorAll('[data-net]');
+  if (info || calc || net2.length) {
     var api = doc.body.getAttribute('data-explorer-api') || 'https://api.ergoplatform.com';
     var num = function (n, d) { return n.toLocaleString('en-US', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0 }); };
     var REWARD = 3;   // ERG per block
     fetch(api + '/info').then(function (r) { return r.json(); }).then(function (net) {
+      net2.forEach(function (el) { var k = el.getAttribute('data-net'); el.textContent = k === 'hash' ? num(net.hashRate / 1e12, 2) + ' TH/s' : k === 'tx' ? num(net.transactionAverage) : num(Math.round(net.supply / 1e9)); });
       if (info) {
         var values = [null, num(Math.round(net.supply / 1e9)), num(net.transactionAverage), num(net.hashRate / 1e12, 2) + ' TH/s'];
         info.querySelectorAll('.inline-grid').forEach(function (grid, k) {
