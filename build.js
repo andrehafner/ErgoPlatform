@@ -125,6 +125,13 @@ function contributorsBlock(lang) {
   const list = (JSON.parse(read('community/tokens.json')).tokens || []).filter(m => /^[0-9a-f]{64}$/.test(m.id || ''));
   return `<div class="x-cards x-members">${list.map(m => `<div class="x-card" data-member="${m.id}"><b>${esc(m.name || '')}</b><span data-count>&nbsp;</span><ul></ul><a href="${esc(site.explorerUi)}/en/token/${m.id}" target="_blank" rel="noopener noreferrer">${t(lang, 'co_token')}${svg('arrow')}</a></div>`).join('')}</div>`;
 }
+// "Popular services": the projects featured on ErgoLand. tools/snapshot-featured.js refreshes
+// .cache/featured.json before a build; site/data/featured.json is the copy used when it could not.
+function featuredBlock(lang) {
+  let list = [];
+  for (const f of ['.cache/featured.json', 'site/data/featured.json']) if (exists(f)) { try { const d = JSON.parse(read(f)); if (Array.isArray(d) && d.length) { list = d; break; } } catch (e) {} }
+  return `<div class="x-cards x-cards-3 x-services">${list.filter(p => /^https:\/\//.test(p.url || '')).slice(0, 12).map(p => `<div class="x-card">${/^https:\/\//.test(p.logo || '') ? `<img src="${esc(p.logo)}" alt="" width="44" height="44" loading="lazy" data-hide-broken>` : ''}<b>${esc(p.name)}</b><span>${esc(p.description || '')}</span><a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer nofollow">${esc(p.url.replace(/^https:\/\/(www\.)?/, '').replace(/\/.*$/, ''))}${svg('arrow')}</a></div>`).join('')}</div>`;
+}
 function fill(html, ctx) {
   // {{svg name}}  {{t key}}  {{lang}}  and named blocks
   return fillRaw(html, ctx).replace(/(<\/a>|<\/em>|<\/b>)[ \t]+([.,;:!?。，])/g, '$1$2');   // no gap before punctuation that follows a link
@@ -137,6 +144,7 @@ function fillRaw(html, ctx) {
     if (name === 'links') return linksBlock(arg);
     if (name === 'links-file') return linksBlock(arg, arg);
     if (name === 'contributors') return contributorsBlock(ctx.lang);
+    if (name === 'featured') return featuredBlock(ctx.lang);
     if (name === 'verify-url') return VERIFY_URL;
     if (name === 'partial') return exists(`site/partials/${arg}.html`) ? fillRaw(partial(arg), ctx) : m;
     if (name === 't') return t(ctx.lang, arg);

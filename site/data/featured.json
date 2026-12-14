@@ -1,0 +1,50 @@
+[
+ {
+  "name": "Rosen Bridge",
+  "description": "Rosen Bridge, an open-source protocol for cross-chain asset transfers.",
+  "url": "https://rosen.tech",
+  "logo": "https://ergoland.ergoplatform.com/logo/project/rosenbridge.svg"
+ },
+ {
+  "name": "ErgoDEX",
+  "description": "Non-custodial DEX aggregator on Ergo. Best route across every pool, one transaction, signed only by your wallet.",
+  "url": "https://ergodex.io",
+  "logo": "https://ergoland.ergoplatform.com/logo/project/ergodex.png"
+ },
+ {
+  "name": "SigmaUSD",
+  "description": "Experience the latest advancements in Stablecoins.",
+  "url": "https://sigmausd.io",
+  "logo": "https://ergoland.ergoplatform.com/logo/project/sigmausd.svg"
+ },
+ {
+  "name": "Crux Finance",
+  "description": "Track your portolio and interact with DeFi in one place. Set alerts, place orders, monitor P&L, and even print tax reports.",
+  "url": "https://cruxfinance.io",
+  "logo": "https://ergoland.ergoplatform.com/logo/project/cruxfinance.png"
+ },
+ {
+  "name": "Mew Finance",
+  "description": "The cutest decentralized finance on the Ergo Blockchain!",
+  "url": "https://mewfinance.com",
+  "logo": "https://ergoland.ergoplatform.com/logo/project/mewfinance.png"
+ },
+ {
+  "name": "Duckpools",
+  "description": "Decentralized Lending on Ergo.",
+  "url": "https://www.duckpools.io",
+  "logo": "https://ergoland.ergoplatform.com/logo/project/duckpools.png"
+ },
+ {
+  "name": "SigmaFi",
+  "description": "A set of decentralized financial contracts which leverage the eUTXO model to allow for easy to use P2P DeFi.",
+  "url": "https://sigmafi.app",
+  "logo": "https://ergoland.ergoplatform.com/logo/project/sigmafi.svg"
+ },
+ {
+  "name": "Voltpay",
+  "description": "Convert cryptocurrency to gift cards instantly. Secure & trusted platform.",
+  "url": "https://voltpay-4kn.pages.dev",
+  "logo": "https://ergoland.ergoplatform.com/logo/project/voltpay.png"
+ }
+]
