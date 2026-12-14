@@ -458,3 +458,4 @@ ho_v_note: "Ein unehrlicher Host könnte auch diesen Button verändern, betracht
 j_edit_this: "Autor? Beitrag bearbeiten"
 j_edit_connect: "Verbinde das Wallet, das diesen Beitrag hält, um ihn zu bearbeiten."
 j_edit_not_yours: "Dieses Wallet hält den Beitrag nicht und kann ihn daher nicht bearbeiten."
+j_stale: "Die letzte Transaktion deines Wallets ist noch nicht bestätigt, daher sind die Coins noch belegt. Warte etwa zwei Minuten und drücke den Button erneut. Es wurde nichts gesendet und dein Text ist noch da."

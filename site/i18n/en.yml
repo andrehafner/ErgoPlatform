@@ -461,3 +461,4 @@ ho_v_note: "A dishonest host could change this button too, so treat a pass as a 
 j_edit_this: "Author? Edit this post"
 j_edit_connect: "Connect the wallet that holds this post to edit it."
 j_edit_not_yours: "This wallet does not hold that post, so it cannot edit it."
+j_stale: "Your wallet's last transaction has not confirmed yet, so its coins are still busy. Wait about two minutes and press the button again. Nothing was sent and your text is still here."

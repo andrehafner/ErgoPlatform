@@ -458,3 +458,4 @@ ho_v_note: "Host yang tidak jujur bisa saja mengubah tombol ini juga, jadi angga
 j_edit_this: "Penulis? Edit postingan ini"
 j_edit_connect: "Hubungkan dompet yang menyimpan postingan ini untuk mengeditnya."
 j_edit_not_yours: "Dompet ini tidak menyimpan postingan tersebut, jadi tidak dapat mengeditnya."
+j_stale: "Transaksi terakhir dompet Anda belum terkonfirmasi, sehingga koinnya masih terpakai. Tunggu sekitar dua menit lalu tekan tombolnya lagi. Tidak ada yang terkirim dan teks Anda masih ada di sini."

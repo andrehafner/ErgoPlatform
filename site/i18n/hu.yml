@@ -458,3 +458,4 @@ ho_v_note: "Egy tisztességtelen üzemeltető ezt a gombot is megváltoztathatja
 j_edit_this: "Te vagy a szerző? Bejegyzés szerkesztése"
 j_edit_connect: "Csatlakoztasd azt a tárcát, amelyben ez a bejegyzés van, hogy szerkeszthesd."
 j_edit_not_yours: "Ebben a tárcában nincs meg ez a bejegyzés, ezért nem szerkesztheti."
+j_stale: "A tárcád legutóbbi tranzakciója még nincs megerősítve, ezért az érméi még foglaltak. Várj körülbelül két percet, és nyomd meg újra a gombot. Semmi sem lett elküldve, a szöveged megmaradt."

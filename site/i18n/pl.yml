@@ -458,3 +458,4 @@ ho_v_note: "Nieuczciwy host mógłby zmienić także ten przycisk, więc pozytyw
 j_edit_this: "Autor? Edytuj ten wpis"
 j_edit_connect: "Połącz portfel, w którym znajduje się ten wpis, aby go edytować."
 j_edit_not_yours: "Ten portfel nie zawiera tego wpisu, więc nie może go edytować."
+j_stale: "Ostatnia transakcja Twojego portfela nie została jeszcze potwierdzona, więc jego środki są nadal zajęte. Odczekaj około dwóch minut i naciśnij przycisk ponownie. Nic nie zostało wysłane, a Twój tekst nadal tu jest."
