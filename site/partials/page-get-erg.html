@@ -1,0 +1,62 @@
+<div class="x-page">
+  <header class="x-ph" id="GetErgHero">
+    <p class="x-kicker">{{t p_g_kicker}}</p>
+    <h1>{{t p_g_title}}</h1>
+    <p class="x-lead">{{t p_g_lead}}</p>
+    <div class="x-cards x-cards-4">
+      <a class="x-card" href="#Wallets"><b>{{t p_g_wal}}</b><span>{{t p_g_wal_t}}</span>{{svg arrow}}</a>
+      <a class="x-card" href="#Exchanges"><b>{{t p_g_ex}}</b><span>{{t p_g_ex_t}}</span>{{svg arrow}}</a>
+      <a class="x-card" href="#Mining"><b>{{t p_g_mine}}</b><span>{{t p_g_mine_t}}</span>{{svg arrow}}</a>
+      <a class="x-card" href="/{{lang}}/ecosystem/"><b>{{t p_g_eco}}</b><span>{{t p_g_eco_t}}</span>{{svg arrow}}</a>
+    </div>
+  </header>
+
+  <section class="x-sec" id="Wallets">
+    <p class="x-kicker">{{t p_w_kicker}}</p>
+    <h2>{{t p_w_title}}</h2>
+    <p class="x-lead">{{t p_w_text}}</p>
+    <p class="x-sub">{{t p_w_note}}</p>
+    {{wallets}}
+    <p class="x-links"><a href="https://docs.ergoplatform.com/dev/wallets/" target="_blank" rel="noopener noreferrer">{{t p_w_which}}{{svg arrow}}</a><a href="/{{lang}}/blog/">{{t p_w_guides}}{{svg arrow}}</a></p>
+  </section>
+
+  <section class="x-sec" id="Exchanges">
+    <h2>{{t f_exchanges}}</h2>
+    <p class="x-lead">{{t g_exchanges_text}}</p>
+    {{exchanges}}
+    <p class="x-links"><a href="https://www.coingecko.com/en/coins/ergo#markets" target="_blank" rel="noopener noreferrer">{{t g_exchanges_cta}}{{svg arrow}}</a></p>
+  </section>
+
+  <section class="x-sec" id="Mining">
+    <h2>{{t p_m_title}}</h2>
+    <p class="x-lead">{{t p_m_welcome}}</p>
+    <p class="x-text">{{t p_m_text}}</p>
+    <p class="x-text">{{t p_m_start}}</p>
+    <p class="x-links">
+      <a href="https://docs.ergoplatform.com/mining/" target="_blank" rel="noopener noreferrer">{{t p_m_docs}}{{svg arrow}}</a>
+      <a href="https://miningpoolstats.stream/ergo" target="_blank" rel="noopener noreferrer">{{t p_m_stats}}{{svg arrow}}</a>
+      <a href="https://docs.ergoplatform.com/mining/emission/" target="_blank" rel="noopener noreferrer">{{t p_m_emission}}{{svg arrow}}</a>
+      <a href="https://discord.gg/ergo-platform-668903786361651200" target="_blank" rel="noopener noreferrer">{{t p_m_discord}}{{svg arrow}}</a>
+      <a href="https://www.reddit.com/r/erg_miners/" target="_blank" rel="noopener noreferrer">{{t p_m_reddit}}{{svg arrow}}</a>
+      <a href="/{{lang}}/blog/">{{t p_m_blog}}{{svg arrow}}</a>
+    </p>
+    <h3>{{t p_m_pools}}</h3>
+    {{links pools}}
+    <h3>{{t p_m_miners}}</h3>
+    {{links miners}}
+  </section>
+
+  <section class="x-band x-calc" id="MiningCalculator">
+    <div>
+      <h2>{{t p_mc_title}}</h2>
+      <p>{{t p_mc_text}}</p>
+      <label class="x-calc-in"><span>{{t p_mc_your}}</span><span class="x-calc-field"><input type="number" name="hashrate" id="hashrate" min="0" step="any" inputmode="decimal" placeholder="{{t p_mc_ph}}"><i>MH/s</i></span></label>
+    </div>
+    <dl class="x-calc-out">
+      <div class="x-calc-main"><dt>{{t p_mc_daily}}</dt><dd><b data-calc="erg">0.00 ERG</b> <span data-calc="usd"></span></dd></div>
+      <div><dt>{{t p_mc_price}}</dt><dd data-calc="price">&ndash;</dd></div>
+      <div><dt>{{t p_mc_reward}}</dt><dd data-calc="reward">&ndash;</dd></div>
+      <div><dt>{{t p_mc_net}}</dt><dd data-calc="hash">&ndash;</dd></div>
+    </dl>
+  </section>
+</div>

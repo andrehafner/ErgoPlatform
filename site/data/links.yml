@@ -1,0 +1,32 @@
+# Plain link lists used on the pages with {{links <name>}}.
+pools:
+  - { name: F2Pool, url: "https://www.f2pool.com/coin/ergo" }
+  - { name: 666 Pool, url: "https://www.666pool.cn/pool2" }
+  - { name: HeroMiners, url: "https://ergo.herominers.com/" }
+  - { name: Nanopool, url: "https://ergo.nanopool.org/" }
+  - { name: WoolyPooly, url: "https://woolypooly.com/#/coin/erg" }
+  - { name: 2Miners, url: "https://2miners.com/erg-mining-pool" }
+  - { name: Kryptex, url: "https://pool.kryptex.com/erg" }
+  - { name: K1Pool, url: "https://k1pool.com/" }
+  - { name: Sigmanauts Pool, url: "https://sigmanauts.com/mining/" }
+miners:
+  - { name: Rigel, url: "https://github.com/rigelminer/rigel" }
+  - { name: NanoMiner, url: "https://github.com/nanopool/nanominer/releases" }
+  - { name: NBMiner, url: "https://github.com/NebuTech/NBMiner/releases" }
+  - { name: SRBMiner-Multi, url: "https://github.com/doktor83/SRBMiner-Multi/releases" }
+  - { name: Team Red Miner, url: "https://github.com/todxx/teamredminer/releases/" }
+explorers:
+  - { name: Ergo Explorer, url: "https://explorer.ergoplatform.com/" }
+  - { name: SigmaSpace, note: alternative backend, url: "https://sigmaspace.io/en" }
+  - { name: ErgExplorer, note: alternative frontend, url: "https://ergexplorer.com" }
+documents:
+  - { name: Ergo Whitepaper, note: PDF, url: /docs/whitepaper.pdf }
+  - { name: Ergo in brief (teaser), note: PDF, url: /docs/teaser.pdf }
+  - { name: "Autolykos: the Ergo Proof-of-Work", note: PDF, url: /docs/ErgoPow.pdf }
+  - { name: "ErgoScript: a scripting language with zero-knowledge proofs", note: PDF, url: /docs/ErgoScript.pdf }
+  - { name: ErgoTree specification, note: PDF, url: /docs/ErgoTree.pdf }
+  - { name: Sigma-state protocols, note: PDF, url: /docs/sigmastate_protocols.pdf }
+  - { name: Advanced ErgoScript tutorial, note: PDF, url: /docs/AdvancedErgoScriptTutorial.pdf }
+  - { name: "ZeroJoin: combining Zerocoin and CoinJoin", note: PDF, url: /docs/CBT_2020_ZeroJoin_Combining_Zerocoin_and_CoinJoin_v3.pdf }
+  - { name: Ergo 白皮书 (中文), note: PDF, url: /docs/whitepaper_Ergo_cn.pdf }
+  - { name: Ergo 简介 (中文), note: PDF, url: /docs/teaser_cn.pdf }

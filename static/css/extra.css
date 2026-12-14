@@ -129,20 +129,6 @@ h1.x-title { font-size: clamp(48px, 9vw, 96px) !important; line-height: 1 !impor
 /* anchor jumps land below the sticky header */
 [id] { scroll-margin-top: 9.5em; }
 
-/* ecosystem page: smaller hero picture on the right, the dApps intro beside it */
-#EcosystemHero > div { justify-content: center; margin-top: 5.5rem; }
-#EcosystemHero img { width: min(420px, 78vw); height: auto; }
-#DApps { margin-bottom: 4rem; }
-@media (min-width: 900px) {
-  #EcosystemHero > div { justify-content: flex-end; margin-top: 1rem; padding-right: 2rem; }
-  #EcosystemHero img { width: min(520px, 42vw); }
-  #DApps { margin-top: calc(-1 * min(360px, 29vw)); margin-bottom: 9rem; }
-  #DApps > * { max-width: 52%; }
-  #DApps > p:first-child { font-size: 56px; }
-}
-
-html.dark #Wiki a.btn { color: #fff; }
-
 /* home hero: motion video over the still poster, and the community card */
 .home-hero-video { width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .6s; }
 .home-hero-video.is-playing { opacity: 1; }
