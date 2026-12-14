@@ -221,3 +221,13 @@ a.x-card:hover { border-color: var(--ink); } a.x-card:hover > .x-arrow { transfo
 .x-form input, .x-form textarea { margin: 0 !important; box-shadow: none; }
 .x-page .x-form { margin: 0; } .x-page .x-form textarea { font: 400 16px/1.5 var(--body); }
 @media (max-width: 640px) { .x-page .x-ex-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } .x-page .x-ex-card { padding: 14px; } }
+/* search: community posts read from the blockchain */
+.x-search-chain { border-bottom: 1px solid var(--line); }
+.x-search-chain > p { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0; padding: 12px 20px 0; font: 600 12px var(--body); letter-spacing: .08em; text-transform: uppercase; color: var(--ember); }
+.x-search-chain > p span { display: inline-flex; align-items: center; gap: 8px; font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--mute); }
+.x-search-chain > p span[hidden] { display: none; }
+.x-search-chain .x-search-results { max-height: none; }
+.x-spin { width: 14px; height: 14px; border: 2px solid var(--line); border-top-color: var(--orange); border-radius: 50%; animation: x-spin .8s linear infinite; }
+@keyframes x-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .x-spin { animation-duration: 3s; } }
+.x-search-chain:not([hidden]) + ul .x-none { display: none; }

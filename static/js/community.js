@@ -349,7 +349,7 @@
     refresh();
   }
 
-  window.EPC = { buildMintTx: buildMintTx, buildBurnTx: buildBurnTx, packPost: packPost, headerFromTx: headerFromTx, textOf: textOf, renderMarkdown: renderMarkdown, regBytes: regBytes };
+  window.EPC = { posts: publishedPosts, buildMintTx: buildMintTx, buildBurnTx: buildBurnTx, packPost: packPost, headerFromTx: headerFromTx, textOf: textOf, renderMarkdown: renderMarkdown, regBytes: regBytes };
   var app = document.querySelector('[data-epc]');
   if (app) ({ feed: feedPage, read: readPage, submit: submitPage, latest: function (root) { whenNear(root, function () { latestBox(root); }); } })[app.getAttribute('data-epc')](app);
 })();
