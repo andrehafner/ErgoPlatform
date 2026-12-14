@@ -229,4 +229,9 @@
       }).catch(function () { out.textContent = say('err'); }).then(function () { btn.disabled = false; });
     });
   })();
+  // a logo served by another site (the featured services): hide it if it does not load
+  [].forEach.call(doc.querySelectorAll('img[data-hide-broken]'), function (img) {
+    var hide = function () { img.hidden = true; };
+    if (img.complete && !img.naturalWidth) hide(); else img.addEventListener('error', hide);
+  });
 })();

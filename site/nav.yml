@@ -16,6 +16,7 @@ doors:
       - { label: n_wallets, href: "/{lang}/get-erg/#Wallets" }
       - { label: n_wallet_app, href: "/{lang}/ergo-wallet-app/" }
       - { label: n_exchanges, href: "/{lang}/get-erg/#Exchanges" }
+      - { label: n_services, href: "/{lang}/services/" }
       - { label: n_dapps, href: "https://ergoland.ergoplatform.com/" }
       - { label: n_ecosystem, href: "/{lang}/ecosystem/" }
   - label: n_build
@@ -38,6 +39,7 @@ doors:
     href: "/{lang}/about/"
     links:
       - { label: n_why, href: "/{lang}/about/" }
+      - { label: n_vision, href: "/{lang}/vision/" }
       - { label: n_manifesto, href: "/{lang}/manifesto/" }
       - { label: f_wiki, href: "https://ergonaut.space/" }
       - { label: n_blog_archived, href: "/{lang}/blog/" }

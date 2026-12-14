@@ -25,6 +25,8 @@ jobs:
       - run: npm ci --omit=dev --ignore-scripts
       - name: Read community posts from the blockchain (the build still works if this fails)
         run: node tools/snapshot-posts.js || echo "No snapshot this time"
+      - name: Read the featured services from ErgoLand (the build uses the saved copy if this fails)
+        run: node tools/snapshot-featured.js || echo "No featured snapshot this time"
       - run: node build.js
       - name: Publish dist/ to the live branch
         run: |

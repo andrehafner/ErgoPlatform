@@ -78,6 +78,20 @@ h1, h2, h3, .font-vinila-extended, .font-vinila-extended-bold, .font-vinila-exte
 .x-door a:hover { color: var(--ember); }
 .x-door-dark { background: #111; border-color: #111; color: #fff; } .x-door-dark p { color: #cfcfcf; } .x-door-dark a { color: #fff; border-color: #333; } .x-door-dark a:hover { color: #ff8a55; }
 .dark .x-door-dark { background: var(--orange); border-color: var(--orange); color: #111; } .dark .x-door-dark p, .dark .x-door-dark a { color: #111; border-color: rgba(0,0,0,.25); }
+/* home: five doors. "Get it" is the orange one with the start-here tag. */
+@media (min-width: 620px) { .x-doors-5 { grid-template-columns: repeat(2, 1fr); } .x-doors-5 > :first-child { grid-column: 1 / -1; } }
+@media (min-width: 900px) { .x-doors-5 { grid-template-columns: repeat(6, 1fr); } .x-doors-5 > * { grid-column: span 2; } .x-doors-5 > :first-child, .x-doors-5 > :nth-child(2) { grid-column: span 3; } }
+@media (min-width: 1240px) { .x-doors-5 { grid-template-columns: repeat(5, 1fr); } .x-doors-5 > *, .x-doors-5 > :first-child, .x-doors-5 > :nth-child(2) { grid-column: auto; } .x-doors-5 .x-door { padding: 22px 20px; } }
+.x-door { min-width: 0; } .x-door a span { min-width: 0; overflow-wrap: anywhere; } .x-door a svg { flex: none; margin-left: 10px; }
+.x-door-go, .dark .x-door-go { background: var(--orange); border-color: var(--orange); color: #111; }
+.x-door-go p, .x-door-go a, .dark .x-door-go p, .dark .x-door-go a { color: #111; border-color: rgba(0,0,0,.25); } .x-door-go a:hover, .dark .x-door-go a:hover { color: #111; text-decoration: underline; text-underline-offset: 4px; }
+.x-door.x-door-go .x-door-tag, .dark .x-door.x-door-go .x-door-tag { align-self: flex-start; margin: 0 0 10px; padding: 4px 10px; border-radius: 999px; background: #111; color: #fff; font: 700 11px var(--body); letter-spacing: .1em; }
+.x-vision { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 40px; padding: 26px 32px; border: 1px solid var(--line); border-radius: 16px; }
+.x-vision > div { flex: 1 1 360px; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.x-home .x-vision h2 { font: 700 24px var(--head) !important; } .x-vision p { margin: 0; font: 400 15px/1.5 var(--body); color: var(--mute); }
+.x-vision-links { display: flex; flex-wrap: wrap; gap: 6px 26px; } .x-vision-links a { display: inline-flex; gap: 8px; align-items: center; min-height: 44px; font: 600 15px var(--body); color: var(--ink) !important; text-decoration: underline; text-underline-offset: 4px; } .x-vision-links a:hover { color: var(--ember) !important; }
+.x-services .x-card img { width: 44px; height: 44px; border-radius: 10px; object-fit: contain; } .x-services .x-card img[hidden] { display: none; }
+@media (max-width: 640px) { .x-vision { padding: 22px; } }
 .x-sec-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-bottom: 18px; }
 .x-home .x-sec-head h2 { font: 700 30px var(--head) !important; }
 .x-sec-head a { font: 600 14px var(--body); color: var(--ember); }

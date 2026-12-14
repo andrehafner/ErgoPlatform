@@ -76,7 +76,7 @@ hm_kicker: PEER TO PEER. NO ONE IN THE MIDDLE.
 hm_title: What do you want to do with Ergo?
 hm_text: A smart contract network with no company, no pre-mine and no gatekeeper. Every part of it can be run by you.
 hm_use: Use it
-hm_use_text: Keep your own keys and pay anyone directly.
+hm_use_text: "Swap, lend, bridge and pay with no one in the middle."
 hm_build: Build on it
 hm_build_text: Contracts, tools and funding for good ideas.
 hm_run: Run it
@@ -462,3 +462,25 @@ j_edit_this: "Author? Edit this post"
 j_edit_connect: "Connect the wallet that holds this post to edit it."
 j_edit_not_yours: "This wallet does not hold that post, so it cannot edit it."
 j_stale: "Your wallet offered a coin that has already been spent, so the network refused the transaction. Nautilus has not caught up with your last transaction yet. Wait a minute or two, reload this page and try again. Nothing was sent."
+hm_get: "Get it"
+hm_get_text: "A wallet and your first ERG."
+hm_start: "START HERE"
+n_services: "Popular services"
+n_vision: "Vision"
+n_whitepaper: "Whitepaper"
+hv_kicker: "VISION"
+hv_title: "Why Ergo exists"
+hv_text: "The ideas behind the network, in the words of the people who started it."
+hv_all: "All papers"
+vi_lead: "The manifesto, the whitepaper and the papers Ergo is built on."
+vi_man_t: "Why money should serve ordinary people, and the principles Ergo is held to."
+vi_wp_t: "How the network is designed: consensus, economy and contracts."
+vi_teaser: "Ergo in brief"
+vi_teaser_t: "The short version, in a few pages."
+vi_read: "Read"
+vi_papers: "Papers"
+vi_papers_t: "The research behind the protocol."
+sv_kicker: "USE IT"
+sv_lead: "A handful of services people use on Ergo, picked from the ErgoLand directory."
+sv_note: "These are independent projects. A listing here is not an endorsement: check a service yourself before you trust it with funds. Descriptions come from ErgoLand and are in English."
+sv_all: "All dApps on ErgoLand"
