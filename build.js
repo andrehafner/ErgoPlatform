@@ -120,12 +120,15 @@ function linksBlock(name) {
 }
 function fill(html, ctx) {
   // {{svg name}}  {{t key}}  {{lang}}  and named blocks
+  return fillRaw(html, ctx).replace(/(<\/a>|<\/em>|<\/b>)[ \t]+([.,;:!?。，])/g, '$1$2');   // no gap before punctuation that follows a link
+}
+function fillRaw(html, ctx) {
   return html.replace(/\{\{\s*([a-z-]+)(?:\s+([^}\s]+))?\s*\}\}/g, (m, name, arg) => {
     if (name === 'svg') return svg(arg);
     if (name === 'exchanges') return exchangesBlock(ctx.lang);
     if (name === 'wallets') return walletsBlock(ctx.lang);
     if (name === 'links') return linksBlock(arg);
-    if (name === 'partial') return exists(`site/partials/${arg}.html`) ? fill(partial(arg), ctx) : m;
+    if (name === 'partial') return exists(`site/partials/${arg}.html`) ? fillRaw(partial(arg), ctx) : m;
     if (name === 't') return t(ctx.lang, arg);
     if (name === 'lang') return ctx.lang;
     if (name === 'year') return String(new Date().getUTCFullYear());
