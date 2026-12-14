@@ -100,9 +100,10 @@ function footerList(lang, items) {
 function exchangesBlock(lang) {
   const list = (yaml.load(read('site/data/exchanges.yml')) || {}).exchanges || [];
   const tags = []; for (const e of list) for (const tg of e.tags || []) if (!tags.includes(tg)) tags.push(tg);
+  const tagLabel = tg => { const k = 'x_tag_' + tg.toLowerCase().replace(/[^a-z0-9]+/g, '_'); return i18n[lang][k] ?? i18n[DEF][k] ?? tg; };
   const btn = (v, label, on) => `<button type="button" data-ex-filter="${esc(v)}" aria-pressed="${on ? 'true' : 'false'}">${esc(label)}</button>`;
-  return `<div class="x-ex"><p class="x-ex-filters">${btn('', t(lang, 'g_exchanges_all'), true)}${tags.map(tg => btn(tg, tg)).join('')}</p>
-  <div class="x-ex-grid">${list.map(e => `<a class="x-ex-card" href="${esc(e.url)}" target="_blank" rel="noopener noreferrer nofollow" data-ex-tags="${esc((e.tags || []).join('|'))}"><b>${esc(e.name)}</b><span class="x-ex-tags">${(e.tags || []).map(tg => `<i>${esc(tg)}</i>`).join('')}</span></a>`).join('')}</div></div>`;
+  return `<div class="x-ex"><p class="x-ex-filters">${btn('', t(lang, 'g_exchanges_all'), true)}${tags.map(tg => btn(tg, tagLabel(tg))).join('')}</p>
+  <div class="x-ex-grid">${list.map(e => `<a class="x-ex-card" href="${esc(e.url)}" target="_blank" rel="noopener noreferrer nofollow" data-ex-tags="${esc((e.tags || []).join('|'))}"><b>${esc(e.name)}</b><span class="x-ex-tags">${(e.tags || []).map(tg => `<i>${esc(tagLabel(tg))}</i>`).join('')}</span></a>`).join('')}</div></div>`;
 }
 const MARK = { yes: 'p_yes', no: 'p_no', partial: 'p_partial' };
 function walletsBlock(lang) {
@@ -210,6 +211,14 @@ ${scripts.map(s => `<script src="${esc(asset(s))}" defer></script>`).join('\n')}
 // ---------- build ----------
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.cpSync(path.join(ROOT, 'static'), OUT, { recursive: true });
+// messages for the community post app, one small script per language (j_* keys in site/i18n)
+for (const l of LANGS) {
+  if (l === DEF) continue;
+  const str = Object.fromEntries(Object.entries(i18n[l]).filter(([k]) => k.startsWith('j_')));
+  const js = `window.EPC_STR = ${JSON.stringify(str).replace(/</g, '\\u003c')};\n`;
+  fs.writeFileSync(path.join(OUT, 'js', `strings-${l}.js`), js);
+  verCache[`/js/strings-${l}.js`] = `/js/strings-${l}.js?v=${require('crypto').createHash('sha1').update(js).digest('hex').slice(0, 10)}`;
+}
 
 // which top-level pages exist in which language (for the language switcher)
 const pageNames = {};
@@ -233,6 +242,7 @@ for (const lang of LANGS) {
     const own = pageNames[lang].includes(name);
     const file = `content/${own ? lang : DEF}/${name}.md`;
     const { data, body } = parse(file);
+    for (const k of ['title', 'description']) if (typeof data[k] === 'string') data[k] = data[k].replace(/\{\{t ([a-z0-9_]+)\}\}/g, (m, key) => i18n[lang][key] ?? i18n[DEF][key] ?? key);
     let content = renderBody(body);
     if (data.layout === 'prose' || (!isHtmlBody(body) && !data.layout)) content = proseShell(data.heading || data.title || '', content);
     let scripts = data.scripts || [];
@@ -241,6 +251,7 @@ for (const lang of LANGS) {
       content = `<div class="max-w-[1300px] mx-auto p-4 relative z-10">${data.plain ? '' : `<div class="x-epc-head"><h1 class="font-vinila-extended x-post-title">${esc(data.title)}</h1><div class="x-prose">${content}</div></div>`}${app}</div>`;
       scripts = ['/js/vendor/marked.js', '/js/vendor/purify.js', ...(data.app === 'submit' ? ['/js/vendor/fleet.js'] : []), '/js/community.js'];
     }
+    if (scripts.includes('/js/community.js') && lang !== DEF) scripts = [`/js/strings-${lang}.js`, ...scripts];
     page({ lang, urlPath: pageUrl(lang, name), title: name === 'index' ? '' : data.title, description: data.description, content, backdrop: data.backdrop, wrap: data.wrap, source: file, alternates: everyLang(l => pageUrl(l, name)), scripts, noindex: name === '404' || data.app === 'read' });
   }
 

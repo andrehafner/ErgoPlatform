@@ -1,38 +1,38 @@
 <div data-epc="submit">
-  <p class="x-back"><a href="/{{lang}}/articles/">← All community posts</a></p>
-  <p class="x-epc-actions"><button type="button" class="x-btn" id="epc-connect">Connect Nautilus wallet</button> <span id="epc-wallet" class="x-epc-wallet"></span></p>
+  <p class="x-back"><a href="/{{lang}}/articles/">← {{t a_back}}</a></p>
+  <p class="x-epc-actions"><button type="button" class="x-btn" id="epc-connect">{{t a_connect}}</button> <span id="epc-wallet" class="x-epc-wallet"></span></p>
   <form id="epc-form" class="x-form" data-app novalidate>
     <div class="x-form-cols">
       <div>
-        <label>Type
-          <select name="kind"><option value="article">Article</option><option value="announcement">Announcement</option></select>
+        <label>{{t a_type}}
+          <select name="kind"><option value="article">{{t a_article}}</option><option value="announcement">{{t a_announcement}}</option></select>
         </label>
-        <label>Title <input name="title" maxlength="100" required autocomplete="off"></label>
-        <label>Summary <span class="x-hint">shown on the list of posts and in wallets</span>
+        <label>{{t a_title}} <input name="title" maxlength="100" required autocomplete="off"></label>
+        <label>{{t a_summary}} <span class="x-hint">{{t a_summary_hint}}</span>
           <textarea name="summary" maxlength="280" rows="2"></textarea>
         </label>
-        <label>Language of the post
+        <label>{{t a_lang}}
           <select name="lang">{{language-options}}</select>
         </label>
-        <label>Cover image link <span class="x-hint">optional, must start with https://</span>
+        <label>{{t a_cover}} <span class="x-hint">{{t a_cover_hint}}</span>
           <input name="image" type="url" maxlength="300" placeholder="https://" autocomplete="off">
         </label>
-        <label>Text <span class="x-hint">markdown: # heading, **bold**, [link](https://…), lists, tables, ![image](https://…)</span>
+        <label>{{t a_text}} <span class="x-hint">{{t a_text_hint}}</span>
           <textarea name="body" rows="18" spellcheck="true"></textarea>
         </label>
         <p id="epc-size" class="x-hint"></p>
         <p id="epc-status" class="x-epc-status" role="status"></p>
-        <p><button type="submit" class="x-btn" id="epc-publish" disabled>Publish to the blockchain</button></p>
+        <p><button type="submit" class="x-btn" id="epc-publish" disabled>{{t a_publish}}</button></p>
       </div>
       <div>
-        <p class="x-form-label">Preview</p>
+        <p class="x-form-label">{{t a_preview}}</p>
         <div id="epc-preview" class="mdPage x-prose x-epc-preview"></div>
       </div>
     </div>
   </form>
   <div id="epc-done" class="x-epc-done" hidden></div>
   <div id="epc-mine-wrap" hidden>
-    <h2 class="x-form-label">Your published posts</h2>
+    <h2 class="x-form-label">{{t a_mine}}</h2>
     <ul id="epc-mine" class="x-epc-mine"></ul>
   </div>
 </div>
