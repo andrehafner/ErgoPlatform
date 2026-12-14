@@ -119,13 +119,13 @@
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var v = [].map.call(form.querySelectorAll('input, textarea'), function (f) { return f.value.trim(); }).filter(Boolean);
-      location.href = 'mailto:team@ergoplatform.org?subject=' + encodeURIComponent('Website contact: ' + (v[0] || '')) + '&body=' + encodeURIComponent(v.join('\n\n'));
+      location.href = 'mailto:admin@qxthedeveloper.com?subject=' + encodeURIComponent('Website contact: ' + (v[0] || '')) + '&body=' + encodeURIComponent(v.join('\n\n'));
     });
   });
   // live network numbers (home page) and the mining calculator (get-erg page), from the public explorer API
   var info = doc.getElementById('HomeInfo'), calc = doc.getElementById('MiningCalculator'), net2 = doc.querySelectorAll('[data-net]');
   if (info || calc || net2.length) {
-    var api = doc.body.getAttribute('data-explorer-api') || 'https://api.ergoplatform.com';
+    var api = doc.body.getAttribute('data-explorer-api') || 'https://api-p2p.ergoplatform.com';
     var num = function (n, d) { return n.toLocaleString('en-US', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0 }); };
     var REWARD = 3;   // ERG per block
     fetch(api + '/info').then(function (r) { return r.json(); }).then(function (net) {
