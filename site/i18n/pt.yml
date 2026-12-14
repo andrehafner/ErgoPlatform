@@ -458,3 +458,4 @@ ho_v_note: "Um host desonesto também poderia alterar este botão, então consid
 j_edit_this: "É o autor? Edite esta publicação"
 j_edit_connect: "Conecte a carteira que contém esta publicação para editá-la."
 j_edit_not_yours: "Esta carteira não contém essa publicação, portanto não pode editá-la."
+j_stale: "A última transação da sua carteira ainda não foi confirmada, então as moedas continuam ocupadas. Aguarde cerca de dois minutos e pressione o botão novamente. Nada foi enviado e seu texto continua aqui."
