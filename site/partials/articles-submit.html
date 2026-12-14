@@ -5,8 +5,14 @@
     <div class="x-form-cols">
       <div>
         <label>{{t a_type}}
-          <select name="kind"><option value="article">{{t a_article}}</option><option value="announcement">{{t a_announcement}}</option></select>
+          <select name="kind"><option value="article">{{t a_article}}</option><option value="announcement">{{t a_announcement}}</option><option value="profile">{{t a_profile}}</option></select>
         </label>
+        <div id="epc-profile" hidden>
+          <p class="x-hint">{{t a_profile_hint}}</p>
+          <label>{{t a_xh}} <span class="x-hint">{{t a_handle_hint}}</span> <input name="xh" maxlength="33" autocomplete="off"></label>
+          <label>{{t a_tg}} <span class="x-hint">{{t a_handle_hint}}</span> <input name="tg" maxlength="33" autocomplete="off"></label>
+        </div>
+        <p id="epc-editing" class="x-epc-editing" hidden></p>
         <label>{{t a_title}} <input name="title" maxlength="100" required autocomplete="off"></label>
         <label>{{t a_summary}} <span class="x-hint">{{t a_summary_hint}}</span>
           <textarea name="summary" maxlength="280" rows="2"></textarea>
@@ -20,7 +26,8 @@
         <label>{{t a_text}} <span class="x-hint">{{t a_text_hint}}</span>
           <textarea name="body" rows="18" spellcheck="true"></textarea>
         </label>
-        <label class="x-check"><input type="checkbox" name="forx"> {{t a_x}} <span class="x-hint">{{t a_x_hint}}</span></label>
+        <label class="x-check" data-not-profile><input type="checkbox" name="forx"> {{t a_x}} <span class="x-hint">{{t a_x_hint}}</span></label>
+        <p id="epc-xcount" class="x-hint x-xcount" hidden></p>
         <p id="epc-size" class="x-hint"></p>
         <p id="epc-status" class="x-epc-status" role="status"></p>
         <p><button type="submit" class="x-btn" id="epc-publish" disabled>{{t a_publish}}</button></p>
