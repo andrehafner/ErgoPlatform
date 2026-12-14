@@ -41,11 +41,14 @@
   function isId(s) { return typeof s === 'string' && /^[0-9a-f]{64}$/.test(s); }
   function shortAddr(a) { return a ? a.slice(0, 6) + '…' + a.slice(-6) : ''; }
   function fmtDate(ms) { try { return new Date(ms).toLocaleDateString(LANG === 'zh' ? 'zh-CN' : LANG, { year: 'numeric', month: 'long', day: 'numeric' }); } catch (e) { return new Date(ms).toISOString().slice(0, 10); } }
+  // text shown to visitors: /js/strings-<lang>.js (built from site/i18n) fills window.EPC_STR; English is the fallback
+  var EN = { "j_unpublish": "Unpublish", "j_too_large": "Post is too large to unpack.", "j_incomplete": "This post is incomplete on chain.", "j_integrity": "This post failed its integrity check.", "j_no_members": "No community members have been added yet.", "j_reading": "Reading posts from the Ergo blockchain…", "j_none": "No posts yet. Be the first to publish one.", "j_reading_one": "Reading the post from the Ergo blockchain…", "j_missing": "This post does not exist, was unpublished, or was not written by a community member.", "j_no_pass": "Your wallet does not hold an Ergo Platform Community token.", "j_not_held": "This wallet does not hold that post.", "j_no_nautilus": "The Nautilus wallet extension was not found. Install Nautilus in a desktop browser and reload this page.", "j_declined": "The wallet connection was declined.", "j_need_body": "Write the text of your post.", "j_bad_image": "The cover image must be an https:// link.", "j_too_long": "This post is too long to store. Shorten the text, title or summary.", "j_connect_first": "Connect your wallet to publish.", "j_cannot_publish": "This wallet holds no Ergo Platform Community token, so it cannot publish here.", "j_unpublishing": "Unpublishing…", "j_building": "Building the transaction…", "j_sign": "Please check and sign the transaction in your wallet…", "j_view_tx": "View the transaction", "j_view_token": "View the token", "j_your_post": "Your post", "j_tx": "Transaction", "j_explorer": "The Ergo explorer answered {0}. Please try again in a moment.", "j_announcement": "Announcement", "j_reading_n": "Reading posts from the Ergo blockchain… ({0}/{1} members)", "j_written": "Written by a community member and stored on the Ergo blockchain.", "j_size": "{0} bytes of text, stored as {1} bytes in {2} box(es) (limit {3}). About {4} ERG stays in your wallet inside those boxes; the network fee is 0.0011 ERG.", "j_connected": "Connected: {0}", "j_member": "community member", "j_confirm_unpublish": "Unpublish “{0}”? This burns the token and cannot be undone.", "j_unpublish_sent": "Unpublish sent: {0}", "j_published": "Published. It appears on the site once the transaction is confirmed (about two minutes)." };
+  function T(key) { var a = arguments, s = (window.EPC_STR || {})[key] || EN[key] || key; return s.replace(/\{(\d)\}/g, function (m, i) { return a[+i + 1]; }); }
   async function sha256hex(bytes) { return hex(new Uint8Array(await crypto.subtle.digest('SHA-256', bytes))); }
   async function pipe(bytes, stream, limit) {
     var w = stream.writable.getWriter(); w.write(bytes); w.close();
     var r = stream.readable.getReader(), parts = [], total = 0;
-    for (;;) { var x = await r.read(); if (x.done) break; total += x.value.length; if (limit && total > limit) { r.cancel(); throw new Error('Post is too large to unpack.'); } parts.push(x.value); }
+    for (;;) { var x = await r.read(); if (x.done) break; total += x.value.length; if (limit && total > limit) { r.cancel(); throw new Error(T('j_too_large')); } parts.push(x.value); }
     return concat(parts);
   }
   function deflate(bytes) { return pipe(bytes, new CompressionStream('deflate-raw')); }
@@ -53,7 +56,7 @@
   async function api(path) {
     var r = await fetch(API + path, { headers: { accept: 'application/json' } });
     if (r.status === 404) return null;
-    if (!r.ok) throw new Error('The Ergo explorer answered ' + r.status + '. Please try again in a moment.');
+    if (!r.ok) throw new Error(T('j_explorer', r.status));
     return r.json();
   }
   // Coll[Byte] register as the explorer returns it -> bytes
@@ -103,9 +106,9 @@
   async function textOf(h) {
     var m = h.meta, parts = [regBytes((h.tx.outputs[0].additionalRegisters || {}).R8) || new Uint8Array()];
     var n = Math.min(+m.parts || 1, 60);
-    for (var i = 1; i < n; i++) { var o = h.tx.outputs[i + 1]; var b = o && regBytes((o.additionalRegisters || {}).R4); if (!b) throw new Error('This post is incomplete on chain.'); parts.push(b); }
+    for (var i = 1; i < n; i++) { var o = h.tx.outputs[i + 1]; var b = o && regBytes((o.additionalRegisters || {}).R4); if (!b) throw new Error(T('j_incomplete')); parts.push(b); }
     var packed = concat(parts);
-    if (m.sha256 && (await sha256hex(packed)) !== m.sha256) throw new Error('This post failed its integrity check.');
+    if (m.sha256 && (await sha256hex(packed)) !== m.sha256) throw new Error(T('j_integrity'));
     return dec.decode(m.enc === 'deflate' ? await inflate(packed) : packed);
   }
   async function stillExists(tokenId) { var r = await api('/api/v1/boxes/unspent/byTokenId/' + tokenId + '?limit=1'); return !!(r && r.items && r.items.length); }
@@ -177,7 +180,7 @@
     return clean;
   }
   function byline(h) {
-    return el('p', { class: 'x-card-date' }, [fmtDate(h.time), ' · ', el('a', { href: UI + '/en/addresses/' + h.author, target: '_blank', rel: 'noopener noreferrer', title: h.author, text: h.authorName || shortAddr(h.author) }), h.kind === 'announcement' ? ' · Announcement' : '']);
+    return el('p', { class: 'x-card-date' }, [fmtDate(h.time), ' · ', el('a', { href: UI + '/en/addresses/' + h.author, target: '_blank', rel: 'noopener noreferrer', title: h.author, text: h.authorName || shortAddr(h.author) }), h.kind === 'announcement' ? ' · ' + T('j_announcement') : '']);
   }
 
   // ---------- page: feed ----------
@@ -185,9 +188,9 @@
     var status = $('epc-status'), grid = $('epc-feed');
     try {
       var L = await lists();
-      if (!Object.keys(L.passes).length) { status.textContent = 'No community members have been added yet.'; return; }
-      status.textContent = 'Reading posts from the Ergo blockchain…';
-      var posts = await publishedPosts(function (a, b) { status.textContent = 'Reading posts from the Ergo blockchain… (' + a + '/' + b + ' members)'; });
+      if (!Object.keys(L.passes).length) { status.textContent = T('j_no_members'); return; }
+      status.textContent = T('j_reading');
+      var posts = await publishedPosts(function (a, b) { status.textContent = T('j_reading_n', a, b); });
       var shown = 0;
       for (var i = 0; i < posts.length; i++) {
         var h = posts[i];
@@ -198,7 +201,7 @@
         ]));
         shown++;
       }
-      status.textContent = shown ? '' : 'No posts yet. Be the first to publish one.';
+      status.textContent = shown ? '' : T('j_none');
     } catch (e) { status.textContent = e.message || String(e); }
   }
 
@@ -214,7 +217,7 @@
         grid.appendChild(el('a', { href: '/' + LANG + '/articles/read/?id=' + h.id }, [el('small', { text: who }), el('b', { text: h.title }), el('span', { text: h.summary })]));
         shown++;
       }
-      status.textContent = shown ? note : 'No posts yet. Be the first to publish one.';
+      status.textContent = shown ? note : T('j_none');
     } catch (e) { status.textContent = note; }
   }
 
@@ -223,16 +226,16 @@
     var status = $('epc-status'), box = $('epc-post');
     try {
       var id = new URLSearchParams(location.search).get('id');
-      status.textContent = 'Reading the post from the Ergo blockchain…';
+      status.textContent = T('j_reading_one');
       var h = await loadPost(id);
-      if (!h) { status.textContent = 'This post does not exist, was unpublished, or was not written by a community member.'; return; }
+      if (!h) { status.textContent = T('j_missing'); return; }
       var body = renderMarkdown(await textOf(h));
       document.title = h.title + ' | Ergo Platform';
       box.appendChild(el('h1', { class: 'font-vinila-extended x-post-title', text: h.title }));
       box.appendChild(byline(h));
       if (h.image) box.appendChild(el('p', {}, [el('img', { class: 'x-post-hero', src: h.image, alt: '', referrerpolicy: 'no-referrer' })]));
       var prose = el('div', { class: 'mdPage x-prose' }); prose.appendChild(body); box.appendChild(prose);
-      box.appendChild(el('p', { class: 'x-epc-note' }, ['Written by a community member and stored on the Ergo blockchain. ', el('a', { href: UI + '/en/transactions/' + h.txId, target: '_blank', rel: 'noopener noreferrer', text: 'View the transaction' }), ' · ', el('a', { href: UI + '/en/token/' + h.id, target: '_blank', rel: 'noopener noreferrer', text: 'View the token' })]));
+      box.appendChild(el('p', { class: 'x-epc-note' }, [T('j_written') + ' ', el('a', { href: UI + '/en/transactions/' + h.txId, target: '_blank', rel: 'noopener noreferrer', text: T('j_view_tx') }), ' · ', el('a', { href: UI + '/en/token/' + h.id, target: '_blank', rel: 'noopener noreferrer', text: T('j_view_token') })]));
       status.textContent = '';
     } catch (e) { status.textContent = e.message || String(e); }
   }
@@ -256,7 +259,7 @@
   function buildMintTx(F, o) {
     var coll = function (bytes) { return F.SColl(F.SByte, bytes).toHex(); };
     var passBox = o.boxes.find(function (b) { return (b.assets || []).some(function (a) { return a.tokenId === o.passId; }); });
-    if (!passBox) throw new Error('Your wallet does not hold an Ergo Platform Community token.');
+    if (!passBox) throw new Error(T('j_no_pass'));
     var post = new F.OutputBuilder(DATA_BOX_VALUE, o.address).mintToken({ amount: '1', name: dec.decode(o.pack.name), decimals: 0 })
       .setAdditionalRegisters({ R4: coll(o.pack.name), R5: coll(o.pack.summary), R6: coll(enc.encode('0')), R7: coll(o.pack.meta), R8: coll(o.pack.parts[0]) });
     var outputs = [post, new F.OutputBuilder(F.SAFE_MIN_BOX_VALUE, o.address).addTokens({ tokenId: o.passId, amount: '1' })];
@@ -268,15 +271,15 @@
   }
   function buildBurnTx(F, o) {
     var box = o.boxes.find(function (b) { return (b.assets || []).some(function (a) { return a.tokenId === o.tokenId; }); });
-    if (!box) throw new Error('This wallet does not hold that post.');
+    if (!box) throw new Error(T('j_not_held'));
     return new F.TransactionBuilder(o.height).from([box].concat(o.boxes.filter(function (b) { return b !== box; }))).configureSelector(function (s) { return s.ensureInclusion(box.boxId); })
       .burnTokens({ tokenId: o.tokenId, amount: '1' }).sendChangeTo(o.address).payMinFee().build().toEIP12Object();
   }
 
   // ---------- page: submit ----------
   async function connectWallet() {
-    if (!window.ergoConnector || !window.ergoConnector.nautilus) throw new Error('The Nautilus wallet extension was not found. Install Nautilus in a desktop browser and reload this page.');
-    if (!(await window.ergoConnector.nautilus.connect())) throw new Error('The wallet connection was declined.');
+    if (!window.ergoConnector || !window.ergoConnector.nautilus) throw new Error(T('j_no_nautilus'));
+    if (!(await window.ergoConnector.nautilus.connect())) throw new Error(T('j_declined'));
     var ergo = window.ergo || (await window.ergoConnector.nautilus.getContext());
     return ergo;
   }
@@ -286,17 +289,17 @@
     function fields() { var d = new FormData(form); return { kind: d.get('kind') === 'announcement' ? 'announcement' : 'article', title: String(d.get('title') || '').trim(), summary: String(d.get('summary') || '').trim(), lang: String(d.get('lang') || LANG), image: String(d.get('image') || '').trim(), body: String(d.get('body') || '') }; }
     function problems(f, pack) {
       if (!f.title) return 'Add a title.';
-      if (!f.body.trim()) return 'Write the text of your post.';
-      if (f.image && !safeImage(f.image)) return 'The cover image must be an https:// link.';
-      if (pack.tooBig) return 'This post is too long to store. Shorten the text, title or summary.';
+      if (!f.body.trim()) return T('j_need_body');
+      if (f.image && !safeImage(f.image)) return T('j_bad_image');
+      if (pack.tooBig) return T('j_too_long');
       return '';
     }
     async function refresh() {
       var f = fields(), pack = await packPost(f), bad = problems(f, pack);
       preview.textContent = ''; preview.appendChild(renderMarkdown(f.body));
-      size.textContent = pack.rawBytes.toLocaleString() + ' bytes of text, stored as ' + pack.packedBytes.toLocaleString() + ' bytes in ' + pack.parts.length + (pack.parts.length === 1 ? ' box' : ' boxes') + ' (limit ' + MAX_TEXT_BYTES.toLocaleString() + '). About ' + ((pack.parts.length * 2 + 1) / 1000).toFixed(3) + ' ERG stays in your wallet inside those boxes; the network fee is 0.0011 ERG.';
+      size.textContent = T('j_size', pack.rawBytes.toLocaleString(), pack.packedBytes.toLocaleString(), pack.parts.length, MAX_TEXT_BYTES.toLocaleString(), ((pack.parts.length * 2 + 1) / 1000).toFixed(3));
       publish.disabled = !!bad || !wallet || !passId;
-      status.textContent = bad && (f.title || f.body) ? bad : (!wallet ? 'Connect your wallet to publish.' : (!passId ? 'This wallet holds no Ergo Platform Community token, so it cannot publish here.' : ''));
+      status.textContent = bad && (f.title || f.body) ? bad : (!wallet ? T('j_connect_first') : (!passId ? T('j_cannot_publish') : ''));
       return { f: f, pack: pack, bad: bad };
     }
     form.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(refresh, 250); });
@@ -306,7 +309,7 @@
         var L = await lists(), boxes = await wallet.get_utxos(), address = await wallet.get_change_address();
         passId = null; var held = [];
         boxes.forEach(function (b) { (b.assets || []).forEach(function (a) { if (L.passes[a.tokenId]) passId = passId || a.tokenId; held.push(a.tokenId); }); });
-        walletInfo.textContent = 'Connected: ' + shortAddr(address) + (passId ? ' · community member' + (L.passes[passId].name ? ' “' + L.passes[passId].name + '”' : '') : '');
+        walletInfo.textContent = T('j_connected', shortAddr(address)) + (passId ? ' · ' + T('j_member') + (L.passes[passId].name ? ' “' + L.passes[passId].name + '”' : '') : '');
         connectBtn.hidden = true; await refresh(); showMine(held, L);
       } catch (e) { status.textContent = e.info || e.message || String(e); }
     });
@@ -318,10 +321,10 @@
         var tx = await api('/api/v1/transactions/' + box.spentTransactionId).catch(function () { return null; });
         var h = headerFromTx(tx, L); if (!h || h.id !== held[i]) continue;
         (function (h) {
-          var btn = el('button', { type: 'button', class: 'x-btn x-btn-ghost', text: 'Unpublish' });
+          var btn = el('button', { type: 'button', class: 'x-btn x-btn-ghost', text: T('j_unpublish') });
           btn.addEventListener('click', async function () {
-            if (!confirm('Unpublish “' + h.title + '”? This burns the token and cannot be undone.')) return;
-            try { var tx = buildBurnTx(window.Fleet, { boxes: await wallet.get_utxos(), address: await wallet.get_change_address(), height: await wallet.get_current_height(), tokenId: h.id }); var id = await wallet.submit_tx(await wallet.sign_tx(tx)); forgetPosts(); btn.disabled = true; btn.textContent = 'Unpublishing…'; status.textContent = 'Unpublish sent: ' + id; } catch (e) { status.textContent = e.info || e.message || String(e); }
+            if (!confirm(T('j_confirm_unpublish', h.title))) return;
+            try { var tx = buildBurnTx(window.Fleet, { boxes: await wallet.get_utxos(), address: await wallet.get_change_address(), height: await wallet.get_current_height(), tokenId: h.id }); var id = await wallet.submit_tx(await wallet.sign_tx(tx)); forgetPosts(); btn.disabled = true; btn.textContent = T('j_unpublishing'); status.textContent = T('j_unpublish_sent', id); } catch (e) { status.textContent = e.info || e.message || String(e); }
           });
           mine.appendChild(el('li', {}, [el('a', { href: '/' + LANG + '/articles/read/?id=' + h.id, text: h.title }), ' ', btn]));
         })(h);
@@ -332,14 +335,14 @@
       e.preventDefault();
       try {
         var r = await refresh(); if (r.bad || !wallet || !passId) return;
-        publish.disabled = true; status.textContent = 'Building the transaction…';
+        publish.disabled = true; status.textContent = T('j_building');
         var tx = buildMintTx(window.Fleet, { boxes: await wallet.get_utxos(), address: await wallet.get_change_address(), height: await wallet.get_current_height(), passId: passId, pack: r.pack });
         var tokenId = tx.inputs[0].boxId;
-        status.textContent = 'Please check and sign the transaction in your wallet…';
+        status.textContent = T('j_sign');
         var txId = await wallet.submit_tx(await wallet.sign_tx(tx)); forgetPosts();
         status.textContent = '';
         $('epc-done').hidden = false;
-        $('epc-done').appendChild(el('p', {}, ['Published. It appears on the site once the transaction is confirmed (about two minutes). ', el('a', { href: '/' + LANG + '/articles/read/?id=' + tokenId, text: 'Your post' }), ' · ', el('a', { href: UI + '/en/transactions/' + txId, target: '_blank', rel: 'noopener noreferrer', text: 'Transaction' })]));
+        $('epc-done').appendChild(el('p', {}, [T('j_published') + ' ', el('a', { href: '/' + LANG + '/articles/read/?id=' + tokenId, text: T('j_your_post') }), ' · ', el('a', { href: UI + '/en/transactions/' + txId, target: '_blank', rel: 'noopener noreferrer', text: T('j_tx') })]));
         form.hidden = true;
       } catch (e2) { publish.disabled = false; status.textContent = e2.info || e2.message || String(e2); }
     });

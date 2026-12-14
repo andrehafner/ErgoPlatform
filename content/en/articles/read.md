@@ -1,7 +1,6 @@
 ---
-title: Community post
+title: "{{t a_read_title}}"
 layout: articles
 app: read
-backdrop: blog
 plain: true
 ---

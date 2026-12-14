@@ -1,10 +1,8 @@
 ---
-title: Community posts
-description: Articles and announcements written by Ergo community members and stored on the Ergo blockchain.
+title: "{{t a_feed_title}}"
+description: "{{t a_feed_desc}}"
 layout: articles
 app: feed
-backdrop: blog
 ---
-Articles and announcements written by members of the Ergo community. Each post lives in a token in its author's own wallet, on the Ergo blockchain. This page reads them directly from the chain.
-
-Only wallets that hold an **Ergo Platform Community** token can publish here. Want to write? [Ask for a community token](https://github.com/andrehafner/ErgoPlatform/blob/main/community/README.md).
+<p>{{t a_feed_intro1}}</p>
+<p>{{t a_feed_intro2}} <a href="https://github.com/andrehafner/ErgoPlatform/blob/main/community/README.md" target="_blank" rel="noopener noreferrer">{{t a_feed_ask}}</a>.</p>
