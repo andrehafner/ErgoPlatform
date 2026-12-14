@@ -9,10 +9,12 @@ backdrop: home
     <div class="home-hero-mobile-media block md:hidden -mx-4 -mt-6 w-[calc(100%+2rem)] pointer-events-none z-0">
       <img alt="" loading="eager" width="640" height="360" class="home-hero-poster-light pointer-events-none" src="/assets/home/hero-poster-light-mobile.webp" style="object-fit: cover; width: 100%; height: 100%;">
       <img alt="" loading="eager" width="640" height="360" class="home-hero-poster-dark absolute inset-0 pointer-events-none" src="/assets/home/hero-poster-dark-mobile.webp" style="object-fit: cover; width: 100%; height: 100%;">
+      <video class="home-hero-video absolute inset-0" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" data-hero-video data-dark="/assets/home/hero-dark-mobile.mp4" data-light="/assets/home/hero-light-mobile.mp4"></video>
     </div>
     <div class="home-hero-desktop-media absolute hidden md:block -top-20 lg:-top-28 left-0 right-0 h-[400px] md:h-[560px] lg:h-[640px] w-full object-cover md:object-contain md:w-full md:max-w-none md:scale-100 bg-transparent dark:bg-transparent pointer-events-none z-0 outline-none focus:outline-none focus-visible:outline-none overflow-hidden">
       <img alt="" loading="eager" width="1920" height="1080" class="home-hero-poster-light absolute inset-0 w-full h-full md:object-contain object-cover pointer-events-none" src="/assets/home/hero-poster-light.webp" style="">
       <img alt="" loading="eager" width="1920" height="1080" class="home-hero-poster-dark absolute inset-0 w-full h-full md:object-contain object-cover pointer-events-none" src="/assets/home/hero-poster-dark.webp" style="">
+      <video class="home-hero-video absolute inset-0 w-full h-full md:object-contain object-cover pointer-events-none" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" data-hero-video data-dark="/assets/home/hero-dark.mp4" data-light="/assets/home/hero-light.mp4"></video>
     </div>
     <div class="max-w-lg leading-none md:max-w-3xl lg:max-w-4xl relative z-10">
       <h1 class="text-[clamp(3.25rem,10.5vw,4.5rem)] md:text-[clamp(3.25rem,5vw,5rem)] leading-tight text-black dark:text-white"><b>Powering the Future of Finance</b></h1>
@@ -25,7 +27,7 @@ backdrop: home
         </span></a><a class="py-1 px-4 inline-flex items-center whitespace-nowrap btn rounded-full font-vinila-extended text-[14px] md:text-[16px] shadow-sm transition-transform duration-200 hover:scale-110 bg-transparent text-black  dark:text-white underline dark:decoration-brand-orange animate-pulse" target="_blank" rel="noopener noreferrer" aria-label="PITCH DECK" href="https://docs.google.com/presentation/d/e/2PACX-1vRKsXBoOE7llTGjsh5c_FfU3cLw3DRtsPs4d4iS6OeoAJIbjTGS6uXpofPirRYvK58aKde5j1yqAiFV/pub?start=false&amp;loop=false&amp;delayms=3000"><span class="leading-none">PITCH DECK</span><span class="w-5 h-5 ml-2 flex items-center">
           <svg width="18" height="16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 8h16M10 1l7 7-7 7" stroke="#FF5E18" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
         </span></a></div>
-  </div>
+    {{partial card-community-owned}}  </div>
 </div>
 <div id="HomeInfo" class="relative z-10 md:h-[200px] md:overflow-hidden" style="contain: layout paint;">
   <div class="hidden md:flex absolute inset-x-0 -bottom-50 justify-end items-center">
