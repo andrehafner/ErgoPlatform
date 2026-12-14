@@ -42,7 +42,7 @@
   function shortAddr(a) { return a ? a.slice(0, 6) + '…' + a.slice(-6) : ''; }
   function fmtDate(ms) { try { return new Date(ms).toLocaleDateString(LANG === 'zh' ? 'zh-CN' : LANG, { year: 'numeric', month: 'long', day: 'numeric' }); } catch (e) { return new Date(ms).toISOString().slice(0, 10); } }
   // text shown to visitors: /js/strings-<lang>.js (built from site/i18n) fills window.EPC_STR; English is the fallback
-  var EN = { "j_unpublish": "Unpublish", "j_too_large": "Post is too large to unpack.", "j_incomplete": "This post is incomplete on chain.", "j_integrity": "This post failed its integrity check.", "j_no_members": "No community members have been added yet.", "j_reading": "Reading posts from the Ergo blockchain…", "j_none": "No posts yet. Be the first to publish one.", "j_reading_one": "Reading the post from the Ergo blockchain…", "j_missing": "This post does not exist, was unpublished, or was not written by a community member.", "j_no_pass": "Your wallet does not hold an Ergo Platform Community token.", "j_not_held": "This wallet does not hold that post.", "j_no_nautilus": "The Nautilus wallet extension was not found. Install Nautilus in a desktop browser and reload this page.", "j_declined": "The wallet connection was declined.", "j_need_body": "Write the text of your post.", "j_bad_image": "The cover image must be an https:// link.", "j_too_long": "This post is too long to store. Shorten the text, title or summary.", "j_connect_first": "Connect your wallet to publish.", "j_cannot_publish": "This wallet holds no Ergo Platform Community token, so it cannot publish here.", "j_unpublishing": "Unpublishing…", "j_building": "Building the transaction…", "j_sign": "Please check and sign the transaction in your wallet…", "j_view_tx": "View the transaction", "j_view_token": "View the token", "j_your_post": "Your post", "j_tx": "Transaction", "j_explorer": "The Ergo explorer answered {0}. Please try again in a moment.", "j_announcement": "Announcement", "j_reading_n": "Reading posts from the Ergo blockchain… ({0}/{1} members)", "j_written": "Written by a community member and stored on the Ergo blockchain.", "j_size": "{0} bytes of text, stored as {1} bytes in {2} box(es) (limit {3}). About {4} ERG stays in your wallet inside those boxes; the network fee is 0.0011 ERG.", "j_connected": "Connected: {0}", "j_member": "community member", "j_confirm_unpublish": "Unpublish “{0}”? This burns the token and cannot be undone.", "j_unpublish_sent": "Unpublish sent: {0}", "j_published": "Published. It appears on the site once the transaction is confirmed (about two minutes)." };
+  var EN = {"j_unpublish": "Unpublish", "j_too_large": "Post is too large to unpack.", "j_incomplete": "This post is incomplete on chain.", "j_integrity": "This post failed its integrity check.", "j_no_members": "No community members have been added yet.", "j_reading": "Reading posts from the Ergo blockchain…", "j_none": "No posts yet. Be the first to publish one.", "j_reading_one": "Reading the post from the Ergo blockchain…", "j_missing": "This post does not exist, was unpublished, or was not written by a community member.", "j_no_pass": "Your wallet does not hold an Ergo Platform Community token.", "j_not_held": "This wallet does not hold that post.", "j_no_nautilus": "The Nautilus wallet extension was not found. Install Nautilus in a desktop browser and reload this page.", "j_declined": "The wallet connection was declined.", "j_need_body": "Write the text of your post.", "j_bad_image": "The cover image must be an https:// link.", "j_too_long": "This post is too long to store. Shorten the text, title or summary.", "j_connect_first": "Connect your wallet to publish.", "j_cannot_publish": "This wallet holds no Ergo Platform Community token, so it cannot publish here.", "j_unpublishing": "Unpublishing…", "j_building": "Building the transaction…", "j_sign": "Please check and sign the transaction in your wallet…", "j_view_tx": "View the transaction", "j_view_token": "View the token", "j_your_post": "Your post", "j_tx": "Transaction", "j_explorer": "The Ergo explorer answered {0}. Please try again in a moment.", "j_announcement": "Announcement", "j_reading_n": "Reading posts from the Ergo blockchain… ({0}/{1} members)", "j_written": "Written by a community member and stored on the Ergo blockchain.", "j_size": "{0} bytes of text, stored as {1} bytes in {2} box(es) (limit {3}). About {4} ERG stays in your wallet inside those boxes; the network fee is 0.0011 ERG.", "j_connected": "Connected: {0}", "j_member": "community member", "j_confirm_unpublish": "Unpublish “{0}”? This burns the token and cannot be undone.", "j_unpublish_sent": "Unpublish sent: {0}", "j_published": "Published. It appears on the site once the transaction is confirmed (about two minutes).", "j_need_title": "Add a title.", "j_all_langs": "All languages", "j_posts_n": "{0} posts", "j_one_post": "1 post", "j_no_posts_yet": "No posts yet", "j_tip_title": "Tip the author", "j_tip_text": "Send ERG straight to the author's wallet. Nothing passes through this site.", "j_tip_send": "Send {0} ERG", "j_tip_mobile": "Open in a mobile wallet", "j_tip_copy": "Copy address", "j_copied": "Copied", "j_tip_sent": "Sent. Thank you!", "j_share": "Copy link to share"};
   function T(key) { var a = arguments, s = (window.EPC_STR || {})[key] || EN[key] || key; return s.replace(/\{(\d)\}/g, function (m, i) { return a[+i + 1]; }); }
   async function sha256hex(bytes) { return hex(new Uint8Array(await crypto.subtle.digest('SHA-256', bytes))); }
   async function pipe(bytes, stream, limit) {
@@ -100,7 +100,7 @@
     return {
       id: asset.tokenId, txId: tx.id, time: tx.timestamp, confirmations: tx.numConfirmations, author: out.address, passId: passId,
       authorName: String(L.passes[passId].name || ''), title: m.title.slice(0, 200), kind: m.kind === 'announcement' ? 'announcement' : 'article',
-      lang: typeof m.lang === 'string' ? m.lang.slice(0, 5) : '', image: safeImage(m.image), summary: dec.decode(regBytes(R.R5) || new Uint8Array()).slice(0, 600), meta: m, tx: tx
+      lang: typeof m.lang === 'string' ? m.lang.slice(0, 5) : '', forX: m.x === 1, image: safeImage(m.image), summary: dec.decode(regBytes(R.R5) || new Uint8Array()).slice(0, 600), meta: m, tx: tx
     };
   }
   async function textOf(h) {
@@ -191,11 +191,20 @@
       if (!Object.keys(L.passes).length) { status.textContent = T('j_no_members'); return; }
       status.textContent = T('j_reading');
       var posts = await publishedPosts(function (a, b) { status.textContent = T('j_reading_n', a, b); });
-      var shown = 0;
+      var shown = 0, langs = [];
+      posts.forEach(function (h) { if (h.lang && langs.indexOf(h.lang) < 0) langs.push(h.lang); });
+      if (langs.length > 1) {
+        var bar = el('p', { class: 'x-ex-filters' }), pick = function (v) {
+          bar.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', b.value === v ? 'true' : 'false'); });
+          grid.querySelectorAll('article').forEach(function (a) { a.hidden = !!v && a.getAttribute('data-lang') !== v; });
+        };
+        [''].concat(langs.sort()).forEach(function (v) { var b = el('button', { type: 'button', value: v, 'aria-pressed': v ? 'false' : 'true', text: v ? v.toUpperCase() : T('j_all_langs') }); b.addEventListener('click', function () { pick(v); }); bar.appendChild(b); });
+        grid.parentNode.insertBefore(bar, grid);
+      }
       for (var i = 0; i < posts.length; i++) {
         var h = posts[i];
         var href = '/' + LANG + '/articles/read/?id=' + h.id;
-        grid.appendChild(el('article', { class: 'x-card' }, [
+        grid.appendChild(el('article', { class: 'x-card', 'data-lang': h.lang }, [
           h.image ? el('a', { class: 'x-card-img', href: href }, [el('img', { src: h.image, alt: '', loading: 'lazy', referrerpolicy: 'no-referrer' })]) : null,
           el('div', { class: 'x-card-body' }, [byline(h), el('h2', {}, [el('a', { href: href, text: h.title })]), el('p', { class: 'x-card-text', text: h.summary })])
         ]));
@@ -236,8 +245,56 @@
       if (h.image) box.appendChild(el('p', {}, [el('img', { class: 'x-post-hero', src: h.image, alt: '', referrerpolicy: 'no-referrer' })]));
       var prose = el('div', { class: 'mdPage x-prose' }); prose.appendChild(body); box.appendChild(prose);
       box.appendChild(el('p', { class: 'x-epc-note' }, [T('j_written') + ' ', el('a', { href: UI + '/en/transactions/' + h.txId, target: '_blank', rel: 'noopener noreferrer', text: T('j_view_tx') }), ' · ', el('a', { href: UI + '/en/token/' + h.id, target: '_blank', rel: 'noopener noreferrer', text: T('j_view_token') })]));
+      box.appendChild(tipBox(h));
       status.textContent = '';
     } catch (e) { status.textContent = e.message || String(e); }
+  }
+  function copyButton(label, value) {
+    var b = el('button', { type: 'button', class: 'x-btn x-btn-ghost', text: label });
+    b.addEventListener('click', function () { navigator.clipboard.writeText(value).then(function () { b.textContent = T('j_copied'); setTimeout(function () { b.textContent = label; }, 1500); }).catch(function () {}); });
+    return b;
+  }
+  // Pure function: wallet boxes in, unsigned payment out. Exposed for tests as window.EPC.buildTipTx.
+  function buildTipTx(F, o) {
+    return new F.TransactionBuilder(o.height).from(o.boxes).to(new F.OutputBuilder(String(Math.round(o.erg * 1e9)), o.to)).sendChangeTo(o.address).payMinFee().build().toEIP12Object();
+  }
+  // Tips go from the reader's wallet to the author's address. This site never holds anything.
+  function tipBox(h) {
+    var status = el('p', { class: 'x-epc-status', role: 'status' }), row = el('p', { class: 'x-tip-row' });
+    [0.5, 1, 5].forEach(function (erg) {
+      var b = el('button', { type: 'button', class: 'x-btn', text: T('j_tip_send', erg) });
+      b.addEventListener('click', async function () {
+        try {
+          status.textContent = '';
+          if (!window.Fleet) await new Promise(function (ok, no) { var sc = el('script', { src: document.body.getAttribute('data-fleet') || '/js/vendor/fleet.js' }); sc.onload = ok; sc.onerror = no; document.head.appendChild(sc); });
+          var wallet = await connectWallet();
+          status.textContent = T('j_sign');
+          var tx = buildTipTx(window.Fleet, { boxes: await wallet.get_utxos(), address: await wallet.get_change_address(), height: await wallet.get_current_height(), to: h.author, erg: erg });
+          var id = await wallet.submit_tx(await wallet.sign_tx(tx));
+          status.textContent = ''; status.appendChild(document.createTextNode(T('j_tip_sent') + ' ')); status.appendChild(el('a', { href: UI + '/en/transactions/' + id, target: '_blank', rel: 'noopener noreferrer', text: T('j_tx') }));
+        } catch (e) { status.textContent = e.info || e.message || String(e); }
+      });
+      row.appendChild(b);
+    });
+    row.appendChild(el('a', { class: 'x-btn x-btn-ghost', href: UI + '/payment-request?address=' + encodeURIComponent(h.author) + '&amount=1&description=' + encodeURIComponent(h.title.slice(0, 60)), target: '_blank', rel: 'noopener noreferrer', text: T('j_tip_mobile') }));
+    row.appendChild(copyButton(T('j_tip_copy'), h.author));
+    return el('div', { class: 'x-tip' }, [
+      el('h2', { text: T('j_tip_title') }), el('p', { text: T('j_tip_text') }), row, status,
+      el('p', { class: 'x-tip-share' }, [copyButton(T('j_share'), location.origin + '/p/' + h.id + '/')])
+    ]);
+  }
+
+  // ---------- page: contributors (cards are written by the build; this adds each member's posts) ----------
+  async function membersPage(root) {
+    try {
+      var posts = await publishedPosts(function () {}), by = {};
+      posts.forEach(function (h) { (by[h.passId] = by[h.passId] || []).push(h); });
+      root.querySelectorAll('[data-member]').forEach(function (card) {
+        var list = by[card.getAttribute('data-member')] || [], count = card.querySelector('[data-count]'), ul = card.querySelector('ul');
+        count.textContent = !list.length ? T('j_no_posts_yet') : list.length === 1 ? T('j_one_post') : T('j_posts_n', list.length);
+        list.slice(0, 4).forEach(function (h) { ul.appendChild(el('li', {}, [el('a', { href: '/' + LANG + '/articles/read/?id=' + h.id, text: h.title })])); });
+      });
+    } catch (e) {}
   }
 
   // ---------- building a post ----------
@@ -248,6 +305,7 @@
     var name = enc.encode((PREFIX + f.title).slice(0, 120)), summary = enc.encode(f.summary);
     var meta = { epc: VERSION, kind: f.kind, title: f.title, lang: f.lang, enc: encName, size: raw.length, parts: 1, sha256: await sha256hex(packed) };
     if (f.image) meta.image = f.image;
+    if (f.forX) meta.x = 1;                                    // author suggests this post for the Ergo X account; a bot can pick these up later
     var metaLen = function () { return enc.encode(JSON.stringify(meta)).length; };
     var room = Math.max(0, FIRST_BOX_BUDGET - name.length - summary.length - metaLen() - 8);
     var parts = [packed.subarray(0, room)];
@@ -286,9 +344,9 @@
   function submitPage(root) {
     var form = $('epc-form'), status = $('epc-status'), preview = $('epc-preview'), size = $('epc-size'), publish = $('epc-publish'), connectBtn = $('epc-connect'), walletInfo = $('epc-wallet'), mine = $('epc-mine');
     var wallet = null, passId = null, timer = null;
-    function fields() { var d = new FormData(form); return { kind: d.get('kind') === 'announcement' ? 'announcement' : 'article', title: String(d.get('title') || '').trim(), summary: String(d.get('summary') || '').trim(), lang: String(d.get('lang') || LANG), image: String(d.get('image') || '').trim(), body: String(d.get('body') || '') }; }
+    function fields() { var d = new FormData(form); return { kind: d.get('kind') === 'announcement' ? 'announcement' : 'article', title: String(d.get('title') || '').trim(), summary: String(d.get('summary') || '').trim(), lang: String(d.get('lang') || LANG), image: String(d.get('image') || '').trim(), body: String(d.get('body') || ''), forX: d.get('forx') === 'on' }; }
     function problems(f, pack) {
-      if (!f.title) return 'Add a title.';
+      if (!f.title) return T('j_need_title');
       if (!f.body.trim()) return T('j_need_body');
       if (f.image && !safeImage(f.image)) return T('j_bad_image');
       if (pack.tooBig) return T('j_too_long');
@@ -349,7 +407,7 @@
     refresh();
   }
 
-  window.EPC = { posts: publishedPosts, buildMintTx: buildMintTx, buildBurnTx: buildBurnTx, packPost: packPost, headerFromTx: headerFromTx, textOf: textOf, renderMarkdown: renderMarkdown, regBytes: regBytes };
+  window.EPC = { posts: publishedPosts, buildTipTx: buildTipTx, buildMintTx: buildMintTx, buildBurnTx: buildBurnTx, packPost: packPost, headerFromTx: headerFromTx, textOf: textOf, renderMarkdown: renderMarkdown, regBytes: regBytes };
   var app = document.querySelector('[data-epc]');
-  if (app) ({ feed: feedPage, read: readPage, submit: submitPage, latest: function (root) { whenNear(root, function () { latestBox(root); }); } })[app.getAttribute('data-epc')](app);
+  if (app) ({ feed: feedPage, read: readPage, submit: submitPage, members: function (root) { whenNear(root, function () { membersPage(root); }); }, latest: function (root) { whenNear(root, function () { latestBox(root); }); } })[app.getAttribute('data-epc')](app);
 })();

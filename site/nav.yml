@@ -6,6 +6,7 @@ doors:
     links:
       - { label: n_posts, href: "/{lang}/articles/" }
       - { label: n_write, href: "/{lang}/articles/submit/" }
+      - { label: n_contributors, href: "/{lang}/contributors/" }
       - { label: f_join_our_channels, href: "/{lang}/community/#JoinUs" }
       - { label: f_sigmanauts, href: "/{lang}/community/#Sigmanauts" }
       - { label: f_contribute_to_ergo, href: "/{lang}/community/#Contribute" }
@@ -31,6 +32,8 @@ doors:
       - { label: f_mining, href: "/{lang}/get-erg/#Mining" }
       - { label: f_mining_calculator, href: "/{lang}/get-erg/#MiningCalculator" }
       - { label: n_explorers, href: "/{lang}/discover/#Explore" }
+      - { label: n_network, href: "/{lang}/network/" }
+      - { label: n_host, href: "/{lang}/host/" }
   - label: n_about
     href: "/{lang}/about/"
     links:

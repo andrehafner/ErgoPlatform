@@ -1,0 +1,3 @@
+# Copies of this site hosted by community members. Add yours in a pull request.
+mirrors:
+  - { name: ergoplatform.org, note: main site, url: "https://ergoplatform.org/" }
