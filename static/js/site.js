@@ -47,6 +47,27 @@
     go(0);
   });
 
+  // home hero: play the motion video that matches the theme, only in the visible (mobile or desktop) slot
+  (function () {
+    var vids = doc.querySelectorAll('[data-hero-video]'); if (!vids.length) return;
+    var calm = (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) || (navigator.connection && navigator.connection.saveData);
+    if (calm) return;
+    function sync() {
+      var dark = doc.documentElement.classList.contains('dark');
+      vids.forEach(function (v) {
+        if (!v.parentElement.offsetParent && !v.parentElement.offsetHeight) return;
+        var src = v.getAttribute(dark ? 'data-dark' : 'data-light');
+        if (v.getAttribute('src') === src) return;
+        v.classList.remove('is-playing'); v.setAttribute('src', src); v.load();
+        var p = v.play(); if (p && p.catch) p.catch(function () {});
+      });
+    }
+    vids.forEach(function (v) { v.addEventListener('playing', function () { v.classList.add('is-playing'); }); });
+    sync();
+    new MutationObserver(sync).observe(doc.documentElement, { attributes: true, attributeFilter: ['class'] });
+    window.addEventListener('resize', sync);
+  })();
+
   // exchanges: filter the cards by tag
   on('[data-ex-filter]', 'click', function (e, btn) {
     var box = btn.closest('.x-ex'), tag = btn.getAttribute('data-ex-filter');
