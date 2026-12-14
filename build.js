@@ -104,11 +104,26 @@ function exchangesBlock(lang) {
   return `<div class="x-ex"><p class="x-ex-filters">${btn('', t(lang, 'g_exchanges_all'), true)}${tags.map(tg => btn(tg, tg)).join('')}</p>
   <div class="x-ex-grid">${list.map(e => `<a class="x-ex-card" href="${esc(e.url)}" target="_blank" rel="noopener noreferrer nofollow" data-ex-tags="${esc((e.tags || []).join('|'))}"><b>${esc(e.name)}</b><span class="x-ex-tags">${(e.tags || []).map(tg => `<i>${esc(tg)}</i>`).join('')}</span></a>`).join('')}</div></div>`;
 }
+const MARK = { yes: 'p_yes', no: 'p_no', partial: 'p_partial' };
+function walletsBlock(lang) {
+  const d = yaml.load(read('site/data/wallets.yml')) || {}, feats = d.features || [];
+  const state = v => v === true || v === 'yes' ? 'yes' : v === 'partial' ? 'partial' : 'no';
+  const row = w => { const ext = /^https?:/.test(w.url); return `<tr><th scope="row"><a href="${esc(String(w.url).replace('{lang}', lang))}"${ext ? ' target="_blank" rel="noopener noreferrer"' : ''}><b>${esc(w.name)}</b><span>${t(lang, w.note)}</span></a></th>${feats.map(f => { const st = state(w[f.key]); return `<td><i class="x-mark x-mark-${st}" title="${t(lang, MARK[st])}"></i><span class="sr-only">${t(lang, MARK[st])}</span></td>`; }).join('')}</tr>`; };
+  return `<div class="x-wallets"><table><thead><tr><th scope="col">${t(lang, 'p_wallet')}</th>${feats.map(f => `<th scope="col">${t(lang, f.label)}</th>`).join('')}</tr></thead>
+${(d.groups || []).map(g => `<tbody><tr class="x-wal-group"><th colspan="${feats.length + 1}" scope="colgroup">${(g.title || []).map(k => t(lang, k)).join(' ')}</th></tr>${(g.wallets || []).map(row).join('')}</tbody>`).join('')}</table>
+<p class="x-legend">${['yes', 'partial', 'no'].map(st => `<span><i class="x-mark x-mark-${st}"></i>${t(lang, MARK[st])}</span>`).join('')}</p></div>`;
+}
+function linksBlock(name) {
+  const list = (yaml.load(read('site/data/links.yml')) || {})[name] || [];
+  return `<div class="x-chips">${list.map(l => `<a class="x-chip" href="${esc(l.url)}" target="_blank" rel="noopener noreferrer"><b>${esc(l.name)}</b>${l.note ? `<span>${esc(l.note)}</span>` : ''}${svg('arrow')}</a>`).join('')}</div>`;
+}
 function fill(html, ctx) {
   // {{svg name}}  {{t key}}  {{lang}}  and named blocks
   return html.replace(/\{\{\s*([a-z-]+)(?:\s+([^}\s]+))?\s*\}\}/g, (m, name, arg) => {
     if (name === 'svg') return svg(arg);
     if (name === 'exchanges') return exchangesBlock(ctx.lang);
+    if (name === 'wallets') return walletsBlock(ctx.lang);
+    if (name === 'links') return linksBlock(arg);
     if (name === 'partial') return exists(`site/partials/${arg}.html`) ? fill(partial(arg), ctx) : m;
     if (name === 't') return t(ctx.lang, arg);
     if (name === 'lang') return ctx.lang;

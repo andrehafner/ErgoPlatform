@@ -87,11 +87,11 @@
         if (!v.parentElement.offsetParent && !v.parentElement.offsetHeight) return;
         var src = v.getAttribute(dark ? 'data-dark' : 'data-light');
         if (v.getAttribute('src') === src) return;
-        v.classList.remove('is-playing'); v.setAttribute('src', src); v.load();
+        v.classList.remove('is-playing'); v.parentElement.classList.remove('has-video'); v.setAttribute('src', src); v.load();
         var p = v.play(); if (p && p.catch) p.catch(function () {});
       });
     }
-    vids.forEach(function (v) { v.addEventListener('playing', function () { v.classList.add('is-playing'); }); });
+    vids.forEach(function (v) { v.addEventListener('playing', function () { v.classList.add('is-playing'); v.parentElement.classList.add('has-video'); }); });
     sync();
     new MutationObserver(sync).observe(doc.documentElement, { attributes: true, attributeFilter: ['class'] });
     window.addEventListener('resize', sync);
@@ -138,16 +138,15 @@
         });
       }
       if (calc) {
-        var input = calc.querySelector('input[name="hashrate"]'), cols = calc.querySelectorAll(':scope > div > div');
-        var ps = cols.length > 1 ? cols[1].querySelectorAll('p') : [];
-        if (!input || ps.length < 12) return;
-        var price = parseFloat((ps[5].textContent || '').replace(/[^0-9.]/g, '')) || 0;
+        var input = calc.querySelector('input[name="hashrate"]'), out = function (k) { return calc.querySelector('[data-calc="' + k + '"]'); };
+        var price = 0;
         var paint = function () {
           var erg = (parseFloat(input.value) || 0) * 1e6 / net.hashRate * 720 * REWARD;
-          ps[1].textContent = num(erg, 2) + ' ERG';
-          var usd = ps[2].querySelector('span'); if (usd) usd.textContent = '$' + num(erg * price, 2);
-          ps[5].textContent = '$' + num(price, 2); ps[7].textContent = num(REWARD, 2) + ' ERG = '; ps[8].textContent = '$' + num(REWARD * price, 2);
-          ps[10].textContent = num(net.hashRate / 1e12, 2) + ' ';
+          out('erg').textContent = num(erg, 2) + ' ERG';
+          out('usd').textContent = price ? '= $' + num(erg * price, 2) : '';
+          out('price').textContent = price ? '1 ERG = $' + num(price, 2) : '\u2013';
+          out('reward').textContent = num(REWARD, 2) + ' ERG' + (price ? ' = $' + num(REWARD * price, 2) : '');
+          out('hash').textContent = num(net.hashRate / 1e12, 2) + ' TH/s';
         };
         input.addEventListener('input', paint); paint();
         fetch('https://api.coingecko.com/api/v3/simple/price?ids=ergo&vs_currencies=usd').then(function (r) { return r.json(); }).then(function (j) { if (j && j.ergo && j.ergo.usd) { price = j.ergo.usd; paint(); } }).catch(function () {});

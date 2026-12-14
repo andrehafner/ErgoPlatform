@@ -1,0 +1,19 @@
+# Wallet table on the Get ERG page.
+# Each feature is: yes, no or partial.  "note" and group "title" are keys from site/i18n/<lang>.yml.
+features:
+  - { key: cold, label: p_w_cold }
+  - { key: dapp, label: p_w_dapp }
+  - { key: ergopay, label: p_w_ergopay }
+groups:
+  - title: [p_w_g1a, p_w_g1b]
+    wallets:
+      - { name: Ergo Wallet App, url: "/{lang}/ergo-wallet-app/", note: p_w_n_mobile, cold: yes, dapp: no, ergopay: yes }
+      - { name: Nautilus, url: "https://github.com/capt-nemo429/nautilus-wallet", note: p_w_n_dapps, cold: yes, dapp: yes, ergopay: no }
+      - { name: Satergo, url: "https://satergo.com/", note: p_w_n_desktop, cold: partial, dapp: no, ergopay: yes }
+  - title: [p_w_g2a, p_w_g2b]
+    wallets:
+      - { name: SAFEW, url: "https://github.com/ThierryM1212/SAFEW", note: p_w_n_dev, cold: partial, dapp: yes, ergopay: yes }
+      - { name: Minotaur, url: "https://github.com/minotaur-ergo/minotaur-wallet", note: p_w_n_multi, cold: partial, dapp: no, ergopay: yes }
+  - title: [p_w_g3a, p_w_g3b]
+    wallets:
+      - { name: Ergo Node, url: "https://docs.ergoplatform.com/node/install/", note: p_w_n_server, cold: no, dapp: no, ergopay: no }
