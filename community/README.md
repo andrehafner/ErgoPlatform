@@ -8,7 +8,7 @@ Only wallets that hold an **Ergo Platform Community token**. Each token is uniqu
 
 ### Add a member
 
-1. Mint a token with amount 1 for that member (any name, for example "Ergo Platform Community #12") and send it to them.
+1. Mint a token with amount 1 for that member with token name of: "YOURNAME community contributor" and a description of: "Community contributor token for YOURNAME on ergoplatform.com (https://ergoplatform.org/en/articles/)"
 2. Add its id to `tokens.json` in a pull request:
 
 ```json
