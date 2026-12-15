@@ -1,6 +1,6 @@
-# Community posts
+# Posts from contributors
 
-Members of the Ergo community can publish articles and announcements on the site. A post is not uploaded to the website: it is stored in a token that the author mints into their own wallet, and the site reads it from the Ergo blockchain.
+Members of the Ergo community can publish news, blog posts, articles and announcements on the site. They appear on the News & Blog page together with the older news and blog items. A post is not uploaded to the website: it is stored in a token that the author mints into their own wallet, and the site reads it from the Ergo blockchain.
 
 ## Who can publish
 
@@ -64,7 +64,7 @@ R7 details:
 { "epc": 1, "kind": "article", "title": "Full title", "lang": "en", "enc": "deflate", "size": 12345, "parts": 2, "sha256": "…", "image": "https://…" }
 ```
 
-- `kind`: `article` or `announcement`
+- `kind`: `article`, `news`, `blog` or `announcement` (an unknown kind is shown as an article)
 - `enc`: `deflate` (raw DEFLATE) or `plain`; the text itself is UTF-8 markdown
 - `size`: length of the text before compression
 - `parts`: number of text parts (R8 of output 0, then R4 of outputs 2, 3, …)

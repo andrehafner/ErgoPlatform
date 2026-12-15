@@ -22,5 +22,11 @@
   "description": "Rosen Bridge, an open-source protocol for cross-chain asset transfers.",
   "url": "https://rosen.tech",
   "logo": "https://ergoland.ergoplatform.com/logo/project/rosenbridge.svg"
+ },
+ {
+  "name": "Lithos",
+  "description": "A decentralized mining pool protocol which uses smart contracts to evaluate miner's work and pay them accordingly. Lithos uses Non-Interactive Share Proofs (NISPs) to efficiently prove a miner's work.",
+  "url": "https://lithosprotocol.org",
+  "logo": "https://ergoland.ergoplatform.com/logo/project/lithos.png"
  }
 ]

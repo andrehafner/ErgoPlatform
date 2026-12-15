@@ -2,9 +2,10 @@
   <section class="x-hero">
     <div class="x-hero-copy">
       <p class="x-kicker">{{t hm_kicker}}</p>
-      <h1>{{t hm_title}}</h1>
-      <button type="button" class="x-hero-search" data-search-open><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>{{t n_search_ph}}</span></button>
+      <h1>{{t hm_title}} <span>{{t hm_title2}}</span></h1>
       <p class="x-hero-text">{{t hm_text}}</p>
+      <p class="x-hero-cta"><button type="button" class="x-btn" data-dialog-open="video"><svg aria-hidden="true" width="12" height="14" viewBox="0 0 12 14"><path fill="currentColor" d="M0 0l12 7-12 7z"/></svg>{{t hm_video}}</button><a class="x-btn x-btn-line" href="#start">{{t n_start}} <svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+      <p class="x-hero-note">{{t hm_note}}</p>
     </div>
     <div class="x-hero-media" id="HomeHero" aria-hidden="true">
       <img alt="" class="home-hero-poster-light" src="/assets/home/hero-poster-light.webp" width="1920" height="1080">
@@ -12,31 +13,72 @@
       <video class="home-hero-video" muted loop playsinline preload="none" tabindex="-1" data-hero-video data-dark="/assets/home/hero-dark-mobile.mp4" data-light="/assets/home/hero-light-mobile.mp4"></video>
     </div>
   </section>
-  <section class="x-doors x-doors-5">
+  <dialog class="x-dialog" data-dialog="video" aria-labelledby="video-soon"><h2 id="video-soon">{{t hm_video_soon}}</h2><p>{{t hm_video_soon_t}}</p><p><a class="x-btn" href="#what" data-dialog-close>{{t hp_new_1}}</a> <button type="button" class="x-btn x-btn-line" data-dialog-close>{{t hm_close}}</button></p></dialog>
+  <section class="x-paths">
+    <div class="x-path"><p class="x-path-tag">{{t hp_new_tag}}</p><h2>{{t hp_new}}</h2><p>{{t hp_new_t}}</p><p class="x-path-chips"><a href="#what">{{t hp_new_1}}</a><a href="#start">{{t hp_new_2}}</a><a href="#faq">{{t hp_new_3}}</a></p></div>
+    <div class="x-path"><p class="x-path-tag x-path-tag-pro">{{t hp_pro_tag}}</p><h2>{{t hp_pro}}</h2><p>{{t hp_pro_t}}</p><p class="x-path-chips"><a href="/{{lang}}/get-erg/#Wallets">{{t n_wallets}}</a><a href="/{{lang}}/get-erg/#Exchanges">{{t n_exchanges}}</a><a href="https://ergoland.ergoplatform.com/" target="_blank" rel="noopener noreferrer">{{t n_dapps}}</a><a href="https://docs.ergoplatform.com/" target="_blank" rel="noopener noreferrer">{{t n_docs}}</a><a href="/{{lang}}/discover/#GrantsAndBounties">{{t f_grants_bounties}}</a><a href="/{{lang}}/get-erg/#Mining">{{t f_mining}}</a><a href="https://docs.ergoplatform.com/node/install/" target="_blank" rel="noopener noreferrer">{{t n_node}}</a><a href="/docs/whitepaper.pdf" target="_blank" rel="noopener noreferrer">{{t n_whitepaper}}</a></p></div>
+  </section>
+  <section class="x-what" id="what">
+    <div><p class="x-kicker">{{t hw_kicker}}</p><h2>{{t hw_title}}</h2><p>{{tt hw_t1}}</p><p>{{tt hw_t2}}</p></div>
+    <div class="x-cmp"><div class="x-cmp-head">{{t hw_bank}}</div><div class="x-cmp-head">{{t hw_ergo}}</div><div>{{t hw_r1a}}</div><div class="x-cmp-ergo">{{t hw_r1b}}</div><div>{{t hw_r2a}}</div><div class="x-cmp-ergo">{{t hw_r2b}}</div><div>{{t hw_r3a}}</div><div class="x-cmp-ergo">{{t hw_r3b}}</div><div>{{t hw_r4a}}</div><div class="x-cmp-ergo">{{t hw_r4b}}</div><div>{{t hw_r5a}}</div><div class="x-cmp-ergo">{{t hw_r5b}}</div></div>
+  </section>
+  <section class="x-start" id="start">
+    <div class="x-sec-top"><p class="x-kicker">{{t hs_kicker}}</p><h2>{{t hs_title}}</h2><p>{{t hs_lead}}</p></div>
+    <div class="x-steps2">
+      <div class="x-step2"><img src="/assets/home/step-wallet.webp" alt="" width="960" height="600" loading="lazy"><div><i>1</i><h3>{{t hs_1}}</h3><p>{{t hs_1_t}}</p><a href="/{{lang}}/get-erg/#Wallets">{{t hs_1_l}} <svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></div>
+      <div class="x-step2"><img src="/assets/home/step-get.webp" alt="" width="960" height="600" loading="lazy"><div><i>2</i><h3>{{t hs_2}}</h3><p>{{t hs_2_t}}</p><a href="/{{lang}}/get-erg/#Exchanges">{{t hs_2_l}} <svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></div>
+      <div class="x-step2"><img src="/assets/home/step-use.webp" alt="" width="960" height="600" loading="lazy"><div><i>3</i><h3>{{t hs_3}}</h3><p>{{t hs_3_t}}</p><a href="#use">{{t hs_3_l}} <svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></div>
+    </div>
+    <div class="x-warn"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 20h20L12 3z"/><path d="M12 10v4M12 17.2v.1"/></svg><p><b>{{t hs_warn_b}}</b> {{tt hs_warn}}</p></div>
+  </section>
+  <section class="x-uses" id="use">
+    <div class="x-sec-top"><p class="x-kicker">{{t hu_kicker}}</p><h2>{{t hu_title}}</h2></div>
+    <div class="x-uses-grid">
+      <div class="x-use"><h3>{{t hu_1}}</h3><p>{{t hu_1_t}}</p><a href="/{{lang}}/ergo-wallet-app/">{{t hu_how}} <svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      <div class="x-use"><h3>{{t hu_2}}</h3><p>{{t hu_2_t}}</p><a href="/{{lang}}/services/">{{t hu_how}} <svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      <div class="x-use"><h3>{{t hu_3}}</h3><p>{{t hu_3_t}}</p><a href="/{{lang}}/about/">{{t hu_how}} <svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+    </div>
+  </section>
+  <section class="x-trust" id="trust">
+    <div class="x-sec-top"><p class="x-kicker">{{t ht_kicker}}</p><h2>{{t ht_title}}</h2></div>
+    <div class="x-facts2"><div><b>{{t ht_1}}</b><span>{{t ht_1_t}}</span></div><div><b>{{t ht_2}}</b><span>{{t ht_2_t}}</span></div><div><b>{{t ht_3}}</b><span>{{t ht_3_t}}</span></div><div><b>{{t ht_4}}</b><span>{{t ht_4_t}}</span></div></div>
+    <div class="x-stats2">
+      <div><i>{{t ht_live}}</i><b data-net="tx">&ndash;</b><span>{{t ht_s1}}</span></div>
+      <div><i>{{t ht_live}}</i><b data-days-since="2019-07-01">&ndash;</b><span>{{t ht_s2}}</span></div>
+      <div><b>0.001 ERG</b><span>{{t ht_s3}}</span></div>
+    </div>
+    <p class="x-owned-links"><a href="/{{lang}}/network/">{{t ht_net}} <svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="/{{lang}}/about/">{{t n_why}} <svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+  </section>
+  <section class="x-faq" id="faq">
+    <div class="x-sec-top"><p class="x-kicker">{{t hf_kicker}}</p><h2>{{t hf_title}}</h2></div>
+    <div class="x-faq-list">
+      <details open><summary>{{t hf_1}}</summary><p>{{t hf_1_t}}</p></details>
+      <details><summary>{{t hf_2}}</summary><p>{{t hf_2_t}}</p></details>
+      <details><summary>{{t hf_3}}</summary><p>{{t hf_3_t}}</p></details>
+      <details><summary>{{t hf_4}}</summary><p>{{t hf_4_t}}</p></details>
+      <details><summary>{{t hf_5}}</summary><p>{{t hf_5_t}}</p></details>
+      <details><summary>{{t hf_6}}</summary><p>{{t hf_6_t}}</p></details>
+    </div>
+  </section>
+  <section class="x-tools" id="tools">
+    <div class="x-sec-top"><p class="x-kicker">{{t ha_kicker}}</p><h2>{{t ha_title}}</h2></div>
+  <div class="x-doors x-doors-5">
     <div class="x-door x-door-go"><p class="x-door-tag">{{t hm_start}}</p><h2>{{t hm_get}}</h2><p>{{t hm_get_text}}</p><a href="/{{lang}}/get-erg/#Wallets"><span>{{t n_wallets}}</span><svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="/{{lang}}/get-erg/#Exchanges"><span>{{t n_exchanges}}</span><svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="/{{lang}}/ergo-wallet-app/"><span>{{t n_wallet_app}}</span><svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
     <div class="x-door"><h2>{{t hm_use}}</h2><p>{{t hm_use_text}}</p><a href="/{{lang}}/services/"><span>{{t n_services}}</span><svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="https://ergoland.ergoplatform.com/" target=_blank rel=noopener><span>{{t n_dapps}}</span><svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="/{{lang}}/ecosystem/"><span>{{t n_ecosystem}}</span><svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
     <div class="x-door"><h2>{{t hm_build}}</h2><p>{{t hm_build_text}}</p><a href="https://docs.ergoplatform.com/" target=_blank rel=noopener><span>{{t n_docs}}</span><svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="/{{lang}}/discover/#GrantsAndBounties"><span>{{t f_grants_bounties}}</span><svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="/{{lang}}/vision/#Papers"><span>{{t f_documents}}</span><svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
     <div class="x-door"><h2>{{t hm_run}}</h2><p>{{t hm_run_text}}</p><a href="https://docs.ergoplatform.com/node/install/" target=_blank rel=noopener><span>{{t n_node}}</span><svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="/{{lang}}/get-erg/#Mining"><span>{{t f_mining}}</span><svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="/{{lang}}/discover/#Explore"><span>{{t n_explorers}}</span><svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
-    <div class="x-door x-door-dark"><h2>{{t hm_join}}</h2><p>{{t hm_join_text}}</p><a href="/{{lang}}/articles/"><span>{{t n_posts}}</span><svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="/{{lang}}/articles/submit/"><span>{{t n_write}}</span><svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="/{{lang}}/community/#JoinUs"><span>{{t f_join_our_channels}}</span><svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+    <div class="x-door x-door-dark"><h2>{{t hm_join}}</h2><p>{{t hm_join_text}}</p><a href="/{{lang}}/community/#JoinUs"><span>{{t f_join_our_channels}}</span><svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="https://github.com/ergoplatform" target=_blank rel=noopener><span>{{t n_github}}</span><svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="/{{lang}}/community/#Contribute"><span>{{t f_contribute_to_ergo}}</span><svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+  </div>
+  </section>
+  <section class="x-latest" data-epc="latest">
+    <div class="x-sec-head"><h2>{{t hm_latest}}</h2><a href="/{{lang}}/articles/">{{t hm_latest_all}}</a></div>
+    <div id="epc-latest" class="x-latest-grid">{{latest-old}}</div>
   </section>
   <section class="x-vision">
     <div><p class="x-kicker">{{t hv_kicker}}</p><h2>{{t hv_title}}</h2><p>{{t hv_text}}</p></div>
     <p class="x-vision-links"><a href="/{{lang}}/manifesto/">{{t n_manifesto}} <svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="/docs/whitepaper.pdf" target=_blank rel=noopener>{{t n_whitepaper}} <svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="/{{lang}}/vision/">{{t hv_all}} <svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
   </section>
-  <section class="x-latest" data-epc="latest">
-    <div class="x-sec-head"><h2>{{t hm_latest}}</h2><a href="/{{lang}}/articles/">{{t hm_latest_all}}</a></div>
-    <div id="epc-latest" class="x-latest-grid"></div>
-    <p id="epc-status" class="x-latest-note" role="status">{{t hm_latest_note}}</p>
-  </section>
-  <section class="x-owned">
-    <div><p class="x-kicker">{{t hc_kicker}}</p><h2>{{t hc_title}}</h2><p>{{t hc_text}}</p>
-      <p class="x-owned-links"><a href="/{{lang}}/manifesto/">{{t n_manifesto}} <svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="/{{lang}}/about/">{{t n_why}} <svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p></div>
-    <div class="x-facts"><div><b>{{t hm_fact1}}</b><span>{{t hm_fact1_text}}</span></div><div><b>{{t hm_fact2}}</b><span>{{t hm_fact2_text}}</span></div><div><b>{{t hm_fact3}}</b><span>{{t hm_fact3_text}}</span></div></div>
-  </section>
-  <section class="x-net">
-    <a class="x-net-head" href="/{{lang}}/network/"><b>{{t hm_net}} {{svg arrow}}</b><span>{{t hm_net_note}}</span></a>
-    <div><b data-net="hash">&ndash;</b><span>{{t hm_net_hash}}</span></div>
-    <div><b data-net="tx">&ndash;</b><span>{{t hm_net_tx}}</span></div>
-    <div><b data-net="supply">&ndash;</b><span>{{t hm_net_supply}}</span></div>
+  <section class="x-cta-band">
+    <h2>{{t hb_title}}</h2><p>{{t hb_t}}</p><a class="x-btn" href="#start">{{t n_start}} <svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
   </section>
 </div>

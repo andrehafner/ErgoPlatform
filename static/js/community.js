@@ -43,7 +43,7 @@
   function shortAddr(a) { return a ? a.slice(0, 6) + '…' + a.slice(-6) : ''; }
   function fmtDate(ms) { try { return new Date(ms).toLocaleDateString(LANG === 'zh' ? 'zh-CN' : LANG, { year: 'numeric', month: 'long', day: 'numeric' }); } catch (e) { return new Date(ms).toISOString().slice(0, 10); } }
   // text shown to visitors: /js/strings-<lang>.js (built from site/i18n) fills window.EPC_STR; English is the fallback
-  var EN = {"j_too_large": "Post is too large to unpack.", "j_incomplete": "This post is incomplete on chain.", "j_integrity": "This post failed its integrity check.", "j_no_members": "No community members have been added yet.", "j_reading": "Reading posts from the Ergo blockchain…", "j_none": "No posts yet. Be the first to publish one.", "j_reading_one": "Reading the post from the Ergo blockchain…", "j_missing": "This post does not exist, was unpublished, or was not written by a community member.", "j_no_pass": "Your wallet does not hold an Ergo Platform Community token.", "j_not_held": "This wallet does not hold that post.", "j_no_nautilus": "The Nautilus wallet extension was not found. Install Nautilus in a desktop browser and reload this page.", "j_declined": "The wallet connection was declined.", "j_need_body": "Write the text of your post.", "j_bad_image": "The cover image must be an https:// link.", "j_too_long": "This post is too long to store. Shorten the text, title or summary.", "j_connect_first": "Connect your wallet to publish.", "j_cannot_publish": "This wallet holds no Ergo Platform Community token, so it cannot publish here.", "j_unpublishing": "Unpublishing…", "j_building": "Building the transaction…", "j_sign": "Please check and sign the transaction in your wallet…", "j_view_tx": "View the transaction", "j_view_token": "View the token", "j_your_post": "Your post", "j_tx": "Transaction", "j_explorer": "The Ergo explorer answered {0}. Please try again in a moment.", "j_announcement": "Announcement", "j_reading_n": "Reading posts from the Ergo blockchain… ({0}/{1} members)", "j_written": "Written by a community member and stored on the Ergo blockchain.", "j_size": "{0} bytes of text, stored as {1} bytes in {2} box(es) (limit {3}). About {4} ERG stays in your wallet inside those boxes; the network fee is 0.0011 ERG.", "j_connected": "Connected: {0}", "j_member": "community member", "j_confirm_unpublish": "Unpublish “{0}”? This burns the token and cannot be undone.", "j_unpublish_sent": "Unpublish sent: {0}", "j_published": "Published. It appears on the site once the transaction is confirmed (about two minutes).", "j_unpublish": "Unpublish", "j_need_title": "Add a title.", "j_all_langs": "All languages", "j_posts_n": "{0} posts", "j_one_post": "1 post", "j_no_posts_yet": "No posts yet", "j_tip_title": "Tip the author", "j_tip_text": "Send ERG straight to the author's wallet. Nothing passes through this site.", "j_tip_send": "Send {0} ERG", "j_tip_mobile": "Open in a mobile wallet", "j_tip_copy": "Copy address", "j_copied": "Copied", "j_tip_sent": "Sent. Thank you!", "j_share": "Copy link to share", "j_edited": "edited", "j_newer": "There is a newer version of this post.", "j_newer_link": "Read the newest version", "j_tip_total": "{0} ERG tipped so far, in {1} tips", "j_tip_total_one": "{0} ERG tipped so far", "j_bad_handle": "Handles may only contain letters, numbers and underscores.", "j_x_need": "Write a summary: it will be the tweet.", "j_x_over": "The summary is {0} characters too long for a tweet.", "j_x_left": "Your summary will be the tweet. {0} characters left.", "j_edit": "Edit", "j_edit_cancel": "Stop editing", "j_editing": "Editing “{0}”. Publishing creates a new version that replaces it on the site.", "j_profile": "Profile", "j_xq_none": "No posts are waiting. Authors suggest a post by ticking a box when they publish.", "j_xq_post": "Post on X", "j_xq_done": "Mark as done", "j_xq_undo": "Done · undo", "j_edit_this": "Author? Edit this post", "j_edit_connect": "Connect the wallet that holds this post to edit it.", "j_edit_not_yours": "This wallet does not hold that post, so it cannot edit it.", "j_stale": "Your wallet offered a coin that has already been spent, so the network refused the transaction. Nautilus has not caught up with your last transaction yet. Wait a minute or two, reload this page and try again. Nothing was sent."};
+  var EN = {"j_too_large": "Post is too large to unpack.", "j_incomplete": "This post is incomplete on chain.", "j_integrity": "This post failed its integrity check.", "j_no_members": "No community members have been added yet.", "j_reading": "Reading posts from the Ergo blockchain…", "j_none": "No posts yet. Be the first to publish one.", "j_reading_one": "Reading the post from the Ergo blockchain…", "j_missing": "This post does not exist, was unpublished, or was not written by a community member.", "j_no_pass": "Your wallet does not hold an Ergo Platform Community token.", "j_not_held": "This wallet does not hold that post.", "j_no_nautilus": "The Nautilus wallet extension was not found. Install Nautilus in a desktop browser and reload this page.", "j_declined": "The wallet connection was declined.", "j_need_body": "Write the text of your post.", "j_bad_image": "The cover image must be an https:// link.", "j_too_long": "This post is too long to store. Shorten the text, title or summary.", "j_connect_first": "Connect your wallet to publish.", "j_cannot_publish": "This wallet holds no Ergo Platform Community token, so it cannot publish here.", "j_unpublishing": "Unpublishing…", "j_building": "Building the transaction…", "j_sign": "Please check and sign the transaction in your wallet…", "j_view_tx": "View the transaction", "j_view_token": "View the token", "j_your_post": "Your post", "j_tx": "Transaction", "j_explorer": "The Ergo explorer answered {0}. Please try again in a moment.", "j_announcement": "Announcement", "j_reading_n": "Reading posts from the Ergo blockchain… ({0}/{1} members)", "j_written": "Written by a community member and stored on the Ergo blockchain.", "j_size": "{0} bytes of text, stored as {1} bytes in {2} box(es) (limit {3}). About {4} ERG stays in your wallet inside those boxes; the network fee is 0.0011 ERG.", "j_connected": "Connected: {0}", "j_member": "community member", "j_confirm_unpublish": "Unpublish “{0}”? This burns the token and cannot be undone.", "j_unpublish_sent": "Unpublish sent: {0}", "j_published": "Published. It appears on the site once the transaction is confirmed (about two minutes).", "j_unpublish": "Unpublish", "j_need_title": "Add a title.", "j_all_langs": "All languages", "j_posts_n": "{0} posts", "j_one_post": "1 post", "j_no_posts_yet": "No posts yet", "j_tip_title": "Tip the author", "j_tip_text": "Send ERG straight to the author's wallet. Nothing passes through this site.", "j_tip_send": "Send {0} ERG", "j_tip_mobile": "Open in a mobile wallet", "j_tip_copy": "Copy address", "j_copied": "Copied", "j_tip_sent": "Sent. Thank you!", "j_share": "Copy link to share", "j_edited": "edited", "j_newer": "There is a newer version of this post.", "j_newer_link": "Read the newest version", "j_tip_total": "{0} ERG tipped so far, in {1} tips", "j_tip_total_one": "{0} ERG tipped so far", "j_bad_handle": "Handles may only contain letters, numbers and underscores.", "j_x_need": "Write a summary: it will be the tweet.", "j_x_over": "The summary is {0} characters too long for a tweet.", "j_x_left": "Your summary will be the tweet. {0} characters left.", "j_edit": "Edit", "j_edit_cancel": "Stop editing", "j_editing": "Editing “{0}”. Publishing creates a new version that replaces it on the site.", "j_profile": "Profile", "j_xq_none": "No posts are waiting. Authors suggest a post by ticking a box when they publish.", "j_xq_post": "Post on X", "j_xq_done": "Mark as done", "j_xq_undo": "Done · undo", "j_edit_this": "Author? Edit this post", "j_edit_connect": "Connect the wallet that holds this post to edit it.", "j_edit_not_yours": "This wallet does not hold that post, so it cannot edit it.", "j_stale": "Your wallet offered a coin that has already been spent, so the network refused the transaction. Nautilus has not caught up with your last transaction yet. Wait a minute or two, reload this page and try again. Nothing was sent.", "j_k_article": "Article", "j_k_news": "News", "j_k_blog": "Blog", "j_all_kinds": "All", "j_more": "Show more"};
   function T(key) { var a = arguments, s = (window.EPC_STR || {})[key] || EN[key] || key; return s.replace(/\{(\d)\}/g, function (m, i) { return a[+i + 1]; }); }
   async function sha256hex(bytes) { return hex(new Uint8Array(await crypto.subtle.digest('SHA-256', bytes))); }
   async function pipe(bytes, stream, limit) {
@@ -100,7 +100,7 @@
     if (L.blocked[asset.tokenId]) return null;
     return {
       id: asset.tokenId, txId: tx.id, time: tx.timestamp, confirmations: tx.numConfirmations, author: out.address, passId: passId,
-      authorName: String(L.passes[passId].name || ''), title: m.title.slice(0, 200), kind: m.kind === 'announcement' || m.kind === 'profile' ? m.kind : 'article',
+      authorName: String(L.passes[passId].name || ''), title: m.title.slice(0, 200), kind: KINDS.indexOf(m.kind) >= 0 ? m.kind : 'article',
       lang: typeof m.lang === 'string' ? m.lang.slice(0, 5) : '', forX: m.x === 1, replaces: isId(m.replaces) ? m.replaces : '', xh: handle(m.xh), tg: handle(m.tg), tree: out.ergoTree || '', image: safeImage(m.image), summary: dec.decode(regBytes(R.R5) || new Uint8Array()).slice(0, 600), meta: m, tx: tx
     };
   }
@@ -193,6 +193,9 @@
 
   // ---------- safe rendering ----------
   function safeImage(u) { return typeof u === 'string' && /^https:\/\/[^\s"'<>]{4,300}$/.test(u) ? u : ''; }
+  // the kinds of post; anything else is read as an article
+  var KINDS = ['article', 'news', 'blog', 'announcement', 'profile'];
+  function kindName(k) { return T(k === 'announcement' ? 'j_announcement' : k === 'news' ? 'j_k_news' : k === 'blog' ? 'j_k_blog' : 'j_k_article'); }
   function renderMarkdown(md) {
     var escaped = String(md).replace(/&/g, '&amp;').replace(/</g, '&lt;');           // raw HTML in posts is shown as text, never run
     var html = window.marked.parse(escaped, { gfm: true, breaks: false });
@@ -205,54 +208,78 @@
     return clean;
   }
   function byline(h) {
-    return el('p', { class: 'x-card-date' }, [fmtDate(h.first || h.time), ' · ', el('a', { href: UI + '/en/addresses/' + h.author, target: '_blank', rel: 'noopener noreferrer', title: h.author, text: h.authorName || shortAddr(h.author) }), h.kind === 'announcement' ? ' · ' + T('j_announcement') : '', h.edited ? ' · ' + T('j_edited') : '']);
+    return el('p', { class: 'x-card-date' }, [fmtDate(h.first || h.time), ' · ', el('a', { href: UI + '/en/addresses/' + h.author, target: '_blank', rel: 'noopener noreferrer', title: h.author, text: h.authorName || shortAddr(h.author) }), ' · ' + kindName(h.kind), h.edited ? ' · ' + T('j_edited') : '']);
   }
 
   // ---------- page: feed ----------
+  // The grid already holds the older news and blog posts (plain HTML from the build). Posts read from
+  // the chain go in front of them; the buttons filter both by kind and language.
   async function feedPage(root) {
-    var status = $('epc-status'), grid = $('epc-feed');
+    var status = $('epc-status'), grid = $('epc-feed'), more = $('epc-more'), first = grid.firstChild;
+    var kind = '', lang = '', shown = 12, bars = el('div', { class: 'x-epc-bars' });
+    grid.parentNode.insertBefore(bars, grid);
+    function apply() {
+      var n = 0, left = 0;
+      [].forEach.call(grid.children, function (a) {
+        var ok = (!kind || a.getAttribute('data-kind') === kind) && (!lang || a.getAttribute('data-lang') === lang);
+        if (ok) n++;
+        a.hidden = !ok || n > shown; if (ok && n > shown) left++;
+      });
+      if (more) more.hidden = !left;
+      return n;
+    }
+    function bar(values, label, get, set) {
+      var p = el('p', { class: 'x-ex-filters' });
+      [''].concat(values).forEach(function (v) {
+        var b = el('button', { type: 'button', value: v, 'aria-pressed': v === get() ? 'true' : 'false', text: label(v) });
+        b.addEventListener('click', function () { set(v); shown = 12; p.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x.value === v ? 'true' : 'false'); }); apply(); });
+        p.appendChild(b);
+      });
+      return p;
+    }
+    function drawBars() {
+      var kinds = [], langs = [];
+      [].forEach.call(grid.children, function (a) { var k = a.getAttribute('data-kind'), l = a.getAttribute('data-lang'); if (k && kinds.indexOf(k) < 0) kinds.push(k); if (l && langs.indexOf(l) < 0) langs.push(l); });
+      bars.textContent = '';
+      kinds = ['news', 'blog', 'article', 'announcement'].filter(function (k) { return kinds.indexOf(k) >= 0; });
+      if (kinds.length > 1) bars.appendChild(bar(kinds, function (v) { return v ? kindName(v) : T('j_all_kinds'); }, function () { return kind; }, function (v) { kind = v; }));
+      if (langs.length > 1) bars.appendChild(bar(langs.sort(), function (v) { return v ? v.toUpperCase() : T('j_all_langs'); }, function () { return lang; }, function (v) { lang = v; }));
+    }
+    if (more) more.addEventListener('click', function () { shown += 12; apply(); });
+    drawBars(); apply();
     try {
       var L = await lists();
-      if (!Object.keys(L.passes).length) { status.textContent = T('j_no_members'); return; }
+      if (!Object.keys(L.passes).length) { status.textContent = first ? '' : T('j_no_members'); return; }
       status.textContent = T('j_reading');
       var posts = await publishedPosts(function (a, b) { status.textContent = T('j_reading_n', a, b); });
-      var shown = 0, langs = [];
-      posts.forEach(function (h) { if (h.lang && langs.indexOf(h.lang) < 0) langs.push(h.lang); });
-      if (langs.length > 1) {
-        var bar = el('p', { class: 'x-ex-filters' }), pick = function (v) {
-          bar.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', b.value === v ? 'true' : 'false'); });
-          grid.querySelectorAll('article').forEach(function (a) { a.hidden = !!v && a.getAttribute('data-lang') !== v; });
-        };
-        [''].concat(langs.sort()).forEach(function (v) { var b = el('button', { type: 'button', value: v, 'aria-pressed': v ? 'false' : 'true', text: v ? v.toUpperCase() : T('j_all_langs') }); b.addEventListener('click', function () { pick(v); }); bar.appendChild(b); });
-        grid.parentNode.insertBefore(bar, grid);
-      }
       for (var i = 0; i < posts.length; i++) {
         var h = posts[i];
         var href = '/' + LANG + '/articles/read/?id=' + h.id;
-        grid.appendChild(el('article', { class: 'x-card', 'data-lang': h.lang }, [
+        grid.insertBefore(el('article', { class: 'x-card', 'data-lang': h.lang, 'data-kind': h.kind }, [
           h.image ? el('a', { class: 'x-card-img', href: href }, [el('img', { src: h.image, alt: '', loading: 'lazy', referrerpolicy: 'no-referrer' })]) : null,
           el('div', { class: 'x-card-body' }, [byline(h), el('h2', {}, [el('a', { href: href, text: h.title })]), el('p', { class: 'x-card-text', text: h.summary })])
-        ]));
-        shown++;
+        ]), first);
       }
-      status.textContent = shown ? '' : T('j_none');
+      drawBars();
+      status.textContent = apply() ? '' : T('j_none');
     } catch (e) { status.textContent = e.message || String(e); }
   }
 
   // ---------- home page: the three newest posts ----------
+  // The build puts the newest older items there; posts from the chain take their place.
   async function latestBox(root) {
-    var status = $('epc-status'), grid = $('epc-latest'), note = status.textContent;
+    var grid = $('epc-latest'), old = [].slice.call(grid.children);
     try {
       var L = await lists(); if (!Object.keys(L.passes).length) return;
-      var posts = await publishedPosts(function () {}), shown = 0;
-      for (var i = 0; i < posts.length && shown < 3; i++) {
+      var posts = await publishedPosts(function () {}), fresh = [];
+      for (var i = 0; i < posts.length && fresh.length < 3; i++) {
         var h = posts[i];
-        var who = h.authorName || shortAddr(h.author);
-        grid.appendChild(el('a', { href: '/' + LANG + '/articles/read/?id=' + h.id }, [el('small', { text: who }), el('b', { text: h.title }), el('span', { text: h.summary })]));
-        shown++;
+        fresh.push(el('a', { href: '/' + LANG + '/articles/read/?id=' + h.id }, [el('small', { text: kindName(h.kind) + ' · ' + fmtDate(h.first || h.time) }), el('b', { text: h.title }), el('span', { text: h.summary })]));
       }
-      status.textContent = shown ? note : T('j_none');
-    } catch (e) { status.textContent = note; }
+      if (!fresh.length) return;
+      grid.textContent = '';
+      fresh.concat(old).slice(0, 3).forEach(function (a) { grid.appendChild(a); });
+    } catch (e) {}
   }
 
   // ---------- page: read ----------
@@ -429,7 +456,7 @@
     var wait = el('p', { class: 'x-epc-wait', hidden: '' }, [el('span', { class: 'x-spin' }), T('j_reading_one')]); form.parentNode.insertBefore(wait, form);
     if (wantEdit) { form.hidden = true; walletInfo.textContent = T('j_edit_connect'); }
     var clean = function (v) { return String(v || '').trim().replace(/^@/, ''); };
-    function fields() { var d = new FormData(form), k = d.get('kind'); return { xh: clean(d.get('xh')), tg: clean(d.get('tg')), replaces: editing, kind: k === 'announcement' || k === 'profile' ? k : 'article', title: String(d.get('title') || '').trim(), summary: String(d.get('summary') || '').trim(), lang: String(d.get('lang') || LANG), image: String(d.get('image') || '').trim(), body: String(d.get('body') || ''), forX: d.get('forx') === 'on' }; }
+    function fields() { var d = new FormData(form), k = d.get('kind'); return { xh: clean(d.get('xh')), tg: clean(d.get('tg')), replaces: editing, kind: KINDS.indexOf(k) >= 0 ? k : 'article', title: String(d.get('title') || '').trim(), summary: String(d.get('summary') || '').trim(), lang: String(d.get('lang') || LANG), image: String(d.get('image') || '').trim(), body: String(d.get('body') || ''), forX: d.get('forx') === 'on' }; }
     function problems(f, pack) {
       if (!f.title) return T('j_need_title');
       if (!f.body.trim() && f.kind !== 'profile') return T('j_need_body');

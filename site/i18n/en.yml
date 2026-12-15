@@ -35,15 +35,15 @@ f_legal: Legal
 h_articles: COMMUNITY POSTS
 edit_page: Edit this page on GitHub
 read_more: Read more
-back_to_blog: Blog (Archived)
+back_to_blog: "Blog"
 no_posts: No posts yet.
-news: News (Archived)
-blog: Blog (Archived)
+news: "News"
+blog: "Blog"
 posts_by_tag: Posts tagged
 open_menu: Open menu
 theme: Switch light / dark
-c_posts_title: Posts
-c_posts_text: Read and publish community articles stored on the Ergo blockchain.
+c_posts_title: "News & Blog"
+c_posts_text: "News, blog posts and announcements, published by contributors."
 e_dapps_text: Explore the applications built on Ergo — DeFi, NFTs, tools, games and more — in ErgoLand, the community-run directory of the ecosystem.
 e_dapps_cta: EXPLORE ERGOLAND
 g_exchanges_text: ERG is available across centralized exchanges, swap services and DEXs. These are third-party services listed as a courtesy — check each one yourself before you trade.
@@ -58,7 +58,7 @@ n_use: Use
 n_build: Build
 n_run: Run
 n_about: About
-n_posts: Community posts
+n_posts: "News & Blog"
 n_write: Write a post
 n_wallet_app: Ergo Wallet App
 n_dapps: dApps on ErgoLand
@@ -67,25 +67,25 @@ n_node: Run a node
 n_explorers: Explorers
 n_why: Why Ergo
 n_manifesto: Manifesto
-n_blog_archived: Blog (Archived)
-n_news_archived: News (Archived)
+n_blog_archived: "Blog"
+n_news_archived: "News"
 n_search: Search
 n_search_ph: Search wallets, guides, posts
 n_search_none: Nothing found.
-hm_kicker: PEER TO PEER. NO ONE IN THE MIDDLE.
-hm_title: "Programmable money on proof of work."
-hm_text: "Hold your own money, lend, trade and build on a network secured by proof of work and run by its users since 2019."
+hm_kicker: "OPEN MONEY, SINCE 2019"
+hm_title: "Your money, under your control."
+hm_text: "Ergo lets you hold, send, save and trade money yourself, from your phone, anywhere in the world, without asking anyone for permission."
 hm_use: Use it
 hm_use_text: "Swap, lend, bridge and pay with no one in the middle."
 hm_build: Build on it
 hm_build_text: Contracts, tools and funding for good ideas.
 hm_run: Run it
 hm_run_text: The network is its volunteers. Join them.
-hm_join: Join in
-hm_join_text: Read, write and decide with everyone else.
-hm_latest: From the community
-hm_latest_all: All posts
-hm_latest_note: Posts are minted by community members and read live from the Ergo blockchain.
+hm_join: "Community"
+hm_join_text: "Channels, code and ways to help."
+hm_latest: "Latest news"
+hm_latest_all: "All news"
+hm_latest_note: "New posts are published by contributors and read live from the Ergo blockchain."
 hm_net: The network, right now
 hm_net_note: Read live from the public explorer
 hm_net_hash: Hash rate
@@ -296,7 +296,7 @@ p_a_kicker: "MOBILE AND DESKTOP"
 p_a_get_android: "Get it on Google Play"
 p_a_get_ios: "Download on the App Store"
 # community post pages
-a_back: "All community posts"
+a_back: "All news and posts"
 a_connect: "Connect Nautilus wallet"
 a_type: "Type"
 a_article: "Article"
@@ -312,15 +312,15 @@ a_text_hint: "markdown: # heading, **bold**, [link](https://…), lists, tables,
 a_publish: "Publish to the blockchain"
 a_preview: "Preview"
 a_mine: "Your published posts"
-a_noscript: "Community posts are read live from the Ergo blockchain, which needs JavaScript."
-a_feed_title: "Community posts"
-a_feed_desc: "Articles and announcements written by Ergo community members and stored on the Ergo blockchain."
-a_feed_intro1: "Articles and announcements written by members of the Ergo community. Each post lives in a token in its author's own wallet, on the Ergo blockchain. This page reads them directly from the chain."
-a_feed_intro2: "Only wallets that hold an Ergo Platform Community token can publish here. Want to write?"
-a_feed_ask: "Ask for a community token"
-a_read_title: "Community post"
-a_submit_title: "Write a community post"
-a_submit_desc: "Publish an article or announcement to ergoplatform.org by minting it as a token from your own wallet."
+a_noscript: "New posts are read live from the Ergo blockchain, which needs JavaScript."
+a_feed_title: "News & Blog"
+a_feed_desc: "News, blog posts, articles and announcements about Ergo, written by its contributors."
+a_feed_intro1: "News, blog posts, articles and announcements about Ergo. New ones are published by contributors straight to the Ergo blockchain, each in a token in its author's own wallet. Older ones come from the site's archive."
+a_feed_intro2: "Only wallets that hold a contributor token can publish here. Want to write?"
+a_feed_ask: "Ask for a contributor token"
+a_read_title: "Post"
+a_submit_title: "Write a post"
+a_submit_desc: "Publish news, a blog post, an article or an announcement to ergoplatform.org by minting it as a token from your own wallet."
 a_submit_intro: "Your post is saved inside a token that is created in your own wallet. Nothing is uploaded to this website: the site simply reads posts from the Ergo blockchain."
 a_submit_step1: "Connect a Nautilus wallet that holds an Ergo Platform Community token."
 a_submit_step2: "Write your post below and check the preview."
@@ -484,3 +484,108 @@ sv_kicker: "USE IT"
 sv_lead: "A handful of services people use on Ergo, picked from the ErgoLand directory."
 sv_note: "These are independent projects. A listing here is not an endorsement: check a service yourself before you trust it with funds. Descriptions come from ErgoLand and are in English."
 sv_all: "All dApps on ErgoLand"
+hm_title2: "No bank in the middle."
+n_get: "Get"
+n_news: "News"
+n_start: "Start here"
+a_news: "News"
+a_blog: "Blog post"
+j_k_article: "Article"
+j_k_news: "News"
+j_k_blog: "Blog"
+j_all_kinds: "All"
+j_more: "Show more"
+a_older_news: "Older news"
+a_older_blog: "Older blog posts"
+hm_video: "What is Ergo? (video)"
+hm_video_soon: "Video coming soon"
+hm_video_soon_t: "A short introduction to Ergo is on its way. Until then, the section below explains it in a minute."
+hm_close: "Close"
+hm_note: "No account to open. No paperwork. Takes about five minutes."
+hp_new_tag: "I'm new to crypto"
+hp_new: "Show me the basics"
+hp_new_t: "A plain-language explanation, a simple setup guide and answers to the questions everyone asks first."
+hp_new_1: "What is Ergo"
+hp_new_2: "Three-step setup"
+hp_new_3: "Is it safe?"
+hp_pro_tag: "I already know crypto"
+hp_pro: "Take me to the tools"
+hp_pro_t: "Wallets, exchanges, apps, docs, mining and nodes, all in one place."
+hw_kicker: "WHAT IS ERGO?"
+hw_title: "Like a bank account, except you hold the key."
+hw_t1: "Ergo is a global money network run by independent computers around the world, not by one company. Your money lives in a {wallet} that only you can open. You can send it to anyone and use it in apps to save or trade, and nobody can freeze it or block a payment."
+hw_t2: "The currency of the network is called {erg}."
+gl_wallet: "wallet"
+gl_wallet_tip: "An app on your phone or computer that holds your money. Only you can open it: not Ergo, not anyone else."
+gl_erg: "ERG"
+gl_erg_tip: "The money unit of Ergo, as the euro is for the eurozone. You can buy small amounts; you don't need a whole ERG."
+gl_seed: "recovery phrase"
+gl_seed_tip: "12 to 15 words that can restore your wallet on any device. Anyone who has them can take your money."
+hw_bank: "Traditional bank"
+hw_ergo: "Ergo"
+hw_r1a: "The bank holds your money"
+hw_r1b: "You hold your money"
+hw_r2a: "Open during business hours"
+hw_r2b: "Works day and night, every day"
+hw_r3a: "International transfers take days"
+hw_r3b: "Sent in minutes, anywhere"
+hw_r4a: "Needs ID and approval"
+hw_r4b: "Just download an app"
+hw_r5a: "Can freeze your account"
+hw_r5b: "Nobody can block you"
+hs_kicker: "GET STARTED"
+hs_title: "Three steps. About five minutes."
+hs_lead: "No experience needed. We walk you through each one."
+hs_1: "Download a wallet"
+hs_1_t: "Get the free Ergo Wallet app for your phone. It is where your money will live."
+hs_1_l: "Choose a wallet"
+hs_2: "Get your first ERG"
+hs_2_t: "Buy or swap a small amount on an exchange, then send it to your wallet. Start small: the value of ten euros is plenty to try."
+hs_2_l: "Where to get ERG"
+hs_3: "Do something with it"
+hs_3_t: "Send some to a friend, lend it to earn interest, or explore the apps built on Ergo."
+hs_3_l: "See what you can do"
+hs_warn_b: "The one rule that matters: protect your recovery phrase."
+hs_warn: "When you create a wallet you get a list of words, your {seed}. Write it on paper and keep it somewhere safe. Never type it into a website and never share it with anyone, not even \"support\". If you lose it, nobody can recover your money for you."
+hu_kicker: "WHAT YOU CAN DO"
+hu_title: "Real things, not just theory."
+hu_1: "Send money abroad"
+hu_1_t: "Pay family, freelancers or suppliers in any country in minutes, for a tiny fee and without bank transfer forms."
+hu_2: "Earn interest"
+hu_2_t: "Lend your ERG through apps such as SigmaFi and Duckpools and earn a return, on your terms. You can see exactly where your money goes."
+hu_3: "Pay privately"
+hu_3_t: "Pay online without handing your card number, address or personal details to every shop you use."
+hu_how: "How it works"
+ht_kicker: "WHY TRUST ERGO"
+ht_title: "Built to be fair. Run by its users."
+ht_1: "Running since 2019"
+ht_1_t: "Years of continuous operation."
+ht_2: "No company behind it"
+ht_2_t: "No CEO and no owner. The people who use it run it."
+ht_3: "No pre-sale to investors"
+ht_3_t: "Nobody got coins before the public did."
+ht_4: "Open for anyone to check"
+ht_4_t: "Every rule and every transaction is public."
+ht_live: "LIVE"
+ht_s1: "Transactions in the last day"
+ht_s2: "Days running"
+ht_s3: "Typical fee per payment"
+ht_net: "Network status"
+hf_kicker: "QUESTIONS"
+hf_title: "What people ask first"
+hf_1: "Is it safe?"
+hf_1_t: "The Ergo network has been running since 2019. The biggest risk is usually personal: losing your recovery phrase or being tricked into sharing it. Follow the one rule above and start with small amounts while you learn."
+hf_2: "What happens if I lose my phone?"
+hf_2_t: "Your money is not stored on your phone; it is on the network. Install a wallet on a new device, enter your recovery phrase, and everything is back. That is why the phrase matters so much."
+hf_3: "How much does a payment cost?"
+hf_3_t: "Usually about 0.001 ERG, a fraction of a cent, whatever the amount and wherever in the world you send it."
+hf_4: "Do I need to buy a whole ERG?"
+hf_4_t: "No. You can buy and send tiny fractions, just as you can spend cents instead of whole euros."
+hf_5: "Can someone reverse a payment or freeze my money?"
+hf_5_t: "No. That protects you, but it also means payments cannot be undone, so always check the address before you send."
+hf_6: "Who runs Ergo?"
+hf_6_t: "Nobody owns it. It is run by independent computers around the world and developed by an open community. Anyone can join, check the code or contribute."
+ha_kicker: "EVERYTHING IN ONE PLACE"
+ha_title: "Find your way around"
+hb_title: "Ready to try it?"
+hb_t: "Five minutes, one app, no paperwork."
