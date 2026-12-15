@@ -5,9 +5,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
-  # every 30 minutes: refresh the community-post snapshot (RSS feed, share pages, X queue)
+  # every 15 minutes: read the posts from the blockchain into the pages (cards, /p/ pages, RSS feed, X queue)
   schedule:
-    - cron: "17,47 * * * *"
+    - cron: "2,17,32,47 * * * *"
 permissions:
   contents: write
 concurrency:
@@ -23,8 +23,12 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci --omit=dev --ignore-scripts
-      - name: Read community posts from the blockchain (the build still works if this fails)
-        run: node tools/snapshot-posts.js || echo "No snapshot this time"
+      - name: Read the posts from the blockchain (if that fails, keep the posts of the last build)
+        run: |
+          node tools/snapshot-posts.js || {
+            mkdir -p .cache
+            curl -fsSL --retry 2 "https://raw.githubusercontent.com/${{ github.repository }}/live/community/posts.json" -o .cache/posts.json || rm -f .cache/posts.json
+          }
       - name: Read the featured services from ErgoLand (the build uses the saved copy if this fails)
         run: node tools/snapshot-featured.js || echo "No featured snapshot this time"
       - run: node build.js

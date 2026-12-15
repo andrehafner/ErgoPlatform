@@ -118,8 +118,8 @@ h1, h2, h3, .font-vinila-extended, .font-vinila-extended-bold, .font-vinila-exte
 .x-cmp > .x-cmp-head { padding: 0 4px; border: 0; background: none; font: 700 12px var(--body); letter-spacing: .1em; text-transform: uppercase; }
 .x-cmp > .x-cmp-ergo { border-color: var(--orange); color: var(--ink); font-weight: 600; }
 .x-term { position: relative; border-bottom: 1px dashed var(--ember); color: var(--ink); cursor: help; }
-.x-tip { position: absolute; z-index: 5; left: 50%; bottom: calc(100% + 8px); transform: translateX(-50%); width: min(260px, 70vw); padding: 11px 13px; border-radius: 10px; background: #111; color: #fff; font: 400 13px/1.45 var(--body); visibility: hidden; opacity: 0; transition: opacity .15s; }
-.dark .x-tip { background: #2e2e2c; }
+.x-term .x-tip { position: absolute; z-index: 5; left: 50%; bottom: calc(100% + 8px); transform: translateX(-50%); width: min(260px, 70vw); padding: 11px 13px; border-radius: 10px; background: #111; color: #fff; font: 400 13px/1.45 var(--body); visibility: hidden; opacity: 0; transition: opacity .15s; }
+.dark .x-term .x-tip { background: #2e2e2c; }
 .x-term:hover .x-tip, .x-term:focus .x-tip { visibility: visible; opacity: 1; }
 .x-steps2, .x-uses-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
 .x-step2 { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: var(--bg); min-width: 0; }

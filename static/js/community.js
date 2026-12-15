@@ -43,7 +43,7 @@
   function shortAddr(a) { return a ? a.slice(0, 6) + '…' + a.slice(-6) : ''; }
   function fmtDate(ms) { try { return new Date(ms).toLocaleDateString(LANG === 'zh' ? 'zh-CN' : LANG, { year: 'numeric', month: 'long', day: 'numeric' }); } catch (e) { return new Date(ms).toISOString().slice(0, 10); } }
   // text shown to visitors: /js/strings-<lang>.js (built from site/i18n) fills window.EPC_STR; English is the fallback
-  var EN = {"j_too_large": "Post is too large to unpack.", "j_incomplete": "This post is incomplete on chain.", "j_integrity": "This post failed its integrity check.", "j_no_members": "No community members have been added yet.", "j_reading": "Reading posts from the Ergo blockchain…", "j_none": "No posts yet. Be the first to publish one.", "j_reading_one": "Reading the post from the Ergo blockchain…", "j_missing": "This post does not exist, was unpublished, or was not written by a community member.", "j_no_pass": "Your wallet does not hold an Ergo Platform Community token.", "j_not_held": "This wallet does not hold that post.", "j_no_nautilus": "The Nautilus wallet extension was not found. Install Nautilus in a desktop browser and reload this page.", "j_declined": "The wallet connection was declined.", "j_need_body": "Write the text of your post.", "j_bad_image": "The cover image must be an https:// link.", "j_too_long": "This post is too long to store. Shorten the text, title or summary.", "j_connect_first": "Connect your wallet to publish.", "j_cannot_publish": "This wallet holds no Ergo Platform Community token, so it cannot publish here.", "j_unpublishing": "Unpublishing…", "j_building": "Building the transaction…", "j_sign": "Please check and sign the transaction in your wallet…", "j_view_tx": "View the transaction", "j_view_token": "View the token", "j_your_post": "Your post", "j_tx": "Transaction", "j_explorer": "The Ergo explorer answered {0}. Please try again in a moment.", "j_announcement": "Announcement", "j_reading_n": "Reading posts from the Ergo blockchain… ({0}/{1} members)", "j_written": "Written by a community member and stored on the Ergo blockchain.", "j_size": "{0} bytes of text, stored as {1} bytes in {2} box(es) (limit {3}). About {4} ERG stays in your wallet inside those boxes; the network fee is 0.0011 ERG.", "j_connected": "Connected: {0}", "j_member": "community member", "j_confirm_unpublish": "Unpublish “{0}”? This burns the token and cannot be undone.", "j_unpublish_sent": "Unpublish sent: {0}", "j_published": "Published. It appears on the site once the transaction is confirmed (about two minutes).", "j_unpublish": "Unpublish", "j_need_title": "Add a title.", "j_all_langs": "All languages", "j_posts_n": "{0} posts", "j_one_post": "1 post", "j_no_posts_yet": "No posts yet", "j_tip_title": "Tip the author", "j_tip_text": "Send ERG straight to the author's wallet. Nothing passes through this site.", "j_tip_send": "Send {0} ERG", "j_tip_mobile": "Open in a mobile wallet", "j_tip_copy": "Copy address", "j_copied": "Copied", "j_tip_sent": "Sent. Thank you!", "j_share": "Copy link to share", "j_edited": "edited", "j_newer": "There is a newer version of this post.", "j_newer_link": "Read the newest version", "j_tip_total": "{0} ERG tipped so far, in {1} tips", "j_tip_total_one": "{0} ERG tipped so far", "j_bad_handle": "Handles may only contain letters, numbers and underscores.", "j_x_need": "Write a summary: it will be the tweet.", "j_x_over": "The summary is {0} characters too long for a tweet.", "j_x_left": "Your summary will be the tweet. {0} characters left.", "j_edit": "Edit", "j_edit_cancel": "Stop editing", "j_editing": "Editing “{0}”. Publishing creates a new version that replaces it on the site.", "j_profile": "Profile", "j_xq_none": "No posts are waiting. Authors suggest a post by ticking a box when they publish.", "j_xq_post": "Post on X", "j_xq_done": "Mark as done", "j_xq_undo": "Done · undo", "j_edit_this": "Author? Edit this post", "j_edit_connect": "Connect the wallet that holds this post to edit it.", "j_edit_not_yours": "This wallet does not hold that post, so it cannot edit it.", "j_stale": "Your wallet offered a coin that has already been spent, so the network refused the transaction. Nautilus has not caught up with your last transaction yet. Wait a minute or two, reload this page and try again. Nothing was sent.", "j_k_article": "Article", "j_k_news": "News", "j_k_blog": "Blog", "j_all_kinds": "All", "j_more": "Show more"};
+  var EN = {"j_too_large": "Post is too large to unpack.", "j_incomplete": "This post is incomplete on chain.", "j_integrity": "This post failed its integrity check.", "j_no_members": "No contributors have been added yet.", "j_reading": "Reading posts from the Ergo blockchain…", "j_none": "No posts yet. Be the first to publish one.", "j_reading_one": "Reading the post from the Ergo blockchain…", "j_missing": "This post does not exist, was unpublished, or was not written by a contributor.", "j_no_pass": "Your wallet does not hold an Ergo Platform Community token.", "j_not_held": "This wallet does not hold that post.", "j_no_nautilus": "The Nautilus wallet extension was not found. Install Nautilus in a desktop browser and reload this page.", "j_declined": "The wallet connection was declined.", "j_need_body": "Write the text of your post.", "j_bad_image": "The cover image must be an https:// link.", "j_too_long": "This post is too long to store. Shorten the text, title or summary.", "j_connect_first": "Connect your wallet to publish.", "j_cannot_publish": "This wallet holds no Ergo Platform Community token, so it cannot publish here.", "j_unpublishing": "Unpublishing…", "j_building": "Building the transaction…", "j_sign": "Please check and sign the transaction in your wallet…", "j_view_tx": "View the transaction", "j_view_token": "View the token", "j_your_post": "Your post", "j_tx": "Transaction", "j_explorer": "The Ergo explorer answered {0}. Please try again in a moment.", "j_announcement": "Announcement", "j_reading_n": "Reading posts from the Ergo blockchain… ({0}/{1} members)", "j_written": "Written by a contributor and stored on the Ergo blockchain.", "j_size": "{0} bytes of text, stored as {1} bytes in {2} box(es) (limit {3}). About {4} ERG stays in your wallet inside those boxes; the network fee is 0.0011 ERG.", "j_connected": "Connected: {0}", "j_member": "contributor", "j_confirm_unpublish": "Unpublish “{0}”? This burns the token and cannot be undone.", "j_unpublish_sent": "Unpublish sent: {0}", "j_published": "Published. It appears on the site once the transaction is confirmed (about two minutes).", "j_unpublish": "Unpublish", "j_need_title": "Add a title.", "j_all_langs": "All languages", "j_posts_n": "{0} posts", "j_one_post": "1 post", "j_no_posts_yet": "No posts yet", "j_tip_title": "Tip the author", "j_tip_text": "Send ERG straight to the author's wallet. Nothing passes through this site.", "j_tip_send": "Send {0} ERG", "j_tip_mobile": "Open in a mobile wallet", "j_tip_copy": "Copy address", "j_copied": "Copied", "j_tip_sent": "Sent. Thank you!", "j_share": "Copy link to share", "j_edited": "edited", "j_newer": "There is a newer version of this post.", "j_newer_link": "Read the newest version", "j_tip_total": "{0} ERG tipped so far, in {1} tips", "j_tip_total_one": "{0} ERG tipped so far", "j_bad_handle": "Handles may only contain letters, numbers and underscores.", "j_x_need": "Write a summary: it will be the tweet.", "j_x_over": "The summary is {0} characters too long for a tweet.", "j_x_left": "Your summary will be the tweet. {0} characters left.", "j_edit": "Edit", "j_edit_cancel": "Stop editing", "j_editing": "Editing “{0}”. Publishing creates a new version that replaces it on the site.", "j_profile": "Profile", "j_xq_none": "No posts are waiting. Authors suggest a post by ticking a box when they publish.", "j_xq_post": "Post on X", "j_xq_done": "Mark as done", "j_xq_undo": "Done · undo", "j_edit_this": "Author? Edit this post", "j_edit_connect": "Connect the wallet that holds this post to edit it.", "j_edit_not_yours": "This wallet does not hold that post, so it cannot edit it.", "j_stale": "Your wallet offered a coin that has already been spent, so the network refused the transaction. Nautilus has not caught up with your last transaction yet. Wait a minute or two, reload this page and try again. Nothing was sent.", "j_k_article": "Article", "j_k_news": "News", "j_k_blog": "Blog", "j_all_kinds": "All", "j_more": "Show more"};
   function T(key) { var a = arguments, s = (window.EPC_STR || {})[key] || EN[key] || key; return s.replace(/\{(\d)\}/g, function (m, i) { return a[+i + 1]; }); }
   async function sha256hex(bytes) { return hex(new Uint8Array(await crypto.subtle.digest('SHA-256', bytes))); }
   async function pipe(bytes, stream, limit) {
@@ -199,6 +199,7 @@
   function renderMarkdown(md) {
     var escaped = String(md).replace(/&/g, '&amp;').replace(/</g, '&lt;');           // raw HTML in posts is shown as text, never run
     var html = window.marked.parse(escaped, { gfm: true, breaks: false });
+    html = html.replace(/<code[^>]*>[\s\S]*?<\/code>/g, function (c) { return c.replace(/&amp;(lt|amp);/g, '&$1;'); });   // code was escaped twice: undo one (build.js does the same)
     var clean = window.DOMPurify.sanitize(html, {
       ALLOWED_TAGS: ['p', 'br', 'hr', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'strong', 'em', 'del', 'blockquote', 'ul', 'ol', 'li', 'code', 'pre', 'a', 'img', 'table', 'thead', 'tbody', 'tr', 'th', 'td'],
       ALLOWED_ATTR: ['href', 'src', 'alt', 'title', 'align'], ALLOWED_URI_REGEXP: /^(https:|mailto:)/i, RETURN_DOM_FRAGMENT: true
@@ -252,33 +253,42 @@
       if (!Object.keys(L.passes).length) { status.textContent = first ? '' : T('j_no_members'); return; }
       status.textContent = T('j_reading');
       var posts = await publishedPosts(function (a, b) { status.textContent = T('j_reading_n', a, b); });
-      for (var i = 0; i < posts.length; i++) {
-        var h = posts[i];
-        var href = '/' + LANG + '/articles/read/?id=' + h.id;
-        grid.insertBefore(el('article', { class: 'x-card', 'data-lang': h.lang, 'data-kind': h.kind }, [
-          h.image ? el('a', { class: 'x-card-img', href: href }, [el('img', { src: h.image, alt: '', loading: 'lazy', referrerpolicy: 'no-referrer' })]) : null,
-          el('div', { class: 'x-card-body' }, [byline(h), el('h2', {}, [el('a', { href: href, text: h.title })]), el('p', { class: 'x-card-text', text: h.summary })])
-        ]), first);
+      // The build already put the posts it knew into the page (each has its own page at /p/<id>/).
+      // Redraw them only if the chain says something else: a new post, an edit, or one taken down.
+      var built = [].slice.call(grid.querySelectorAll('[data-id]')), has = {};
+      built.forEach(function (a) { has[a.getAttribute('data-id')] = true; });
+      var same = built.length === posts.length && posts.every(function (h, i) { return built[i].getAttribute('data-id') === h.id; });
+      if (!same) {
+        built.forEach(function (a) { a.remove(); });
+        first = grid.firstChild;
+        for (var i = 0; i < posts.length; i++) {
+          var h = posts[i];
+          var href = has[h.id] ? '/p/' + h.id + '/' : '/' + LANG + '/articles/read/?id=' + h.id;
+          grid.insertBefore(el('article', { class: 'x-card', 'data-id': h.id, 'data-lang': h.lang, 'data-kind': h.kind }, [
+            h.image ? el('a', { class: 'x-card-img', href: href }, [el('img', { src: h.image, alt: '', loading: 'lazy', referrerpolicy: 'no-referrer' })]) : null,
+            el('div', { class: 'x-card-body' }, [byline(h), el('h2', {}, [el('a', { href: href, text: h.title })]), el('p', { class: 'x-card-text', text: h.summary })])
+          ]), first);
+        }
       }
       drawBars();
       status.textContent = apply() ? '' : T('j_none');
-    } catch (e) { status.textContent = e.message || String(e); }
+    } catch (e) { status.textContent = grid.querySelector('[data-id]') ? '' : e.message || String(e); }   // explorer down: the posts from the build stay
   }
 
   // ---------- home page: the three newest posts ----------
   // The build puts the newest older items there; posts from the chain take their place.
   async function latestBox(root) {
-    var grid = $('epc-latest'), old = [].slice.call(grid.children);
+    var grid = $('epc-latest'), old = [].slice.call(grid.children), has = {}, built = [];
+    old.forEach(function (a) { var id = a.getAttribute('data-id'); if (id) { has[id] = true; built.push(id); } });
     try {
       var L = await lists(); if (!Object.keys(L.passes).length) return;
-      var posts = await publishedPosts(function () {}), fresh = [];
-      for (var i = 0; i < posts.length && fresh.length < 3; i++) {
-        var h = posts[i];
-        fresh.push(el('a', { href: '/' + LANG + '/articles/read/?id=' + h.id }, [el('small', { text: kindName(h.kind) + ' · ' + fmtDate(h.first || h.time) }), el('b', { text: h.title }), el('span', { text: h.summary })]));
-      }
-      if (!fresh.length) return;
+      var posts = (await publishedPosts(function () {})).slice(0, 3), fresh = [];
+      if (posts.map(function (h) { return h.id; }).join() === built.join()) return;      // the build already shows them
+      posts.forEach(function (h) {
+        fresh.push(el('a', { href: has[h.id] ? '/p/' + h.id + '/' : '/' + LANG + '/articles/read/?id=' + h.id, 'data-id': h.id }, [el('small', { text: kindName(h.kind) + ' · ' + fmtDate(h.first || h.time) }), el('b', { text: h.title }), el('span', { text: h.summary })]));
+      });
       grid.textContent = '';
-      fresh.concat(old).slice(0, 3).forEach(function (a) { grid.appendChild(a); });
+      fresh.concat(old.filter(function (a) { return !a.getAttribute('data-id'); })).slice(0, 3).forEach(function (a) { grid.appendChild(a); });
     } catch (e) {}
   }
 
@@ -286,17 +296,22 @@
   async function readPage(root) {
     var status = $('epc-status'), box = $('epc-post');
     try {
-      var id = new URLSearchParams(location.search).get('id');
-      status.textContent = T('j_reading_one');
-      var h = await loadPost(id);
-      if (!h) { status.textContent = T('j_missing'); return; }
-      var body = renderMarkdown(await textOf(h));
-      document.title = h.title + ' | Ergo Platform';
-      box.appendChild(el('h1', { class: 'font-vinila-extended x-post-title', text: h.title }));
-      box.appendChild(byline(h));
-      if (h.image) box.appendChild(el('p', {}, [el('img', { class: 'x-post-hero', src: h.image, alt: '', referrerpolicy: 'no-referrer' })]));
-      var prose = el('div', { class: 'mdPage x-prose' }); prose.appendChild(body); box.appendChild(prose);
-      box.appendChild(el('p', { class: 'x-epc-note' }, [T('j_written') + ' ', el('a', { href: UI + '/en/transactions/' + h.txId, target: '_blank', rel: 'noopener noreferrer', text: T('j_view_tx') }), ' · ', el('a', { href: UI + '/en/token/' + h.id, target: '_blank', rel: 'noopener noreferrer', text: T('j_view_token') }), ' · ', el('a', { href: '/' + LANG + '/articles/submit/?edit=' + h.id, text: T('j_edit_this') })]));
+      // a post the build already wrote into the page (/p/<id>/) only gets its extras added;
+      // one published since then is read from the chain here
+      var pre = root.getAttribute('data-id'), id = pre || new URLSearchParams(location.search).get('id');
+      if (!pre) status.textContent = T('j_reading_one');
+      var h;
+      try { h = await loadPost(id); } catch (e) { if (pre) return; throw e; }       // explorer down: the built page stays as it is
+      if (!h) { box.textContent = ''; status.textContent = T('j_missing'); return; }
+      if (!pre) {
+        var body = renderMarkdown(await textOf(h));
+        document.title = h.title + ' | Ergo Platform';
+        box.appendChild(el('h1', { class: 'font-vinila-extended x-post-title', text: h.title }));
+        box.appendChild(byline(h));
+        if (h.image) box.appendChild(el('p', {}, [el('img', { class: 'x-post-hero', src: h.image, alt: '', referrerpolicy: 'no-referrer' })]));
+        var prose = el('div', { class: 'mdPage x-prose' }); prose.appendChild(body); box.appendChild(prose);
+        box.appendChild(el('p', { class: 'x-epc-note' }, [T('j_written') + ' ', el('a', { href: UI + '/en/transactions/' + h.txId, target: '_blank', rel: 'noopener noreferrer', text: T('j_view_tx') }), ' · ', el('a', { href: UI + '/en/token/' + h.id, target: '_blank', rel: 'noopener noreferrer', text: T('j_view_token') }), ' · ', el('a', { href: '/' + LANG + '/articles/submit/?edit=' + h.id, text: T('j_edit_this') })]));
+      }
       box.appendChild(tipBox(h));
       status.textContent = '';
       // the rest needs the list of all posts, so it is added after the text is on screen

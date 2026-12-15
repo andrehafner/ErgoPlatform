@@ -134,12 +134,40 @@ function featuredBlock(lang) {
 }
 // the newest older news and blog posts, mixed by date: the start of the News & Blog page, and the
 // three items the home page shows until posts from the chain arrive
+// ---------- posts from the blockchain ----------
+// tools/snapshot-posts.js reads them (with their text) into .cache/posts.json before the build, so
+// they are plain HTML here: search engines and AI readers see them, and pages show at once. The
+// script on the page still asks the chain, to catch a post published since the last build.
+const SNAP = exists('.cache/posts.json') ? JSON.parse(read('.cache/posts.json')).filter(p => /^[0-9a-f]{64}$/.test(p.id)) : [];
+const snapLang = p => LANGS.includes(p.lang) ? p.lang : DEF;
+const snapDate = (ms, lang) => new Date(ms).toLocaleDateString(lang === 'zh' ? 'zh-CN' : lang, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+const snapImage = u => typeof u === 'string' && /^https:\/\/[^\s"'<>]{4,300}$/.test(u) ? u : '';
+const kindKey = k => k === 'announcement' ? 'j_announcement' : k === 'news' ? 'j_k_news' : k === 'blog' ? 'j_k_blog' : 'j_k_article';
+const shortAddr = a => a ? a.slice(0, 6) + '…' + a.slice(-6) : '';
+const snapByline = (p, lang) => `<p class="x-card-date">${esc(snapDate(p.first || p.time, lang))} · <a href="${esc(site.explorerUi)}/en/addresses/${esc(p.author)}" target="_blank" rel="noopener noreferrer" title="${esc(p.author)}">${esc(p.authorName || shortAddr(p.author))}</a> · ${t(lang, kindKey(p.kind))}${p.edited ? ' · ' + t(lang, 'j_edited') : ''}</p>`;
+const snapCard = (p, lang) => `<article class="x-card" data-id="${p.id}" data-lang="${esc(p.lang)}" data-kind="${esc(p.kind)}">${snapImage(p.image) ? `<a class="x-card-img" href="/p/${p.id}/"><img src="${esc(p.image)}" alt="" loading="lazy" referrerpolicy="no-referrer"></a>` : ''}<div class="x-card-body">${snapByline(p, lang)}<h2><a href="/p/${p.id}/">${esc(p.title)}</a></h2><p class="x-card-text">${esc(p.summary)}</p></div></article>`;
+// The text of a post is markdown written by a member, so it gets the same treatment as in the browser
+// (static/js/community.js): raw HTML is shown as text, links are https or mailto only, pictures https only.
+const unent = s => String(s).replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&');
+const cleanUrl = u => { try { return encodeURI(u).replace(/%25/g, '%'); } catch (e) { return ''; } };
+const postMarked = new (require('marked').Marked)({ gfm: true, breaks: false, renderer: {
+  link(href, title, text) { const u = unent(cleanUrl(href)); return `<a${/^(https:|mailto:)/i.test(u) ? ` href="${esc(u)}"` : ''}${title ? ` title="${esc(unent(title))}"` : ''} rel="nofollow ugc noopener noreferrer" target="_blank">${text}</a>`; },
+  image(href, title, text) { const u = unent(cleanUrl(href)); return snapImage(u) ? `<img src="${esc(u)}" alt="${esc(unent(text))}"${title ? ` title="${esc(unent(title))}"` : ''} loading="lazy" referrerpolicy="no-referrer">` : ''; },
+  html() { return ''; }, checkbox() { return ''; },
+} });
+// code was escaped twice (once here, once by marked): undo one, so `a < b` reads as written
+const fixCode = html => html.replace(/<code[^>]*>[\s\S]*?<\/code>/g, c => c.replace(/^<code[^>]*>/, '<code>').replace(/&amp;(lt|amp);/g, '&$1;'));
+const postHtml = md => fixCode(postMarked.parse(String(md).replace(/&/g, '&amp;').replace(/</g, '&lt;')));
+
 function oldItems(lang, each) {
   const mark = (list, kind) => list.slice(0, each).map(p => ({ p, kind }));
   return [...mark(newsFor(lang), 'news'), ...mark(postsFor(lang), 'blog')].sort((a, b) => b.p.date - a.p.date);
 }
-const oldPostsBlock = lang => oldItems(lang, 36).filter(o => o.p.url).map(o => (o.kind === 'news' ? newsCard(o.p, lang) : postCard(o.p, lang)).replace('<article class="x-card', `<article data-kind="${o.kind}" data-lang="${esc(o.p.lang || lang)}" class="x-card`)).join('\n');
-const latestOldBlock = lang => oldItems(lang, 3).filter(o => o.p.url).slice(0, 3).map(o => `<a href="${esc(o.p.url)}"><small>${t(lang, o.kind === 'news' ? 'j_k_news' : 'j_k_blog')} · ${fmtDate(o.p.date, lang)}</small><b>${esc(truncate(o.p.title, 90))}</b><span>${esc(truncate(o.p.summary, 150))}</span></a>`).join('');
+const oldPostsBlock = lang => SNAP.map(p => snapCard(p, lang)).join('\n') + '\n' + oldItems(lang, 36).filter(o => o.p.url).map(o => (o.kind === 'news' ? newsCard(o.p, lang) : postCard(o.p, lang)).replace('<article class="x-card', `<article data-kind="${o.kind}" data-lang="${esc(o.p.lang || lang)}" class="x-card`)).join('\n');
+const latestOldBlock = lang => [
+  ...SNAP.slice(0, 3).map(p => `<a href="/p/${p.id}/" data-id="${p.id}"><small>${t(lang, kindKey(p.kind))} · ${esc(snapDate(p.first || p.time, lang))}</small><b>${esc(p.title)}</b><span>${esc(p.summary)}</span></a>`),
+  ...oldItems(lang, 3).filter(o => o.p.url).map(o => `<a href="${esc(o.p.url)}"><small>${t(lang, o.kind === 'news' ? 'j_k_news' : 'j_k_blog')} · ${fmtDate(o.p.date, lang)}</small><b>${esc(truncate(o.p.title, 90))}</b><span>${esc(truncate(o.p.summary, 150))}</span></a>`),
+].slice(0, 3).join('');
 // a sentence with glossary words: {wallet} becomes the word gl_wallet with the explanation gl_wallet_tip
 const termText = (lang, key) => t(lang, key).replace(/\{([a-z]+)\}/g, (m, n) => `<span class="x-term" tabindex="0">${t(lang, 'gl_' + n)}<span class="x-tip" role="tooltip">${t(lang, 'gl_' + n + '_tip')}</span></span>`);
 function fill(html, ctx) {
@@ -184,7 +212,7 @@ const proseShell = (heading, html, before = '', after = '') => `<div class="max-
 
 // ---------- page shell ----------
 const built = [];
-function page({ lang, urlPath, title, description, content, backdrop, wrap, source, alternates, scripts = [], image, noindex }) {
+function page({ lang, urlPath, title, description, content, backdrop, wrap, source, alternates, scripts = [], image, noindex, ogType }) {
   const alt = alternates || {};
   const blocks = {
     'language-menu': languageMenu(lang, alt), 'nav': navHeader(lang), 'nav-footer': navFooter(lang), 'search-button': searchButton(lang), 'theme-toggle': themeToggle(lang), 'menu-button': menuButton(lang), 'mobile-menu': mobileMenu(lang, alt),
@@ -212,7 +240,7 @@ ${Object.entries(alt).map(([l, u]) => `<link rel="alternate" hreflang="${l}" hre
 <meta property="og:title" content="${esc(fullTitle)}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${esc(canonical)}">
-<meta property="og:type" content="website">
+<meta property="og:type" content="${ogType || 'website'}">
 ${image ? `<meta property="og:image" content="${esc(image.startsWith('/') ? site.baseUrl + image : image)}">\n<meta name="twitter:card" content="summary_large_image">\n` : ''}<link rel="icon" href="/favicon.ico">
 <link rel="preload" href="/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -269,6 +297,19 @@ for (const l of LANGS) pageNames[l] = exists(`content/${l}`) ? findPages(`conten
 const pageUrl = (l, name) => name === 'index' ? `/${l}/` : `/${l}/${name}/`;
 const everyLang = fn => Object.fromEntries(LANGS.map(l => [l, fn(l)]));
 
+// one page per post from the blockchain, in the language it was written in
+for (const p of SNAP) {
+  const lang = snapLang(p), url = `/p/${p.id}/`;
+  const content = `<div class="max-w-[1300px] mx-auto p-4 relative z-10"><div data-epc="read" data-id="${p.id}">
+  <p class="x-back"><a href="/${lang}/articles/">← ${t(lang, 'a_back')}</a></p>
+  <p id="epc-status" class="x-epc-status" role="status"></p>
+  <article id="epc-post" class="x-epc-post"><h1 class="font-vinila-extended x-post-title">${esc(p.title)}</h1>${snapByline(p, lang)}${snapImage(p.image) ? `<p><img class="x-post-hero" src="${esc(p.image)}" alt="" referrerpolicy="no-referrer"></p>` : ''}<div class="mdPage x-prose">${postHtml(p.body)}</div><p class="x-epc-note">${t(lang, 'j_written')} <a href="${esc(site.explorerUi)}/en/transactions/${esc(p.txId)}" target="_blank" rel="noopener noreferrer">${t(lang, 'j_view_tx')}</a> · <a href="${esc(site.explorerUi)}/en/token/${p.id}" target="_blank" rel="noopener noreferrer">${t(lang, 'j_view_token')}</a> · <a href="/${lang}/articles/submit/?edit=${p.id}">${t(lang, 'j_edit_this')}</a></p></article>
+</div></div>`;
+  page({ lang, urlPath: url, title: p.title, description: p.summary, content, image: snapImage(p.image), ogType: 'article', scripts: [...(lang !== DEF ? [`/js/strings-${lang}.js`] : []), '/js/vendor/marked.js', '/js/vendor/purify.js', '/js/community.js'] });
+  // an edited post keeps its old addresses: they forward to the current version
+  for (const old of (p.olds || []).filter(o => /^[0-9a-f]{64}$/.test(o))) write(`p/${old}/index.html`, `<!DOCTYPE html><html lang="${lang}"><head><meta charset="utf-8"><title>${esc(p.title)}</title><link rel="canonical" href="${site.baseUrl}${url}"><meta http-equiv="refresh" content="0; url=${url}"></head><body><p><a href="${url}">${esc(p.title)}</a></p></body></html>\n`);
+}
+
 for (const lang of LANGS) {
   // pages: content/<lang>/<name>.md  ->  /<lang>/<name>/   (missing translations fall back to the default language)
   const names = new Set([...pageNames[lang], ...pageNames[DEF]]);
@@ -318,22 +359,18 @@ for (const lang of LANGS) {
 // Community posts snapshot (written by tools/snapshot-posts.js; optional). Gives crawlers what they
 // cannot get from JavaScript: an RSS feed, a share page per post with preview tags, and the X queue.
 {
-  const snap = exists('.cache/posts.json') ? JSON.parse(read('.cache/posts.json')) : [];
+  const snap = SNAP;
   const x = s => esc(String(s == null ? '' : s));
-  const readUrl = p => `${site.baseUrl}/${LANGS.includes(p.lang) ? p.lang : DEF}/articles/read/?id=${p.id}`;
   write('feed.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>${x(site.title)}: news and blog</title><link>${site.baseUrl}/${DEF}/articles/</link><description>News, blog posts, articles and announcements published by Ergo contributors on the Ergo blockchain.</description>
 ${snap.slice(0, 50).map(p => `<item><title>${x(p.title)}</title><link>${site.baseUrl}/p/${p.id}/</link><guid isPermaLink="false">${p.id}</guid><pubDate>${new Date(p.time).toUTCString()}</pubDate><author>${x(p.authorName || p.author)}</author><description>${x(p.summary)}</description></item>`).join('\n')}
 </channel></rss>
 `);
-  for (const p of snap) write(`p/${p.id}/index.html`, `<!DOCTYPE html><html lang="${x(LANGS.includes(p.lang) ? p.lang : DEF)}"><head><meta charset="utf-8"><title>${x(p.title)} | ${x(site.title)}</title>
-<meta name="description" content="${x(p.summary)}"><meta property="og:type" content="article"><meta property="og:title" content="${x(p.title)}"><meta property="og:description" content="${x(p.summary)}"><meta property="og:url" content="${site.baseUrl}/p/${p.id}/">
-${p.image ? `<meta property="og:image" content="${x(p.image)}"><meta name="twitter:card" content="summary_large_image">` : '<meta name="twitter:card" content="summary">'}
-<link rel="canonical" href="${x(readUrl(p))}"><meta http-equiv="refresh" content="0; url=${x(readUrl(p))}"></head><body><p><a href="${x(readUrl(p))}">${x(p.title)}</a></p></body></html>
-`);
+  // the snapshot itself: programs can read it, and the next build falls back on it if the explorer is down
+  write('community/posts.json', JSON.stringify(snap));
   // posts whose authors ticked "suggest for the Ergo X account"; a bot can read this later
   write('community/x-queue.json', JSON.stringify(snap.filter(p => p.forX).map(p => ({ id: p.id, time: p.time, title: p.title, summary: p.summary, author: p.authorName || p.author, lang: p.lang, image: p.image, url: `${site.baseUrl}/p/${p.id}/` })), null, 1));
-  if (snap.length) console.log(`Community snapshot: ${snap.length} posts in feed.xml and /p/`);
+  if (snap.length) console.log(`Community snapshot: ${snap.length} posts as pages (/p/), cards and feed.xml`);
 }
 
 // community token allowlist + blocklist are served as plain JSON for the browser
