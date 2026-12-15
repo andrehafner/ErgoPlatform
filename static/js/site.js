@@ -234,12 +234,26 @@
     var hide = function () { img.hidden = true; };
     if (img.complete && !img.naturalWidth) hide(); else img.addEventListener('error', hide);
   });
-  // home page: the "video coming soon" box, and the number of days since the network started
+  // home page: the video box (the player is only loaded from YouTube when the box is opened), and the days counter
   [].forEach.call(doc.querySelectorAll('[data-dialog-open]'), function (b) {
     var d = doc.querySelector('dialog[data-dialog="' + b.getAttribute('data-dialog-open') + '"]');
-    if (!d || !d.showModal) return;
-    b.addEventListener('click', function () { d.showModal(); });
+    if (!d) return;
+    var vid = d.getAttribute('data-video'), box = d.querySelector('[data-video-box]');
+    b.addEventListener('click', function () {
+      if (!d.showModal) { if (vid) window.open('https://www.youtube.com/watch?v=' + vid, '_blank', 'noopener'); return; }
+      if (vid && box) {
+        var f = doc.createElement('iframe');
+        f.src = 'https://www.youtube-nocookie.com/embed/' + vid + '?autoplay=1&rel=0';
+        f.title = d.getAttribute('aria-label') || '';
+        f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+        f.allowFullscreen = true;
+        f.referrerPolicy = 'strict-origin-when-cross-origin';
+        box.textContent = ''; box.appendChild(f);
+      }
+      d.showModal();
+    });
     d.addEventListener('click', function (e) { if (e.target === d || e.target.closest('[data-dialog-close]')) d.close(); });
+    d.addEventListener('close', function () { if (box) box.textContent = ''; });
   });
   [].forEach.call(doc.querySelectorAll('[data-days-since]'), function (n) {
     var days = Math.floor((Date.now() - Date.parse(n.getAttribute('data-days-since') + 'T00:00:00Z')) / 864e5);
