@@ -81,12 +81,14 @@ Text from the blockchain is untrusted. It is rendered as markdown with raw HTML 
 
 - **Tips.** Each post has a "Tip the author" box. It builds a normal payment from the reader's wallet to the address that holds the post. The site never holds funds.
 - **Suggest for X.** The publish form has a checkbox "Suggest this post for the Ergo X account". When ticked, the post's details (register R7) carry `"x": 1`. Nothing is posted automatically; it is only a flag for a future bot.
-- **Snapshot.** Every 30 minutes the build workflow runs `node tools/snapshot-posts.js`, which reads the published posts with the same code the website uses and lets the build write:
+- **Snapshot.** Every 15 minutes the build workflow runs `node tools/snapshot-posts.js`, which reads the published posts and their text from the blockchain with the same code the website uses. The build turns them into plain HTML:
+  - the cards on the News & Blog page and the newest three on the home page
+  - `/p/<post token id>/`: the page of the post, with its full text (the address of an earlier version of an edited post forwards to the current one)
   - `/feed.xml`: RSS feed of the 50 newest posts
-  - `/p/<post token id>/`: a small share page per post with preview tags, which forwards to the post
+  - `/community/posts.json`: the snapshot itself, for programs
   - `/community/x-queue.json`: the posts whose authors ticked the X checkbox (id, time, title, summary, author, lang, image, url)
 
-Visitors still read posts live from the blockchain. The snapshot only serves crawlers, feed readers and bots, which do not run JavaScript.
+So search engines, AI readers and visitors without JavaScript get the posts, and pages show at once. The script on the page still asks the blockchain: a post published, edited or taken down since the last build shows correctly straight away, and tips are read live. If the explorer cannot be reached during a build, the posts of the previous build are kept.
 
 ## Profiles, edits, tip totals, the X queue and mirror checks
 

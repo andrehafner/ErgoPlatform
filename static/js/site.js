@@ -147,7 +147,7 @@
     });
   });
   // a shared post link (/p/<id>/) that has no static page yet: send the visitor to the post itself
-  (function () { var m = /^\/p\/([0-9a-f]{64})\/?$/.exec(location.pathname); if (m && !doc.querySelector('meta[http-equiv="refresh"]')) location.replace('/' + (doc.body.getAttribute('data-lang') || 'en') + '/articles/read/?id=' + m[1]); })();
+  (function () { var m = /^\/p\/([0-9a-f]{64})\/?$/.exec(location.pathname); if (m && !doc.querySelector('[data-epc="read"], meta[http-equiv="refresh"]')) location.replace('/' + (doc.body.getAttribute('data-lang') || 'en') + '/articles/read/?id=' + m[1]); })();
 
   // network page: numbers and the latest blocks from the public explorer, refreshed every minute while the tab is visible
   (function () {

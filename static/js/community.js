@@ -199,6 +199,7 @@
   function renderMarkdown(md) {
     var escaped = String(md).replace(/&/g, '&amp;').replace(/</g, '&lt;');           // raw HTML in posts is shown as text, never run
     var html = window.marked.parse(escaped, { gfm: true, breaks: false });
+    html = html.replace(/<code[^>]*>[\s\S]*?<\/code>/g, function (c) { return c.replace(/&amp;(lt|amp);/g, '&$1;'); });   // code was escaped twice: undo one (build.js does the same)
     var clean = window.DOMPurify.sanitize(html, {
       ALLOWED_TAGS: ['p', 'br', 'hr', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'strong', 'em', 'del', 'blockquote', 'ul', 'ol', 'li', 'code', 'pre', 'a', 'img', 'table', 'thead', 'tbody', 'tr', 'th', 'td'],
       ALLOWED_ATTR: ['href', 'src', 'alt', 'title', 'align'], ALLOWED_URI_REGEXP: /^(https:|mailto:)/i, RETURN_DOM_FRAGMENT: true
@@ -252,33 +253,42 @@
       if (!Object.keys(L.passes).length) { status.textContent = first ? '' : T('j_no_members'); return; }
       status.textContent = T('j_reading');
       var posts = await publishedPosts(function (a, b) { status.textContent = T('j_reading_n', a, b); });
-      for (var i = 0; i < posts.length; i++) {
-        var h = posts[i];
-        var href = '/' + LANG + '/articles/read/?id=' + h.id;
-        grid.insertBefore(el('article', { class: 'x-card', 'data-lang': h.lang, 'data-kind': h.kind }, [
-          h.image ? el('a', { class: 'x-card-img', href: href }, [el('img', { src: h.image, alt: '', loading: 'lazy', referrerpolicy: 'no-referrer' })]) : null,
-          el('div', { class: 'x-card-body' }, [byline(h), el('h2', {}, [el('a', { href: href, text: h.title })]), el('p', { class: 'x-card-text', text: h.summary })])
-        ]), first);
+      // The build already put the posts it knew into the page (each has its own page at /p/<id>/).
+      // Redraw them only if the chain says something else: a new post, an edit, or one taken down.
+      var built = [].slice.call(grid.querySelectorAll('[data-id]')), has = {};
+      built.forEach(function (a) { has[a.getAttribute('data-id')] = true; });
+      var same = built.length === posts.length && posts.every(function (h, i) { return built[i].getAttribute('data-id') === h.id; });
+      if (!same) {
+        built.forEach(function (a) { a.remove(); });
+        first = grid.firstChild;
+        for (var i = 0; i < posts.length; i++) {
+          var h = posts[i];
+          var href = has[h.id] ? '/p/' + h.id + '/' : '/' + LANG + '/articles/read/?id=' + h.id;
+          grid.insertBefore(el('article', { class: 'x-card', 'data-id': h.id, 'data-lang': h.lang, 'data-kind': h.kind }, [
+            h.image ? el('a', { class: 'x-card-img', href: href }, [el('img', { src: h.image, alt: '', loading: 'lazy', referrerpolicy: 'no-referrer' })]) : null,
+            el('div', { class: 'x-card-body' }, [byline(h), el('h2', {}, [el('a', { href: href, text: h.title })]), el('p', { class: 'x-card-text', text: h.summary })])
+          ]), first);
+        }
       }
       drawBars();
       status.textContent = apply() ? '' : T('j_none');
-    } catch (e) { status.textContent = e.message || String(e); }
+    } catch (e) { status.textContent = grid.querySelector('[data-id]') ? '' : e.message || String(e); }   // explorer down: the posts from the build stay
   }
 
   // ---------- home page: the three newest posts ----------
   // The build puts the newest older items there; posts from the chain take their place.
   async function latestBox(root) {
-    var grid = $('epc-latest'), old = [].slice.call(grid.children);
+    var grid = $('epc-latest'), old = [].slice.call(grid.children), has = {}, built = [];
+    old.forEach(function (a) { var id = a.getAttribute('data-id'); if (id) { has[id] = true; built.push(id); } });
     try {
       var L = await lists(); if (!Object.keys(L.passes).length) return;
-      var posts = await publishedPosts(function () {}), fresh = [];
-      for (var i = 0; i < posts.length && fresh.length < 3; i++) {
-        var h = posts[i];
-        fresh.push(el('a', { href: '/' + LANG + '/articles/read/?id=' + h.id }, [el('small', { text: kindName(h.kind) + ' · ' + fmtDate(h.first || h.time) }), el('b', { text: h.title }), el('span', { text: h.summary })]));
-      }
-      if (!fresh.length) return;
+      var posts = (await publishedPosts(function () {})).slice(0, 3), fresh = [];
+      if (posts.map(function (h) { return h.id; }).join() === built.join()) return;      // the build already shows them
+      posts.forEach(function (h) {
+        fresh.push(el('a', { href: has[h.id] ? '/p/' + h.id + '/' : '/' + LANG + '/articles/read/?id=' + h.id, 'data-id': h.id }, [el('small', { text: kindName(h.kind) + ' · ' + fmtDate(h.first || h.time) }), el('b', { text: h.title }), el('span', { text: h.summary })]));
+      });
       grid.textContent = '';
-      fresh.concat(old).slice(0, 3).forEach(function (a) { grid.appendChild(a); });
+      fresh.concat(old.filter(function (a) { return !a.getAttribute('data-id'); })).slice(0, 3).forEach(function (a) { grid.appendChild(a); });
     } catch (e) {}
   }
 
@@ -286,17 +296,22 @@
   async function readPage(root) {
     var status = $('epc-status'), box = $('epc-post');
     try {
-      var id = new URLSearchParams(location.search).get('id');
-      status.textContent = T('j_reading_one');
-      var h = await loadPost(id);
-      if (!h) { status.textContent = T('j_missing'); return; }
-      var body = renderMarkdown(await textOf(h));
-      document.title = h.title + ' | Ergo Platform';
-      box.appendChild(el('h1', { class: 'font-vinila-extended x-post-title', text: h.title }));
-      box.appendChild(byline(h));
-      if (h.image) box.appendChild(el('p', {}, [el('img', { class: 'x-post-hero', src: h.image, alt: '', referrerpolicy: 'no-referrer' })]));
-      var prose = el('div', { class: 'mdPage x-prose' }); prose.appendChild(body); box.appendChild(prose);
-      box.appendChild(el('p', { class: 'x-epc-note' }, [T('j_written') + ' ', el('a', { href: UI + '/en/transactions/' + h.txId, target: '_blank', rel: 'noopener noreferrer', text: T('j_view_tx') }), ' · ', el('a', { href: UI + '/en/token/' + h.id, target: '_blank', rel: 'noopener noreferrer', text: T('j_view_token') }), ' · ', el('a', { href: '/' + LANG + '/articles/submit/?edit=' + h.id, text: T('j_edit_this') })]));
+      // a post the build already wrote into the page (/p/<id>/) only gets its extras added;
+      // one published since then is read from the chain here
+      var pre = root.getAttribute('data-id'), id = pre || new URLSearchParams(location.search).get('id');
+      if (!pre) status.textContent = T('j_reading_one');
+      var h;
+      try { h = await loadPost(id); } catch (e) { if (pre) return; throw e; }       // explorer down: the built page stays as it is
+      if (!h) { box.textContent = ''; status.textContent = T('j_missing'); return; }
+      if (!pre) {
+        var body = renderMarkdown(await textOf(h));
+        document.title = h.title + ' | Ergo Platform';
+        box.appendChild(el('h1', { class: 'font-vinila-extended x-post-title', text: h.title }));
+        box.appendChild(byline(h));
+        if (h.image) box.appendChild(el('p', {}, [el('img', { class: 'x-post-hero', src: h.image, alt: '', referrerpolicy: 'no-referrer' })]));
+        var prose = el('div', { class: 'mdPage x-prose' }); prose.appendChild(body); box.appendChild(prose);
+        box.appendChild(el('p', { class: 'x-epc-note' }, [T('j_written') + ' ', el('a', { href: UI + '/en/transactions/' + h.txId, target: '_blank', rel: 'noopener noreferrer', text: T('j_view_tx') }), ' · ', el('a', { href: UI + '/en/token/' + h.id, target: '_blank', rel: 'noopener noreferrer', text: T('j_view_token') }), ' · ', el('a', { href: '/' + LANG + '/articles/submit/?edit=' + h.id, text: T('j_edit_this') })]));
+      }
       box.appendChild(tipBox(h));
       status.textContent = '';
       // the rest needs the list of all posts, so it is added after the text is on screen
