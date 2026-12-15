@@ -27,7 +27,7 @@
 
   // mark the current section in the main navigation
   var here = location.pathname.split('/')[2] || '';
-  var doorOf = { articles: 'community', 'ergo-wallet-app': 'get-erg', ecosystem: 'get-erg', manifesto: 'about', blog: 'about', news: 'about', tags: 'about' };
+  var doorOf = { 'ergo-wallet-app': 'get-erg', ecosystem: 'services', manifesto: 'about', vision: 'about', blog: 'articles', news: 'articles', tags: 'articles', contributors: 'articles', 'x-queue': 'articles', host: 'network' };
   doc.querySelectorAll('.x-nav-item').forEach(function (it) { if (here && it.getAttribute('data-section') === (doorOf[here] || here)) { if (!doc.querySelector('.x-nav-item.is-here')) it.classList.add('is-here'); } });
 
   // search: the build writes /<lang>/search.json; nothing is sent anywhere
@@ -233,5 +233,16 @@
   [].forEach.call(doc.querySelectorAll('img[data-hide-broken]'), function (img) {
     var hide = function () { img.hidden = true; };
     if (img.complete && !img.naturalWidth) hide(); else img.addEventListener('error', hide);
+  });
+  // home page: the "video coming soon" box, and the number of days since the network started
+  [].forEach.call(doc.querySelectorAll('[data-dialog-open]'), function (b) {
+    var d = doc.querySelector('dialog[data-dialog="' + b.getAttribute('data-dialog-open') + '"]');
+    if (!d || !d.showModal) return;
+    b.addEventListener('click', function () { d.showModal(); });
+    d.addEventListener('click', function (e) { if (e.target === d || e.target.closest('[data-dialog-close]')) d.close(); });
+  });
+  [].forEach.call(doc.querySelectorAll('[data-days-since]'), function (n) {
+    var days = Math.floor((Date.now() - Date.parse(n.getAttribute('data-days-since') + 'T00:00:00Z')) / 864e5);
+    if (days > 0) n.textContent = days.toLocaleString(doc.documentElement.lang || 'en');
   });
 })();

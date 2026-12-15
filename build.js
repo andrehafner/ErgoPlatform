@@ -132,6 +132,16 @@ function featuredBlock(lang) {
   for (const f of ['.cache/featured.json', 'site/data/featured.json']) if (exists(f)) { try { const d = JSON.parse(read(f)); if (Array.isArray(d) && d.length) { list = d; break; } } catch (e) {} }
   return `<div class="x-cards x-cards-3 x-services">${list.filter(p => /^https:\/\//.test(p.url || '')).slice(0, 12).map(p => `<div class="x-card">${/^https:\/\//.test(p.logo || '') ? `<img src="${esc(p.logo)}" alt="" width="44" height="44" loading="lazy" data-hide-broken>` : ''}<b>${esc(p.name)}</b><span>${esc(p.description || '')}</span><a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer nofollow">${esc(p.url.replace(/^https:\/\/(www\.)?/, '').replace(/\/.*$/, ''))}${svg('arrow')}</a></div>`).join('')}</div>`;
 }
+// the newest older news and blog posts, mixed by date: the start of the News & Blog page, and the
+// three items the home page shows until posts from the chain arrive
+function oldItems(lang, each) {
+  const mark = (list, kind) => list.slice(0, each).map(p => ({ p, kind }));
+  return [...mark(newsFor(lang), 'news'), ...mark(postsFor(lang), 'blog')].sort((a, b) => b.p.date - a.p.date);
+}
+const oldPostsBlock = lang => oldItems(lang, 36).filter(o => o.p.url).map(o => (o.kind === 'news' ? newsCard(o.p, lang) : postCard(o.p, lang)).replace('<article class="x-card', `<article data-kind="${o.kind}" data-lang="${esc(o.p.lang || lang)}" class="x-card`)).join('\n');
+const latestOldBlock = lang => oldItems(lang, 3).filter(o => o.p.url).slice(0, 3).map(o => `<a href="${esc(o.p.url)}"><small>${t(lang, o.kind === 'news' ? 'j_k_news' : 'j_k_blog')} · ${fmtDate(o.p.date, lang)}</small><b>${esc(truncate(o.p.title, 90))}</b><span>${esc(truncate(o.p.summary, 150))}</span></a>`).join('');
+// a sentence with glossary words: {wallet} becomes the word gl_wallet with the explanation gl_wallet_tip
+const termText = (lang, key) => t(lang, key).replace(/\{([a-z]+)\}/g, (m, n) => `<span class="x-term" tabindex="0">${t(lang, 'gl_' + n)}<span class="x-tip" role="tooltip">${t(lang, 'gl_' + n + '_tip')}</span></span>`);
 function fill(html, ctx) {
   // {{svg name}}  {{t key}}  {{lang}}  and named blocks
   return fillRaw(html, ctx).replace(/(<\/a>|<\/em>|<\/b>)[ \t]+([.,;:!?。，])/g, '$1$2');   // no gap before punctuation that follows a link
@@ -145,6 +155,9 @@ function fillRaw(html, ctx) {
     if (name === 'links-file') return linksBlock(arg, arg);
     if (name === 'contributors') return contributorsBlock(ctx.lang);
     if (name === 'featured') return featuredBlock(ctx.lang);
+    if (name === 'old-posts') return oldPostsBlock(ctx.lang);
+    if (name === 'latest-old') return latestOldBlock(ctx.lang);
+    if (name === 'tt') return termText(ctx.lang, arg);
     if (name === 'verify-url') return VERIFY_URL;
     if (name === 'partial') return exists(`site/partials/${arg}.html`) ? fillRaw(partial(arg), ctx) : m;
     if (name === 't') return t(ctx.lang, arg);
@@ -309,7 +322,7 @@ for (const lang of LANGS) {
   const x = s => esc(String(s == null ? '' : s));
   const readUrl = p => `${site.baseUrl}/${LANGS.includes(p.lang) ? p.lang : DEF}/articles/read/?id=${p.id}`;
   write('feed.xml', `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>${x(site.title)}: community posts</title><link>${site.baseUrl}/${DEF}/articles/</link><description>Articles and announcements published by Ergo community members on the Ergo blockchain.</description>
+<rss version="2.0"><channel><title>${x(site.title)}: news and blog</title><link>${site.baseUrl}/${DEF}/articles/</link><description>News, blog posts, articles and announcements published by Ergo contributors on the Ergo blockchain.</description>
 ${snap.slice(0, 50).map(p => `<item><title>${x(p.title)}</title><link>${site.baseUrl}/p/${p.id}/</link><guid isPermaLink="false">${p.id}</guid><pubDate>${new Date(p.time).toUTCString()}</pubDate><author>${x(p.authorName || p.author)}</author><description>${x(p.summary)}</description></item>`).join('\n')}
 </channel></rss>
 `);

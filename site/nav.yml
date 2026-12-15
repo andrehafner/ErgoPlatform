@@ -1,21 +1,15 @@
-# The five doors in the header, the menu and the footer.
+# The doors in the header, the menu and the footer.
 # label: a key from site/i18n/<lang>.yml.  href: {lang} is replaced; full https:// links open in a new tab.
 doors:
-  - label: n_community
-    href: "/{lang}/community/"
-    links:
-      - { label: n_posts, href: "/{lang}/articles/" }
-      - { label: n_write, href: "/{lang}/articles/submit/" }
-      - { label: n_contributors, href: "/{lang}/contributors/" }
-      - { label: f_join_our_channels, href: "/{lang}/community/#JoinUs" }
-      - { label: f_sigmanauts, href: "/{lang}/community/#Sigmanauts" }
-      - { label: f_contribute_to_ergo, href: "/{lang}/community/#Contribute" }
-  - label: n_use
+  - label: n_get
     href: "/{lang}/get-erg/"
     links:
       - { label: n_wallets, href: "/{lang}/get-erg/#Wallets" }
       - { label: n_wallet_app, href: "/{lang}/ergo-wallet-app/" }
       - { label: n_exchanges, href: "/{lang}/get-erg/#Exchanges" }
+  - label: n_use
+    href: "/{lang}/services/"
+    links:
       - { label: n_services, href: "/{lang}/services/" }
       - { label: n_dapps, href: "https://ergoland.ergoplatform.com/" }
       - { label: n_ecosystem, href: "/{lang}/ecosystem/" }
@@ -24,10 +18,10 @@ doors:
     links:
       - { label: n_docs, href: "https://docs.ergoplatform.com/" }
       - { label: f_grants_bounties, href: "/{lang}/discover/#GrantsAndBounties" }
-      - { label: f_documents, href: "/{lang}/discover/#Documents" }
+      - { label: f_documents, href: "/{lang}/vision/#Papers" }
       - { label: n_github, href: "https://github.com/ergoplatform" }
   - label: n_run
-    href: "/{lang}/get-erg/#Mining"
+    href: "/{lang}/network/"
     links:
       - { label: n_node, href: "https://docs.ergoplatform.com/node/install/" }
       - { label: f_mining, href: "/{lang}/get-erg/#Mining" }
@@ -35,12 +29,24 @@ doors:
       - { label: n_explorers, href: "/{lang}/discover/#Explore" }
       - { label: n_network, href: "/{lang}/network/" }
       - { label: n_host, href: "/{lang}/host/" }
+  - label: n_news
+    href: "/{lang}/articles/"
+    links:
+      - { label: n_posts, href: "/{lang}/articles/" }
+      - { label: n_news_archived, href: "/{lang}/news/" }
+      - { label: n_blog_archived, href: "/{lang}/blog/" }
+      - { label: n_contributors, href: "/{lang}/contributors/" }
+      - { label: n_write, href: "/{lang}/articles/submit/" }
+  - label: n_community
+    href: "/{lang}/community/"
+    links:
+      - { label: f_join_our_channels, href: "/{lang}/community/#JoinUs" }
+      - { label: f_sigmanauts, href: "/{lang}/community/#Sigmanauts" }
+      - { label: f_contribute_to_ergo, href: "/{lang}/community/#Contribute" }
+      - { label: f_wiki, href: "https://ergonaut.space/" }
   - label: n_about
     href: "/{lang}/about/"
     links:
       - { label: n_why, href: "/{lang}/about/" }
       - { label: n_vision, href: "/{lang}/vision/" }
       - { label: n_manifesto, href: "/{lang}/manifesto/" }
-      - { label: f_wiki, href: "https://ergonaut.space/" }
-      - { label: n_blog_archived, href: "/{lang}/blog/" }
-      - { label: n_news_archived, href: "/{lang}/news/" }
