@@ -234,13 +234,22 @@
     var hide = function () { img.hidden = true; };
     if (img.complete && !img.naturalWidth) hide(); else img.addEventListener('error', hide);
   });
-  // home page: the video box (the player is only loaded from YouTube when the box is opened), and the days counter
+  // home page: the video boxes (a video is only loaded when its box is opened), and the days counter
   [].forEach.call(doc.querySelectorAll('[data-dialog-open]'), function (b) {
     var d = doc.querySelector('dialog[data-dialog="' + b.getAttribute('data-dialog-open') + '"]');
     if (!d) return;
-    var vid = d.getAttribute('data-video'), box = d.querySelector('[data-video-box]');
+    var vid = d.getAttribute('data-video'), file = d.getAttribute('data-video-file'), box = d.querySelector('[data-video-box]');
     b.addEventListener('click', function () {
-      if (!d.showModal) { if (vid) window.open('https://www.youtube.com/watch?v=' + vid, '_blank', 'noopener'); return; }
+      // "Start here" also moves the page down to the steps, so they are there when the video is closed
+      var to = b.getAttribute('data-scroll-to') && doc.getElementById(b.getAttribute('data-scroll-to'));
+      if (to) to.scrollIntoView();
+      if (!d.showModal) { if (file) location.href = file; else if (vid) window.open('https://www.youtube.com/watch?v=' + vid, '_blank', 'noopener'); return; }
+      if (file && box) {                                   // a video kept on this site
+        var v = doc.createElement('video');
+        v.src = file; v.controls = true; v.autoplay = true; v.playsInline = true; v.preload = 'metadata';
+        if (d.getAttribute('data-video-poster')) v.poster = d.getAttribute('data-video-poster');
+        box.textContent = ''; box.appendChild(v);
+      }
       if (vid && box) {
         var f = doc.createElement('iframe');
         f.src = 'https://www.youtube-nocookie.com/embed/' + vid + '?autoplay=1&rel=0';
