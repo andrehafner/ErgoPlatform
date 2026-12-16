@@ -1,0 +1,52 @@
+[
+ {
+  "id": "c87f154a543fa66b2ec74dc7bac480d02ae38a262977f55d52b69e1032c63de0",
+  "time": 1797430892964,
+  "title": "Mengapa Ergo (ERG) Menjadi Salah Satu Proyek Kripto Paling Unik di Ekosistem Blockchain",
+  "summary": "Di tengah lautan ribuan proyek mata uang kripto yang sering kali hanya menyalin kode proyek lain atau mengejar tren jangka pendek, Ergo (ERG) muncul sebagai anomali yang menarik perhatian para pengembang dan penggemar kripto sejati.",
+  "author": "yulius",
+  "lang": "id",
+  "image": "https://i.imgur.com/gQ4qxkO.jpeg",
+  "url": "https://ergoplatform.org/p/c87f154a543fa66b2ec74dc7bac480d02ae38a262977f55d52b69e1032c63de0/"
+ },
+ {
+  "id": "5bb3c759028b38310699642308deb559448bad7ca1a211dc489b306146546a2f",
+  "time": 1797354079506,
+  "title": "Aplikasi Mosaik Terbaru untuk Ergo Mobile!",
+  "summary": "Dompet Seluler Ergo 2.5.1 kini telah membuka tahap pengujian untuk perangkat Android (minimal Android 8.0+), sementara versi pembaruan untuk iOS (iOS 26 dan 27) sedang menunggu persetujuan rilis di App Store.",
+  "author": "yulius",
+  "lang": "id",
+  "image": "https://my.ergoport.dev/cgi-bin/sigmaswap/icon.png",
+  "url": "https://ergoplatform.org/p/5bb3c759028b38310699642308deb559448bad7ca1a211dc489b306146546a2f/"
+ },
+ {
+  "id": "9603a5ffe6150dc53338b406da859502b35eac047a2ba54abcdbf404dcdad66f",
+  "time": 1797224820814,
+  "title": "How we use BRICK at Cornell's College of AAP",
+  "summary": "BRICK is a community token on Ergo that Cornell AAP students earn by recycling plots and showing up for shop sessions, then spend on plots, 3D printing and the AAP Store for physical items. Here is how it works and why.",
+  "author": "qx()",
+  "lang": "en",
+  "image": "",
+  "url": "https://ergoplatform.org/p/9603a5ffe6150dc53338b406da859502b35eac047a2ba54abcdbf404dcdad66f/"
+ },
+ {
+  "id": "53a9a9aeffaba49b2a75df10c31d9a1ca7026043250155509c7c0e8430a9bb89",
+  "time": 1797223217705,
+  "title": "How to publish on ergoplatform.org with a contributor token",
+  "summary": "Ergo's website now takes posts straight from the blockchain. Here is how contributors publish, edit, unpublish, set up a profile, get tipped and suggest posts for X, all from their own wallet.",
+  "author": "qx()",
+  "lang": "en",
+  "image": "",
+  "url": "https://ergoplatform.org/p/53a9a9aeffaba49b2a75df10c31d9a1ca7026043250155509c7c0e8430a9bb89/"
+ },
+ {
+  "id": "e30590ce28b5ee936d5936cc80956289a0792b45e1ef94c17db7ef64f73562af",
+  "time": 1797221220796,
+  "title": "New Mosaik Apps for Ergo Mobile!",
+  "summary": "Ergo mobile just got a lot more functionality! You can now swap, trade (limit buys), interact with lithos, mint NFT's, and more...all inside the wallet!",
+  "author": "qx()",
+  "lang": "en",
+  "image": "https://my.ergoport.dev/cgi-bin/sigmaswap/icon.png",
+  "url": "https://ergoplatform.org/p/e30590ce28b5ee936d5936cc80956289a0792b45e1ef94c17db7ef64f73562af/"
+ }
+]
