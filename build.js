@@ -102,8 +102,10 @@ function exchangesBlock(lang) {
   const tags = []; for (const e of list) for (const tg of e.tags || []) if (!tags.includes(tg)) tags.push(tg);
   const tagLabel = tg => { const k = 'x_tag_' + tg.toLowerCase().replace(/[^a-z0-9]+/g, '_'); return i18n[lang][k] ?? i18n[DEF][k] ?? tg; };
   const btn = (v, label, on) => `<button type="button" data-ex-filter="${esc(v)}" aria-pressed="${on ? 'true' : 'false'}">${esc(label)}</button>`;
-  return `<div class="x-ex"><p class="x-ex-filters">${btn('', t(lang, 'g_exchanges_all'), true)}${tags.map(tg => btn(tg, tagLabel(tg))).join('')}</p>
-  <div class="x-ex-grid">${list.map(e => `<a class="x-ex-card" href="${esc(e.url)}" target="_blank" rel="noopener noreferrer nofollow" data-ex-tags="${esc((e.tags || []).join('|'))}"><b>${esc(e.name)}</b><span class="x-ex-tags">${(e.tags || []).map(tg => `<i>${esc(tagLabel(tg))}</i>`).join('')}</span></a>`).join('')}</div></div>`;
+  const card = e => `<a class="x-ex-card" href="${esc(e.url)}" target="_blank" rel="noopener noreferrer nofollow" data-ex-tags="${esc((e.tags || []).join('|'))}"><b>${esc(e.name)}</b><span class="x-ex-tags">${(e.tags || []).map(tg => `<i>${esc(tagLabel(tg))}</i>`).join('')}</span></a>`;
+  // two groups: exchanges (regular money to crypto) and swaps (crypto to crypto)
+  const group = type => { const own = list.filter(e => (e.type === 'swap' ? 'swap' : 'exchange') === type); return own.length ? `<div class="x-ex-group"><h3>${t(lang, 'x_type_' + type)}</h3><p>${t(lang, 'x_type_' + type + '_t')}</p><div class="x-ex-grid">${own.map(card).join('')}</div></div>` : ''; };
+  return `<div class="x-ex"><p class="x-ex-filters">${btn('', t(lang, 'g_exchanges_all'), true)}${tags.map(tg => btn(tg, tagLabel(tg))).join('')}</p>${group('exchange')}${group('swap')}</div>`;
 }
 const MARK = { yes: 'p_yes', no: 'p_no', partial: 'p_partial' };
 function walletsBlock(lang) {

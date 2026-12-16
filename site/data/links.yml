@@ -1,14 +1,16 @@
 # Plain link lists used on the pages with {{links <name>}}.
 pools:
-  - { name: F2Pool, url: "https://www.f2pool.com/coin/ergo" }
-  - { name: 666 Pool, url: "https://www.666pool.cn/pool2" }
-  - { name: HeroMiners, url: "https://ergo.herominers.com/" }
-  - { name: Nanopool, url: "https://ergo.nanopool.org/" }
-  - { name: WoolyPooly, url: "https://woolypooly.com/#/coin/erg" }
   - { name: 2Miners, url: "https://2miners.com/erg-mining-pool" }
+  - { name: Lithos, url: "https://lithosprotocol.org/" }
+  - { name: HeroMiners, url: "https://ergo.herominers.com/" }
   - { name: Kryptex, url: "https://pool.kryptex.com/erg" }
+  - { name: WoolyPooly, url: "https://woolypooly.com/#/coin/erg" }
+  - { name: Cruxpool, url: "https://cruxpool.com/" }
   - { name: K1Pool, url: "https://k1pool.com/" }
-  - { name: Sigmanauts Pool, url: "https://sigmanauts.com/mining/" }
+  - { name: MoneroOcean, url: "https://moneroocean.stream/" }
+  - { name: 666 Pool, url: "https://666pool.com/" }
+  - { name: F2Pool, url: "https://www.f2pool.com/coin/ergo" }
+  - { name: Nanopool, url: "https://ergo.nanopool.org/" }
 miners:
   - { name: Rigel, url: "https://github.com/rigelminer/rigel" }
   - { name: NanoMiner, url: "https://github.com/nanopool/nanominer/releases" }

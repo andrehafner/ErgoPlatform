@@ -1,87 +1,81 @@
-# Exchanges shown on the Get ERG page, in this order.
-# To add one, copy an entry. To remove one, delete its three lines.
+# Shown on the Get ERG page, in this order, in two groups.
+#   type: exchange   buy ERG with regular money (dollars, euros...) or trade it; you open an account
+#   type: swap       trade one crypto for another; you need crypto already
+# To add one, copy an entry. To remove one, delete its lines.
 exchanges:
   - name: KuCoin
+    type: exchange
     url: "https://trade.kucoin.com/ERG-USDT"
-    tags: [Asia, Europe, CEX]
+    tags: [Asia, Europe]
   - name: Gate
+    type: exchange
     url: "https://www.gate.io/trade/ERG_USDT"
-    tags: [Asia, Europe, CEX]
+    tags: [Asia, Europe]
   - name: Bitpanda
+    type: exchange
     url: "https://web.bitpanda.com/asset/2996"
     tags: [Europe, Fiat]
   - name: CoinEx
+    type: exchange
     url: "https://www.coinex.com/exchange?currency=usdt&dest=erg"
-    tags: [Europe, Asia, CEX]
+    tags: [Europe, Asia]
   - name: Bitrue
+    type: exchange
     url: "https://www.bitrue.com/trade/erg_usdt"
-    tags: [Europe, CEX]
-  - name: CoinDCX
-    url: "https://coindcx.com/trade/ERGUSDT"
-    tags: [India, CEX]
-  - name: SimpleSwap
-    url: "https://simpleswap.io/coins/ergo"
-    tags: [No KYC, Swap]
-  - name: Banxa
-    url: "https://checkout.banxa.com/"
-    tags: [USA, Europe, Asia, Fiat]
-  - name: MEXC
-    url: "https://www.mexc.com/exchange/ERG_USDT"
-    tags: [Asia, Europe, CEX]
-  - name: Bit2Me
-    url: "https://bit2me.com/buy-ergo"
     tags: [Europe]
-  - name: SwapSpace
-    url: "https://swapspace.co/?to=erg&toNetwork=erg&from=eth&fromNetwork=eth&amount=1"
-    tags: [No KYC, Swap]
-  - name: LetsExchange
-    url: "https://letsexchange.io/"
-    tags: [Swap, USA, No KYC]
-  - name: TradeOgre
-    url: "https://tradeogre.com/exchange/BTC-ERG"
-    tags: [No KYC, CEX]
-  - name: Changelly
-    url: "https://changelly.com/exchange/erg"
-    tags: [Swap]
+  - name: CoinDCX
+    type: exchange
+    url: "https://coindcx.com/trade/ERGUSDT"
+    tags: [India]
+  - name: MEXC
+    type: exchange
+    url: "https://www.mexc.com/exchange/ERG_USDT"
+    tags: [Asia, Europe]
   - name: FMFW
+    type: exchange
     url: "https://fmfw.io/erg-to-btc"
-    tags: [CEX]
+    tags: []
   - name: Changelly PRO
+    type: exchange
     url: "https://pro.changelly.com/erg-to-usdt"
-    tags: [CEX]
+    tags: []
+  - name: NonKYC
+    type: exchange
+    url: "https://nonkyc.io/post/new_listing_ergo_erg"
+    tags: [No KYC]
+  - name: ErgoDEX
+    type: swap
+    url: "https://ergodex.io/"
+    tags: [DEX, No KYC]
+  - name: SimpleSwap
+    type: swap
+    url: "https://simpleswap.io/coins/ergo"
+    tags: [No KYC]
+  - name: SwapSpace
+    type: swap
+    url: "https://swapspace.co/?to=erg&toNetwork=erg&from=eth&fromNetwork=eth&amount=1"
+    tags: [No KYC]
+  - name: Changelly
+    type: swap
+    url: "https://changelly.com/exchange/erg"
+    tags: []
   - name: ChangeNOW
+    type: swap
     url: "https://changenow.io/?from=btc&to=erg"
-    tags: [No KYC, Swap]
-  - name: SevenSeas
-    url: "https://www.sevenseas.exchange/market/ERG-USDT"
-    tags: [No KYC, CEX]
+    tags: [No KYC]
   - name: StealthEX
+    type: swap
     url: "https://stealthex.io/?to=erg"
-    tags: [No KYC, Swap]
+    tags: [No KYC]
   - name: PancakeSwap
+    type: swap
     url: "https://pancakeswap.finance/swap?inputCurrency=BNB&outputCurrency=0xe0E8a04242f35b95DC64b07E0eAe23A8e43A78e4"
     tags: [rsERG, DEX]
   - name: Swop
+    type: swap
     url: "https://swop.fi/info/3PGVJvV8Ep1u7qMkvUs1DYhRyfvArdRbMsD"
     tags: [DEX]
   - name: Splash
+    type: swap
     url: "https://app.splash.trade/04b95368393c821f180deee8229fbd941baaf9bd748ebcdbf7adbb147273455247-ADA"
     tags: [rsERG, DEX]
-  - name: Uniswap
-    url: "https://dexscreener.com/ethereum/0x85bb44d0a6f2a5844975ef19149d9c4b0bb77b7d"
-    tags: [rsERG, DEX]
-  - name: Spectrum
-    url: "https://app.spectrum.fi/ergo/swap"
-    tags: [DEX]
-  - name: ProBit
-    url: "https://www.probit.com/app/exchange/ERG-USDT"
-    tags: []
-  - name: NonKYC
-    url: "https://nonkyc.io/post/new_listing_ergo_erg"
-    tags: [No KYC, CEX]
-  - name: Xeggex
-    url: "https://xeggex.com/market/ERG_USDT"
-    tags: [No KYC]
-  - name: BitMart
-    url: "https://www.bitmart.com/trade/en-US?symbol=ERG_USDT&layout=basic"
-    tags: []
