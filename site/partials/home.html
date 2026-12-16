@@ -4,7 +4,7 @@
       <p class="x-kicker">{{t hm_kicker}}</p>
       <h1>{{t hm_title}} <span>{{t hm_title2}}</span></h1>
       <p class="x-hero-text">{{t hm_text}}</p>
-      <p class="x-hero-cta"><button type="button" class="x-btn" data-dialog-open="video"><svg aria-hidden="true" width="12" height="14" viewBox="0 0 12 14"><path fill="currentColor" d="M0 0l12 7-12 7z"/></svg>{{t hm_video}}</button><a class="x-btn x-btn-line" href="#start">{{t n_start}} <svg aria-hidden="true" width="16" height="14" viewBox="0 0 18 16" fill="none"><path d="M1 8h16M10 1l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+      <p class="x-hero-cta"><button type="button" class="x-btn" data-dialog-open="video"><svg aria-hidden="true" width="12" height="14" viewBox="0 0 12 14"><path fill="currentColor" d="M0 0l12 7-12 7z"/></svg>{{t hm_video}}</button><button type="button" class="x-btn x-btn-line" data-dialog-open="start"><svg aria-hidden="true" width="12" height="14" viewBox="0 0 12 14"><path fill="currentColor" d="M0 0l12 7-12 7z"/></svg>{{t n_start}}</button></p>
       <p class="x-hero-note">{{t hm_note}}</p>
     </div>
     <div class="x-hero-media" id="HomeHero" aria-hidden="true">
@@ -13,6 +13,7 @@
       <video class="home-hero-video" muted loop playsinline preload="none" tabindex="-1" data-hero-video data-dark="/assets/home/hero-dark-mobile.mp4" data-light="/assets/home/hero-light-mobile.mp4"></video>
     </div>
   </section>
+  <dialog class="x-dialog x-dialog-video" data-dialog="start" data-video-file="/assets/video/ergo-start-here.mp4" data-video-poster="/assets/video/ergo-start-here.jpg" aria-label="{{t n_start}}"><div class="x-video" data-video-box></div><p><a class="x-btn" href="#start" data-dialog-close>{{t hp_new_2}}</a> <button type="button" class="x-btn x-btn-line" data-dialog-close>{{t hm_close}}</button></p></dialog>
   <dialog class="x-dialog x-dialog-video" data-dialog="video" data-video="nK2ZBsLCGIU" aria-label="{{t hm_video}}"><div class="x-video" data-video-box></div><p><a class="x-btn" href="#what" data-dialog-close>{{t hp_new_1}}</a> <button type="button" class="x-btn x-btn-line" data-dialog-close>{{t hm_close}}</button></p></dialog>
   <section class="x-paths">
     <div class="x-path"><p class="x-path-tag">{{t hp_new_tag}}</p><h2>{{t hp_new}}</h2><p>{{t hp_new_t}}</p><p class="x-path-chips"><a href="#what">{{t hp_new_1}}</a><a href="#start">{{t hp_new_2}}</a><a href="#faq">{{t hp_new_3}}</a></p></div>
