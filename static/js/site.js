@@ -240,6 +240,9 @@
     if (!d) return;
     var vid = d.getAttribute('data-video'), file = d.getAttribute('data-video-file'), box = d.querySelector('[data-video-box]');
     b.addEventListener('click', function () {
+      // "Start here" also moves the page down to the steps, so they are there when the video is closed
+      var to = b.getAttribute('data-scroll-to') && doc.getElementById(b.getAttribute('data-scroll-to'));
+      if (to) to.scrollIntoView();
       if (!d.showModal) { if (file) location.href = file; else if (vid) window.open('https://www.youtube.com/watch?v=' + vid, '_blank', 'noopener'); return; }
       if (file && box) {                                   // a video kept on this site
         var v = doc.createElement('video');
