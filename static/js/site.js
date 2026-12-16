@@ -126,6 +126,7 @@
     var box = btn.closest('.x-ex'), tag = btn.getAttribute('data-ex-filter');
     box.querySelectorAll('[data-ex-filter]').forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
     box.querySelectorAll('[data-ex-tags]').forEach(function (c) { c.hidden = !!tag && c.getAttribute('data-ex-tags').split('|').indexOf(tag) < 0; });
+    box.querySelectorAll('.x-ex-group').forEach(function (g) { g.hidden = !g.querySelector('[data-ex-tags]:not([hidden])'); });   // a group with nothing left is hidden too
   });
 
   // "show more" on long lists
