@@ -12,7 +12,6 @@ groups:
       - { name: Satergo, url: "https://satergo.com/", note: p_w_n_desktop, cold: partial, dapp: no, ergopay: yes }
   - title: [p_w_g2a, p_w_g2b]
     wallets:
-      - { name: SAFEW, url: "https://github.com/ThierryM1212/SAFEW", note: p_w_n_dev, cold: partial, dapp: yes, ergopay: yes }
       - { name: Minotaur, url: "https://github.com/minotaur-ergo/minotaur-wallet", note: p_w_n_multi, cold: partial, dapp: no, ergopay: yes }
   - title: [p_w_g3a, p_w_g3b]
     wallets:
