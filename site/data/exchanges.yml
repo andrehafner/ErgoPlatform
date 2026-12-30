@@ -15,14 +15,6 @@ exchanges:
     type: exchange
     url: "https://web.bitpanda.com/asset/2996"
     tags: [Europe, Fiat]
-  - name: CoinEx
-    type: exchange
-    url: "https://www.coinex.com/exchange?currency=usdt&dest=erg"
-    tags: [Europe, Asia]
-  - name: Bitrue
-    type: exchange
-    url: "https://www.bitrue.com/trade/erg_usdt"
-    tags: [Europe]
   - name: CoinDCX
     type: exchange
     url: "https://coindcx.com/trade/ERGUSDT"
@@ -59,10 +51,6 @@ exchanges:
     type: swap
     url: "https://changelly.com/exchange/erg"
     tags: []
-  - name: ChangeNOW
-    type: swap
-    url: "https://changenow.io/?from=btc&to=erg"
-    tags: [No KYC]
   - name: StealthEX
     type: swap
     url: "https://stealthex.io/?to=erg"
